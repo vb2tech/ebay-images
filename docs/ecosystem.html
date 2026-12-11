@@ -106,15 +106,15 @@ footer{font-size:13px;color:var(--mute)}
 <header>
   <div class="eyebrow">Ebay Listing creation · project map</div>
   <h1>eBay Listing Ecosystem</h1>
-  <p class="lede">Photos of graded comics go in; a validated eBay bulk upload file comes out. This page lists every skill, what each new chat can reach, where item data lives, and what's still open. It's updated whenever the pipeline changes.</p>
-  <div class="meta"><span>Version <span class="mono">0.7</span></span><span>Updated <span class="mono">2026-11-04</span></span><span>Repo <span class="mono">vb2tech/ebay-images</span></span></div>
+  <p class="lede">Photos of graded comics and sports cards go in; a validated eBay bulk upload file comes out. This page lists every skill, what each new chat can reach, where item data lives, and what's still open. It's updated whenever the pipeline changes.</p>
+  <div class="meta"><span>Version <span class="mono">0.8</span></span><span>Updated <span class="mono">2026-12-11</span></span><span>Repo <span class="mono">vb2tech/ebay-images</span></span></div>
 </header>
 
 <div class="stats" aria-label="Current numbers">
   <div class="stat"><b>4</b><span>skills in the pipeline</span></div>
-  <div class="stat"><b>102</b><span>books in the repo</span></div>
+  <div class="stat"><b>115</b><span>items in the repo (102 comics, 13 cards)</span></div>
   <div class="stat"><b>0</b><span>uploaded to eBay</span></div>
-  <div class="stat"><b>1</b><span>listing group (comics)</span></div>
+  <div class="stat"><b>2</b><span>listing groups (comics, cards)</span></div>
 </div>
 
 <section class="slab" aria-labelledby="flow-h">
@@ -182,7 +182,7 @@ footer{font-size:13px;color:var(--mute)}
         <tr><td>Upload lot photos, Pricing proposal, Validator</td><td class="c"><span class="chip ok">Yes</span></td><td class="c"><span class="chip ok">Yes</span></td><td>Your account skills (from the card); full versions in the repo</td></tr>
         <tr><td>Create bulk upload</td><td class="c"><span class="chip warn">Ask by name</span></td><td class="c"><span class="chip ok">Yes</span></td><td>Repo only until its card is saved</td></tr>
         <tr><td>Pipeline overview and field guide</td><td class="c"><span class="chip ok">Yes</span></td><td class="c"><span class="chip ok">Yes</span></td><td>Project docs <code>listings/context/</code></td></tr>
-        <tr><td>eBay comics template (.xlsx)</td><td class="c"><span class="chip ok">Yes</span></td><td class="c"><span class="chip ok">Yes</span></td><td>Project file and <code>templates/comics-259104/</code></td></tr>
+        <tr><td>eBay comics and sports-card templates (.xlsx)</td><td class="c"><span class="chip ok">Yes</span></td><td class="c"><span class="chip ok">Yes</span></td><td>Project files and <code>templates/comics-259104/</code>, <code>templates/cards-261328/</code></td></tr>
         <tr><td>Item data, photos, prices, upload status</td><td class="c"><span class="chip idle">After attaching</span></td><td class="c"><span class="chip ok">Yes</span></td><td>Repo; each skill attaches and clones it for you</td></tr>
         <tr><td>Rules: required vs optional fields, defaults</td><td class="c"><span class="chip idle">After attaching</span></td><td class="c"><span class="chip ok">Yes</span></td><td><code>templates/&lt;group&gt;/field_rules.json</code>, <code>listing_defaults.json</code></td></tr>
         <tr><td>Old pipeline (books.json, scripts)</td><td class="c"><span class="chip idle">Reference only</span></td><td class="c"><span class="chip idle">Reference only</span></td><td>Project docs <code>listings/</code>; replaced by the repo</td></tr>
@@ -198,11 +198,11 @@ footer{font-size:13px;color:var(--mute)}
     <div class="track">
       <div class="state"><b>new</b><span class="count">0</span><span>in repo, no approved price</span></div><span class="sep">→</span>
       <div class="state"><b>priced</b><span class="count">0</span><span>price approved</span></div><span class="sep">→</span>
-      <div class="state cur"><b>exported</b><span class="count">101</span><span>in an upload file</span></div><span class="sep">→</span>
+      <div class="state cur"><b>exported</b><span class="count">114</span><span>in an upload file</span></div><span class="sep">→</span>
       <div class="state"><b>uploaded</b><span class="count">0</span><span>confirmed on eBay</span></div>
       <div class="state"><b>hold · sold</b><span class="count">1</span><span>set aside or gone</span></div>
     </div>
-    <p class="mute">The 102 existing books got their details and prices from the project's <code>books.json</code> on 2026-11-01. Batch <code>2026-11-01_comics-259104_101</code> (101 books) was rejected by eBay because the category template doesn't accept the <code>Draft</code> action, so the 101 were rebuilt as a drafts CSV in batch <code>2026-11-01_comics-259104_101b</code>, awaiting upload; Avengers #221 (CGC 4.0) is on hold until its cert number is read from the slab.</p>
+    <p class="mute">The 102 existing books got their details and prices from the project's <code>books.json</code> on 2026-11-01. Batch <code>2026-11-01_comics-259104_101</code> (101 books) was rejected by eBay because the category template doesn't accept the <code>Draft</code> action, so the 101 were rebuilt as a drafts CSV in batch <code>2026-11-01_comics-259104_101b</code>, awaiting upload; Avengers #221 (CGC 4.0) is on hold until its cert number is read from the slab. On 2026-12-11, 13 graded Rittenhouse WNBA cards were added and exported in batch <code>2026-12-11_cards-261328_13</code>.</p>
   </div>
 </section>
 
@@ -212,8 +212,8 @@ footer{font-size:13px;color:var(--mute)}
   <div class="body">
     <ul class="list">
       <li><span class="chip ok">Active</span><div><b>Graded comics</b> · category 259104<br><span class="mute">Template downloaded 2026-10-28. No item specific is eBay-required here; 14 are required by our standard.</span></div></li>
-      <li><span class="chip idle">Planned</span><div><b>Graded trading cards</b><br><span class="mute">Needs its own template: cards use Graded/Ungraded conditions with grader, grade and cert descriptors.</span></div></li>
-      <li><span class="chip idle">Idea</span><div><b>One combined template</b><br><span class="mute">eBay can put several categories in one download. Try it once a second group exists.</span></div></li>
+      <li><span class="chip ok">Active</span><div><b>Graded sports cards</b> · category 261328<br><span class="mute">Template downloaded 2026-12-10. Condition 2750-Graded with grader, grade and cert descriptors; uploads use Add (eBay's drafts CSV has no descriptor columns). Field guide: <code>docs/templates/cards-261328-fields.md</code>.</span></div></li>
+      <li><span class="chip idle">Idea</span><div><b>One combined template</b><br><span class="mute">eBay can put several categories in one download. A second group now exists, so this can be tried.</span></div></li>
     </ul>
   </div>
 </section>
@@ -224,6 +224,7 @@ footer{font-size:13px;color:var(--mute)}
     <ul class="list">
       <li><span class="chip warn">You</span><div>Create a <b>$17.99 shipping policy</b> on eBay and download a fresh template. Without it the file mixes old-style shipping columns with your policies.</div></li>
       <li><span class="chip warn">You</span><div>Upload <code>2026-11-04_comics-259104_18_drafts.csv</code> (18 comics re-listed with corrected photos) and delete any older drafts or live listings of those 18, which still show the wrong pictures.</div></li>
+      <li><span class="chip warn">You</span><div>Review prices, then upload <code>2026-12-11_cards-261328_13.xlsx</code> (13 WNBA cards). It uses <b>Add</b>, so the listings go live on upload; share eBay's results file afterwards.</div></li>
       <li><span class="chip warn">You</span><div>Save the <b>Create bulk upload</b> skill card.</div></li>
       <li><span class="chip warn">You</span><div>Upload <code>2026-11-01_comics-259104_101b_drafts.csv</code> in Seller Hub, then share eBay's results file.</div></li>
       <li><span class="chip idle">Claude</span><div>Teach the validator eBay's drafts CSV layout (it currently applies live-listing rules to it).</div></li>
@@ -254,6 +255,7 @@ footer{font-size:13px;color:var(--mute)}
   <div class="band"><h2 id="log-h">Changelog</h2><span class="tag">newest first</span></div>
   <div class="body log">
     <div><time>2026-11-04</time><span>New <b>photo-label check</b>: every photo has a recorded label read (cert, grade) tied to a picture fingerprint; the strict build fails on any photo that is unverified, changed, shows another slab, or repeats another listing's photo. All 108 listed photos verified. Item location now defaults to Hartford, CT.</span></div>
+    <div><time>2026-12-11</time><span>New listing group <code>cards-261328</code> (graded sports cards) from eBay's sports-card template; ingest, builder and validator now handle condition descriptors. Lot of 13 Rittenhouse WNBA slabs (PSA/CGC/SGC) ingested, priced from comps and exported as batch <code>2026-12-11_cards-261328_13</code>: PASS.</span></div>
     <div><time>2026-11-04</time><span>Batch <code>2026-11-04_comics-259104_18</code>: 18 comics re-listed with corrected photos, PASS WITH WARNINGS. Dropped repeated photos on Punisher #77 8.5 and Venom 9.6.</span></div>
     <div><time>2026-11-02</time><span>Read the label on all 110 photos: 20 showed a different slab than their listing (from the original backfill). Put the right image at each path; links unchanged.</span></div>
     <div><time>2026-11-01</time><span>Brightened all 110 photos in place (same URLs; mean brightness 63 → 101) and added <code>tools/brighten_photos.py</code> for future lots.</span></div>
