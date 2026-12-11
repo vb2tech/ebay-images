@@ -37,11 +37,11 @@
   "PSA-135769910-2.jpg"
  ],
  "pricing": {
-  "proposed": 179.99,
+  "proposed": 199.99,
   "confidence": "medium",
-  "basis": "SportsCardsPro PSA 10 value $187.50",
+  "basis": "PSA 10 sold $199.99 (Dec 19, 2025); only public sale",
   "proposed_at": "2026-12-11",
-  "final": 179.99,
+  "final": 199.99,
   "approved_at": "2026-12-11"
  },
  "needs_review": [
@@ -68,6 +68,19 @@
    "event": "exported",
    "batch": "2026-12-11_cards-261328_13",
    "action": "Add"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "exported",
+   "batch": "2026-12-11_cards-261328_13",
+   "action": "Add"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_changed",
+   "old": 179.99,
+   "new": 199.99,
+   "by": "seller (asked to refresh with latest sales)"
   },
   {
    "date": "2026-12-11",

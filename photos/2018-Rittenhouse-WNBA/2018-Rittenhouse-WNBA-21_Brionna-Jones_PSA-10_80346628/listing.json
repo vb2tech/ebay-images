@@ -36,11 +36,11 @@
   "PSA-80346628-2.jpg"
  ],
  "pricing": {
-  "proposed": 49.99,
-  "confidence": "low",
-  "basis": "No sales found; 2018 PSA 10 vets listed ~$50-70",
+  "proposed": 129.99,
+  "confidence": "medium",
+  "basis": "PSA 10 sold $132.39 (Oct 14, 2026)",
   "proposed_at": "2026-12-11",
-  "final": 49.99,
+  "final": 129.99,
   "approved_at": "2026-12-11"
  },
  "needs_review": [],
@@ -65,6 +65,19 @@
    "event": "exported",
    "batch": "2026-12-11_cards-261328_13",
    "action": "Add"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "exported",
+   "batch": "2026-12-11_cards-261328_13",
+   "action": "Add"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_changed",
+   "old": 49.99,
+   "new": 129.99,
+   "by": "seller (asked to refresh with latest sales)"
   },
   {
    "date": "2026-12-11",

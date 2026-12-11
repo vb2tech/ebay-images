@@ -35,11 +35,11 @@
   "PSA-134494055-2.jpg"
  ],
  "pricing": {
-  "proposed": 64.99,
+  "proposed": 119.99,
   "confidence": "low",
-  "basis": "No PSA 10 sales found; 2018 PSA 10 vets listed ~$50-70",
+  "basis": "No PSA 10 sales; raw $12 (Jun 2026). Priced near 2018 non-rookie PSA 10 Brionna Jones ($132, Oct 2026)",
   "proposed_at": "2026-12-11",
-  "final": 64.99,
+  "final": 119.99,
   "approved_at": "2026-12-11"
  },
  "needs_review": [],
@@ -64,6 +64,19 @@
    "event": "exported",
    "batch": "2026-12-11_cards-261328_13",
    "action": "Add"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "exported",
+   "batch": "2026-12-11_cards-261328_13",
+   "action": "Add"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_changed",
+   "old": 64.99,
+   "new": 119.99,
+   "by": "seller (asked to refresh with latest sales)"
   },
   {
    "date": "2026-12-11",
