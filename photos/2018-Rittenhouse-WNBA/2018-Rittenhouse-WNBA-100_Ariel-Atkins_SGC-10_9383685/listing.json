@@ -40,13 +40,13 @@
  "pricing": {
   "proposed": 169.99,
   "confidence": "low",
-  "basis": "No SGC sales; PSA 10 live ask $179.99; 2018 rookie PSA 10s $137-250 (Sep-Oct 2026); SGC ~70% of PSA x1.2",
+  "basis": "SGC 10 = 95% of PSA 10. No PSA 10 sales; PSA 10 estimate ~$200 (2018 rookie PSA 10s $137-250, Sep-Oct 2026) x1.2 = $240, capped at 95% of the live PSA 10 ask $179.99 = $171.",
   "proposed_at": "2026-12-11",
   "final": 169.99,
   "approved_at": "2026-12-11",
-  "floor": 129.99,
+  "floor": 134.99,
   "auto_accept": 159.99,
-  "method": "cards-aggressive-v1"
+  "method": "cards-aggressive-v2"
  },
  "needs_review": [],
  "history": [
@@ -96,6 +96,19 @@
    "old": 119.99,
    "new": 169.99,
    "by": "seller (aggressive pricing method)"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "exported",
+   "batch": "2026-12-11_cards-261328_13",
+   "action": "Add"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_changed",
+   "old": 169.99,
+   "new": 169.99,
+   "by": "seller (grader ratios SGC 95% / CGC 80%)"
   },
   {
    "date": "2026-12-11",

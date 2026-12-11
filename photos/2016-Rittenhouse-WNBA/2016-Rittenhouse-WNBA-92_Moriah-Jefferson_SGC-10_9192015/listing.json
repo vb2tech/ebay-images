@@ -38,15 +38,15 @@
   "SGC-9192015-2.jpg"
  ],
  "pricing": {
-  "proposed": 99.99,
+  "proposed": 134.99,
   "confidence": "low",
-  "basis": "No graded sales; raw $42.80 (Jun), $20 (Aug 2026); gem-10 SGC estimate x1.2",
+  "basis": "SGC 10 = 95% of PSA 10. No graded sales; PSA 10 estimate ~$119 from raw $42.80 (Jun) / $20 (Aug 2026) x1.2 = $143; 95% = $136.",
   "proposed_at": "2026-12-11",
-  "final": 99.99,
+  "final": 134.99,
   "approved_at": "2026-12-11",
-  "floor": 69.99,
-  "auto_accept": 89.99,
-  "method": "cards-aggressive-v1"
+  "floor": 104.99,
+  "auto_accept": 124.99,
+  "method": "cards-aggressive-v2"
  },
  "needs_review": [],
  "history": [
@@ -89,6 +89,19 @@
    "old": 69.99,
    "new": 99.99,
    "by": "seller (aggressive pricing method)"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "exported",
+   "batch": "2026-12-11_cards-261328_13",
+   "action": "Add"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_changed",
+   "old": 99.99,
+   "new": 134.99,
+   "by": "seller (grader ratios SGC 95% / CGC 80%)"
   },
   {
    "date": "2026-12-11",

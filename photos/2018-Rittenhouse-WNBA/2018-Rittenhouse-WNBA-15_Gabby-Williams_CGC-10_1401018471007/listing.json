@@ -38,17 +38,17 @@
   "CGC-1401018471007-2.jpg"
  ],
  "pricing": {
-  "proposed": 799.99,
+  "proposed": 1119.99,
   "confidence": "medium",
-  "basis": "Anchor CGC 10 sale $630 (seller-reported) x1.25 momentum; PSA 10 sales $600 (Sep 1) -> $1,399 (Oct 31) -> $1,999 (Nov 15); PSA 10 live ask $1,400",
+  "basis": "CGC 10 = 80% of PSA 10. PSA 10 sales $549 (Oct 4), $1,399 (Oct 31), $1,999 (Nov 15, 2026); PSA list by method $2,499 but capped at 80% of the live PSA 10 ask $1,400 = $1,120. Real CGC 10 sale $630 (seller-reported).",
   "proposed_at": "2026-12-11",
-  "final": 799.99,
+  "final": 1119.99,
   "approved_at": "2026-12-11",
   "low": 600,
   "high": 700,
-  "floor": 630,
-  "auto_accept": 749.99,
-  "method": "cards-aggressive-v1"
+  "floor": 899.99,
+  "auto_accept": 1039.99,
+  "method": "cards-aggressive-v2"
  },
  "needs_review": [],
  "history": [
@@ -98,6 +98,19 @@
    "old": 649.99,
    "new": 799.99,
    "by": "seller (aggressive pricing method)"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "exported",
+   "batch": "2026-12-11_cards-261328_13",
+   "action": "Add"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_changed",
+   "old": 799.99,
+   "new": 1119.99,
+   "by": "seller (grader ratios SGC 95% / CGC 80%)"
   },
   {
    "date": "2026-12-11",
