@@ -9,7 +9,7 @@
  "format": "FixedPrice",
  "duration": "GTC",
  "quantity": 1,
- "best_offer_enabled": 1,
+ "best_offer_enabled": 0,
  "location": "Hartford, CT",
  "shipping": {
   "profile_exact": "Flat:USPS Parcel Se($4.99),3 business days - (ID: 205031845016)",
@@ -54,5 +54,6 @@
   "NHL": "National Hockey League (NHL)"
  },
  "include_extension_aspects": false,
- "description_footer": "You will receive the exact slab pictured. Photos show the actual item. Ships in a padded mailer with slab protection."
+ "description_footer": "You will receive the exact slab pictured. Photos show the actual item. Ships in a padded mailer with slab protection.",
+ "best_offer_note": "Seller rule 2026-12-11: no Best Offer on cards; these are rare and the list price is the price."
 }

@@ -27,6 +27,10 @@
   {
    "date": "2026-12-11",
    "change": "Initial bar for graded sports cards: eBay minimum + grader/grade/cert descriptors + the 12 PREFERRED card item specifics we can read off a slab."
+  },
+  {
+   "date": "2026-12-11",
+   "change": "Cards list fixed price: Best Offer off, no offer floor or auto-accept."
   }
  ],
  "fields": {
@@ -130,7 +134,7 @@
   "Best Offer Enabled": {
    "tier": "standard",
    "type": "bool",
-   "notes": "We list with Best Offer on."
+   "notes": "Cards: always 0 (fixed price, seller rule 2026-12-11)."
   },
   "Best Offer Auto Accept Price": {
    "tier": "optional",

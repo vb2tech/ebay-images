@@ -41,13 +41,13 @@ git add -A photos pricing index.csv README.md && git commit -m "Pricing: <n> app
 Offer the next step: build the bulk upload file for the priced items.
 
 ## Graded sports cards: aggressive method (`cards-aggressive-v1`, set by the seller 2026-12-11)
-Rittenhouse WNBA and similar limited sets (500 factory sets) trade thinly in a rising market, so cards are priced to the top of the market, not the median, and protected with a Best Offer floor.
+Rittenhouse WNBA and similar limited sets (500 factory sets) trade thinly in a rising market, so cards are priced to the top of the market, not the median, and listed at a fixed price (no Best Offer).
 
 1. **Sold comps first**: same card, same grader, same grade, last 90 days (older if nothing newer; say so). wnbacards.com card pages (`/c/<year>-rittenhouse-wnba-<num>-<player>`) list eBay sales with dates.
 2. **Live asks second**: current eBay Buy It Now prices for the same card and grade. Asks are not sales and are often stale (ended, or months old), so they set context only: never price below the lowest live same-grade ask, and note the highest.
 3. **List price** = highest same-grade sale in the window x **1.20** (x1.25 when the last three sales rise), raised to the lowest live same-grade ask if that's higher; snap to .99.
-4. **Floor** (`pricing.floor` -> *Minimum Best Offer Price*, eBay auto-declines below it) = the most recent same-grade sale, never below the median. **Auto-accept** (`pricing.auto_accept`) about 5-8% under list.
-5. **Grader ratios (set by the seller 2026-12-11)**: price SGC 10 at **95%** and CGC 10 at **80%** of the PSA 10 list price from steps 1-3. When the card has no PSA 10 sales, build the PSA 10 value from the nearest evidence (same card at other grades or raw, or a peer card in the same set at the same grade) and mark confidence low. Cap: a converted price never goes above the ratio x the lowest live PSA 10 ask, because a buyer can buy that PSA copy instead. Converted cards: floor ~80% of list, auto-accept ~93% of list. Note any real same-grader sale in `basis` even when the ratio sets the price.
+4. **Fixed price, no offers (seller rule 2026-12-11)**: cards list with Best Offer off, so there is no floor or auto-accept. These cards are rare; the list price is the price.
+5. **Grader ratios (set by the seller 2026-12-11)**: price SGC 10 at **95%** and CGC 10 at **80%** of the PSA 10 list price from steps 1-3. When the card has no PSA 10 sales, build the PSA 10 value from the nearest evidence (same card at other grades or raw, or a peer card in the same set at the same grade) and mark confidence low. Cap: a converted price never goes above the ratio x the lowest live PSA 10 ask, because a buyer can buy that PSA copy instead. Note any real same-grader sale in `basis` even when the ratio sets the price.
 6. Autographs: certified (pack-issued) and after-market (PSA/DNA, JSA) signatures are priced separately; dual-10 slabs get a premium over the card-only grade.
 7. Re-check prices before every upload; this market moved 2-4x between June and November 2026.
 

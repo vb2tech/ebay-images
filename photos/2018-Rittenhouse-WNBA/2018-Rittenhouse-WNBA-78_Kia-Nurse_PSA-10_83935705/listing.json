@@ -44,9 +44,7 @@
   "proposed_at": "2026-12-11",
   "final": 164.99,
   "approved_at": "2026-12-11",
-  "floor": 134.99,
-  "auto_accept": 154.99,
-  "method": "cards-aggressive-v1"
+  "method": "cards-aggressive-v3"
  },
  "needs_review": [],
  "history": [
@@ -102,6 +100,17 @@
    "event": "exported",
    "batch": "2026-12-11_cards-261328_13",
    "action": "Add"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "exported",
+   "batch": "2026-12-11_cards-261328_13",
+   "action": "Add"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "best_offer_removed",
+   "by": "seller (fixed price)"
   },
   {
    "date": "2026-12-11",

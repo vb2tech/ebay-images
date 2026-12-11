@@ -42,9 +42,7 @@
   "proposed_at": "2026-12-11",
   "final": 149.99,
   "approved_at": "2026-12-11",
-  "floor": 99.99,
-  "auto_accept": 134.99,
-  "method": "cards-aggressive-v1"
+  "method": "cards-aggressive-v3"
  },
  "needs_review": [
   "autograph is after-market (signed base card), not a pack-issued auto"
@@ -95,6 +93,17 @@
    "event": "exported",
    "batch": "2026-12-11_cards-261328_13",
    "action": "Add"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "exported",
+   "batch": "2026-12-11_cards-261328_13",
+   "action": "Add"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "best_offer_removed",
+   "by": "seller (fixed price)"
   },
   {
    "date": "2026-12-11",

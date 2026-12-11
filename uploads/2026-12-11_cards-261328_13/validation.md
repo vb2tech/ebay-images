@@ -44,7 +44,5 @@ Ready to upload.
 | CDA:Certification Number - (ID: 27503) | standard | 13/13 |
 | Custom label (SKU) | standard | 13/13 |
 | C:Card Name | recommended | 13/13 |
-| Best Offer Auto Accept Price | optional | 13/13 |
-| Minimum Best Offer Price | optional | 13/13 |
 
 **Ready to raise the bar:** these are filled on every row but aren't part of the project standard yet: `C:Card Name`. Move them to `standard` in this group's field_rules.json if we can fill them every time.
