@@ -107,8 +107,14 @@ def main():
     pol = [r for r in wb.get_sheet_by_name("BusinessPolicy").to_python()[1:]]
     asp = {}
     for r in wb.get_sheet_by_name("Aspects").to_python(skip_empty_area=False):
-        if len(r) > 5 and str(r[1]).startswith("C:") and str(r[0]).isdigit():
+        # a template can cover several categories: keep only this group's category
+        if len(r) > 5 and str(r[1]).startswith("C:") and str(r[0]) == str(D["category_id"]):
             asp[str(r[1])] = [str(v) for v in r[5:] if v not in ("", None)]
+    cds = {}  # condition descriptors (trading cards): "Grade - (ID: 27502)" -> ["10 - (ID: 275020)", ...]
+    if "ConditionDescriptors" in wb.sheet_names:
+        for r in wb.get_sheet_by_name("ConditionDescriptors").to_python(skip_empty_area=False)[1:]:
+            if len(r) > 2 and str(r[0]) == str(D["category_id"]):
+                cds[str(r[2])] = list(dict.fromkeys(str(v) for v in r[7:] if v not in ("", None)))
 
     def pick(field, v):
         for x in asp.get(field, []):
@@ -116,7 +122,8 @@ def main():
                 return x
         return None
 
-    ship = next((r[0] for r in pol if r[0] and D["shipping"]["profile_contains"] in r[0]), "")
+    ship = next((r[0] for r in pol if r[0] and r[0] == D["shipping"].get("profile_exact")), "") \
+        or next((r[0] for r in pol if r[0] and D["shipping"]["profile_contains"] in r[0]), "")
     ret = next((r[1] for r in pol if r[1] and r[1].startswith(D["return_profile_startswith"])), "")
     pay = next((r[2] for r in pol if r[2] and D["payment_profile_contains"] in r[2]), "")
     action = a.action or D["action"]
@@ -147,9 +154,55 @@ def main():
                     out.append(p)
         return "|".join(out)
 
+    def descriptor(name, text):
+        """'Grade - (ID: 27502)', '10' -> '10 - (ID: 275020)' (the template's dropdown text)."""
+        for x in cds.get(name, []):
+            if x.split(" - (ID:")[0].strip().lower() == str(text).strip().lower():
+                return x
+        return ""
+
+    def card_row(d):
+        it = d["item"]
+        g = str(it["grade"]); g = "10" if g in ("10", "10.0") else g
+        teams = it.get("team") or []
+        teams = [teams] if isinstance(teams, str) else teams
+        feats = list(it.get("features") or [])
+        hdr_k = lambda pre: next((h for h in hdr if h.startswith(pre)), pre)
+        return {
+            "Action": action, "Custom label (SKU)": d["sku"], "Category name": D["category_name"],
+            "Category ID": D["category_id"], "Title": L.build_title(d),
+            "Start price": (L.money(d["pricing"]["final"]), True), "Quantity": (D["quantity"], True),
+            "Item photo URL": "|".join(L.photos_of(d)),
+            "Condition ID": D["condition_graded"],
+            hdr_k("CD:Professional Grader"): descriptor("Professional Grader - (ID: 27501)",
+                                                         D["grader_descriptor"].get(it["grader"], it["grader"])),
+            hdr_k("CD:Grade"): descriptor("Grade - (ID: 27502)", g),
+            hdr_k("CDA:Certification Number"): it.get("cert", ""),
+            "Description": d.get("listing", {}).get("description") or L.build_description(d, D["description_footer"]),
+            "Format": D["format"], "Duration": D["duration"], "Best Offer Enabled": (D["best_offer_enabled"], True),
+            "Location": location, "Shipping profile name": ship, "Return profile name": ret, "Payment profile name": pay,
+            "C:Sport": it.get("sport", ""), "C:Player/Athlete": it.get("player", ""), "C:Season": str(it.get("season", "")),
+            "C:Manufacturer": it.get("manufacturer", ""), "C:Parallel/Variety": it.get("parallel") or "[Base]",
+            "C:Features": "|".join(feats), "C:Set": it.get("set") or it.get("series", ""), "C:Team": "|".join(teams),
+            "C:League": D["league_names"].get(it.get("league"), it.get("league", "")),
+            "C:Autographed": "Yes" if it.get("autographed") else "No",
+            "C:Card Name": it.get("card_name") or it.get("player", ""), "C:Card Number": str(it.get("issue", "")),
+            "C:Type": D.get("type", "Sports Trading Card"),
+        }
+
     rows, manifest = [], []
     for d in items:
         it = d["item"]
+        if D.get("kind") == "trading_cards":
+            v = card_row(d)
+            if not ship:
+                fb = D["shipping"]["fallback_legacy"]
+                v.update({"Shipping profile name": "", "Shipping service 1 option": fb["service"],
+                          "Shipping service 1 cost": (L.money(fb["cost"]), True),
+                          "Shipping service 1 priority": (fb["priority"], True), "Max dispatch time": (fb["max_dispatch"], True)})
+            rows.append(v)
+            manifest.append({"sku": d["sku"], "title": v["Title"], "price": d["pricing"]["final"], "folder": d["_folder"]})
+            continue
         fmt = it.get("format", "Single Issue")
         tpb = fmt == "Trade Paperback"
         series = D["series_aliases"].get(it["series"]) or pick("C:Series Title", it["series"]) \
@@ -220,7 +273,8 @@ def main():
             if k == "Category ID":
                 cells.append(f'<c r="{ref}" s="{colstyle.get("C", "28")}" t="n"><f>IF(NOT(ISBLANK(D{n})), VLOOKUP(D{n},Categories!$A$2:$B$51,2,FALSE), "")</f><v>{v["Category ID"]}</v></c>')
                 continue
-            if k in ("C:Issue Number", "C:Features", "C:Cover Artist", "C:Language", "C:Signed", "C:Unit of Sale", "C:Vintage") and h not in ext_cols:
+            if k in ("C:Issue Number", "C:Features", "C:Cover Artist", "C:Language", "C:Signed", "C:Unit of Sale", "C:Vintage") and h not in ext_cols \
+                    and D.get("kind") != "trading_cards":  # comics-only extension aspects
                 continue
             val = v.get(k, "")
             if val in ("", None):
@@ -245,6 +299,8 @@ def main():
     shutil.rmtree(work, ignore_errors=True)
 
     out_csv = None
+    if action == "Draft" and D.get("kind") == "trading_cards":
+        sys.exit("Draft isn't supported for trading cards: eBay's drafts CSV has no condition descriptors. Use --action Add.")
     if action == "Draft":
         out_csv = os.path.join(outdir, f"{batch}_drafts.csv")
         cspec = [h for h in header if h.startswith("C:") and (h in hdr or h in ext_cols)

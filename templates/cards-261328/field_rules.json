@@ -1,0 +1,497 @@
+{
+ "_about": "Field rules for eBay's sports trading card template (Trading Card Singles 261328; the file also lists lots, boxes, packs and price guides). Read by the bulk-upload-validator. Human version: docs/templates/cards-261328-fields.md.",
+ "template": {
+  "category_id": "261328",
+  "category_name": "/Sports Mem, Cards & Fan Shop/Sports Trading Cards/Trading Card Singles",
+  "action_header_prefix": "Action(",
+  "header_row_hint": 4,
+  "listings_sheet": "Listings",
+  "lookup_sheets": [
+   "Categories",
+   "BusinessPolicy",
+   "Aspects",
+   "ListingStaticData",
+   "ConditionDescriptors"
+  ]
+ },
+ "tiers": {
+  "required": "eBay rejects the row without it. Always an ERROR.",
+  "conditional": "Required only in a stated situation (see 'when'). ERROR when the situation applies.",
+  "standard": "Our project bar: things we can fill confidently from slab photos + research. ERROR in --strict (used by create-bulk-upload), WARNING otherwise.",
+  "recommended": "Fill when the item has it. WARNING if empty in --strict, INFO otherwise.",
+  "optional": "Never flagged when empty; format-checked when filled.",
+  "extension": "Optional item-specific columns that are NOT in eBay's template but exist in eBay's aspect list (added as extra C: columns). Format-checked when present.",
+  "not_used": "We don't use these. WARNING if filled."
+ },
+ "threshold_history": [
+  {
+   "date": "2026-12-11",
+   "change": "Initial bar for graded sports cards: eBay minimum + grader/grade/cert descriptors + the 12 PREFERRED card item specifics we can read off a slab."
+  }
+ ],
+ "fields": {
+  "Action": {
+   "tier": "required",
+   "allowed": [
+    "Add",
+    "Draft"
+   ],
+   "notes": "Template dropdown lists only Add (publishes live). Draft is eBay's drafts-template action; the earlier pipeline used it. Draft is reported as INFO. CONFIRMED 2026-11-01: eBay rejects Draft in this category template (BAF.Error.5); use Add here."
+  },
+  "Custom label (SKU)": {
+   "tier": "standard",
+   "max_len": 50,
+   "unique": true,
+   "notes": "Our SKU = <Grader>-<cert>. Must match the photo filenames in the repo."
+  },
+  "Category ID": {
+   "tier": "required",
+   "type": "int",
+   "max_len": 10,
+   "notes": "Formula from Category name in the template; the cached value must be 261328."
+  },
+  "Category name": {
+   "tier": "required",
+   "notes": "Drives the Category ID formula. Must be one of the template's Categories."
+  },
+  "Title": {
+   "tier": "required",
+   "max_len": 80,
+   "notes": "Avoid < > and leading/trailing spaces."
+  },
+  "Relationship": {
+   "tier": "not_used",
+   "allowed": [
+    "Variation",
+    "Compatibility"
+   ]
+  },
+  "Relationship details": {
+   "tier": "not_used"
+  },
+  "Schedule Time": {
+   "tier": "optional",
+   "type": "datetime",
+   "notes": "Must be in the future and within 3 weeks."
+  },
+  "P:EPID": {
+   "tier": "not_used"
+  },
+  "Start price": {
+   "tier": "required",
+   "type": "money",
+   "max_len": 16,
+   "min": 0.99
+  },
+  "Quantity": {
+   "tier": "required",
+   "type": "int",
+   "min": 1,
+   "project_expect": 1,
+   "notes": "Graded slabs are unique, so we expect 1."
+  },
+  "Item photo URL": {
+   "tier": "required",
+   "type": "photo_urls",
+   "max_len": 2048,
+   "max_photos": 24,
+   "warn_photos_over": 12,
+   "notes": "Pipe-separated https URLs, no spaces, image file extension."
+  },
+  "VideoID": {
+   "tier": "not_used"
+  },
+  "Condition ID": {
+   "tier": "required",
+   "type": "condition",
+   "notes": "Slabs: 2750-Graded (needs CD:Professional Grader + CD:Grade). Raw cards: 4000-Ungraded (needs CD:Card Condition)."
+  },
+  "Description": {
+   "tier": "required",
+   "max_len": 32765,
+   "notes": "Simple HTML only; no scripts."
+  },
+  "Format": {
+   "tier": "required",
+   "allowed": [
+    "Auction",
+    "FixedPrice"
+   ]
+  },
+  "Duration": {
+   "tier": "required",
+   "notes": "FixedPrice -> GTC. Auction -> 1, 3, 5, 7 or 10."
+  },
+  "Buy It Now price": {
+   "tier": "optional",
+   "type": "money",
+   "notes": "Auction only; at least 30% above Start price."
+  },
+  "Best Offer Enabled": {
+   "tier": "standard",
+   "type": "bool",
+   "notes": "We list with Best Offer on."
+  },
+  "Best Offer Auto Accept Price": {
+   "tier": "optional",
+   "type": "money",
+   "notes": "Needs Best Offer on; below Start price."
+  },
+  "Minimum Best Offer Price": {
+   "tier": "optional",
+   "type": "money",
+   "notes": "Needs Best Offer on; below auto-accept and Start price."
+  },
+  "Immediate pay required": {
+   "tier": "optional",
+   "type": "bool"
+  },
+  "Location": {
+   "tier": "required",
+   "max_len": 45,
+   "notes": "City, ST (no postal code). Required for Action=Add."
+  },
+  "Shipping service 1 option": {
+   "tier": "conditional",
+   "when": "no_shipping_profile",
+   "group": "legacy_shipping"
+  },
+  "Shipping service 1 cost": {
+   "tier": "conditional",
+   "when": "no_shipping_profile",
+   "type": "money0",
+   "group": "legacy_shipping"
+  },
+  "Shipping service 1 priority": {
+   "tier": "optional",
+   "type": "int",
+   "group": "legacy_shipping"
+  },
+  "Shipping service 2 option": {
+   "tier": "optional",
+   "group": "legacy_shipping"
+  },
+  "Shipping service 2 cost": {
+   "tier": "optional",
+   "type": "money0",
+   "group": "legacy_shipping"
+  },
+  "Shipping service 2 priority": {
+   "tier": "optional",
+   "type": "int",
+   "group": "legacy_shipping"
+  },
+  "Max dispatch time": {
+   "tier": "conditional",
+   "when": "no_shipping_profile",
+   "allowed": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "10",
+    "15",
+    "20",
+    "30"
+   ],
+   "group": "legacy_shipping"
+  },
+  "Returns accepted option": {
+   "tier": "conditional",
+   "when": "no_return_profile",
+   "allowed": [
+    "ReturnsAccepted",
+    "ReturnsNotAccepted"
+   ],
+   "group": "legacy_returns"
+  },
+  "Returns within option": {
+   "tier": "conditional",
+   "when": "returns_accepted",
+   "allowed": [
+    "Days_14",
+    "Days_30",
+    "Days_60"
+   ],
+   "group": "legacy_returns"
+  },
+  "Refund option": {
+   "tier": "conditional",
+   "when": "returns_accepted",
+   "allowed": [
+    "MoneyBack",
+    "MoneyBackOrExchange",
+    "MoneyBackOrReplacement"
+   ],
+   "group": "legacy_returns"
+  },
+  "Return shipping cost paid by": {
+   "tier": "conditional",
+   "when": "returns_accepted",
+   "allowed": [
+    "Buyer",
+    "Seller"
+   ],
+   "group": "legacy_returns"
+  },
+  "Shipping profile name": {
+   "tier": "conditional",
+   "when": "no_legacy_shipping",
+   "type": "policy",
+   "policy_col": 0,
+   "max_len": 50
+  },
+  "Return profile name": {
+   "tier": "conditional",
+   "when": "no_legacy_returns",
+   "type": "policy",
+   "policy_col": 1,
+   "max_len": 50
+  },
+  "Payment profile name": {
+   "tier": "conditional",
+   "when": "business_policies",
+   "type": "policy",
+   "policy_col": 2,
+   "max_len": 50
+  },
+  "ProductCompliancePolicyID": {
+   "tier": "not_used"
+  },
+  "Regional ProductCompliancePolicies": {
+   "tier": "not_used"
+  },
+  "Product Safety Pictograms": {
+   "tier": "not_used"
+  },
+  "Product Safety Statements": {
+   "tier": "not_used"
+  },
+  "Product Safety Component": {
+   "tier": "not_used"
+  },
+  "Regulatory Document Ids": {
+   "tier": "not_used"
+  },
+  "Manufacturer *": {
+   "tier": "not_used",
+   "notes": "EU GPSR contact fields (BF-BO). Only needed if listing to EU buyers."
+  },
+  "Responsible Person 1*": {
+   "tier": "not_used",
+   "notes": "EU GPSR responsible-person fields (BP-BZ)."
+  },
+  "P:UPC": {
+   "tier": "not_used"
+  },
+  "CD:Professional Grader - (ID: 27501)": {
+   "tier": "conditional",
+   "when": "condition_2750",
+   "type": "descriptor",
+   "notes": "Pick from the dropdown text exactly, e.g. 'Professional Sports Authenticator (PSA) - (ID: 275010)'."
+  },
+  "CD:Grade - (ID: 27502)": {
+   "tier": "conditional",
+   "when": "condition_2750",
+   "type": "descriptor",
+   "notes": "e.g. '10 - (ID: 275020)'."
+  },
+  "CDA:Certification Number - (ID: 27503)": {
+   "tier": "standard",
+   "type": "descriptor_text",
+   "max_len": 30,
+   "notes": "Slab cert number, digits only."
+  },
+  "CD:Card Condition - (ID: 40001)": {
+   "tier": "conditional",
+   "when": "condition_4000",
+   "type": "descriptor",
+   "notes": "Raw cards only."
+  },
+  "C:Sport": {
+   "tier": "standard",
+   "type": "aspect",
+   "closed": true
+  },
+  "C:Player/Athlete": {
+   "tier": "standard",
+   "type": "aspect",
+   "closed": false,
+   "multi": true
+  },
+  "C:Season": {
+   "tier": "standard",
+   "type": "aspect",
+   "closed": false
+  },
+  "C:Manufacturer": {
+   "tier": "standard",
+   "type": "aspect",
+   "closed": false
+  },
+  "C:Parallel/Variety": {
+   "tier": "standard",
+   "type": "aspect",
+   "closed": false
+  },
+  "C:Features": {
+   "tier": "standard",
+   "type": "aspect",
+   "closed": false,
+   "multi": true
+  },
+  "C:Set": {
+   "tier": "standard",
+   "type": "aspect",
+   "closed": false
+  },
+  "C:Team": {
+   "tier": "standard",
+   "type": "aspect",
+   "closed": false,
+   "multi": true
+  },
+  "C:League": {
+   "tier": "standard",
+   "type": "aspect",
+   "closed": false
+  },
+  "C:Autographed": {
+   "tier": "standard",
+   "type": "aspect",
+   "closed": true
+  },
+  "C:Card Name": {
+   "tier": "recommended",
+   "type": "aspect",
+   "closed": false
+  },
+  "C:Card Number": {
+   "tier": "standard",
+   "type": "aspect",
+   "closed": false
+  },
+  "C:Type": {
+   "tier": "standard",
+   "type": "aspect",
+   "closed": false
+  },
+  "C:Number of Cards": {
+   "tier": "not_used",
+   "type": "aspect",
+   "closed": false,
+   "notes": "Belongs to another category in this multi-category template (lots, boxes, packs, price guides). Leave blank for single cards."
+  },
+  "C:Configuration": {
+   "tier": "not_used",
+   "type": "aspect",
+   "closed": false,
+   "notes": "Belongs to another category in this multi-category template (lots, boxes, packs, price guides). Leave blank for single cards."
+  },
+  "C:Number of Boxes": {
+   "tier": "not_used",
+   "type": "aspect",
+   "closed": false,
+   "notes": "Belongs to another category in this multi-category template (lots, boxes, packs, price guides). Leave blank for single cards."
+  },
+  "C:Grade": {
+   "tier": "not_used",
+   "type": "aspect",
+   "closed": false,
+   "notes": "Belongs to another category in this multi-category template (lots, boxes, packs, price guides). Leave blank for single cards."
+  },
+  "C:Number of Packs": {
+   "tier": "not_used",
+   "type": "aspect",
+   "closed": false,
+   "notes": "Belongs to another category in this multi-category template (lots, boxes, packs, price guides). Leave blank for single cards."
+  },
+  "C:Publication Year": {
+   "tier": "not_used",
+   "type": "aspect",
+   "closed": false,
+   "notes": "Belongs to another category in this multi-category template (lots, boxes, packs, price guides). Leave blank for single cards."
+  },
+  "C:Publisher": {
+   "tier": "not_used",
+   "type": "aspect",
+   "closed": false,
+   "notes": "Belongs to another category in this multi-category template (lots, boxes, packs, price guides). Leave blank for single cards."
+  },
+  "C:Industry": {
+   "tier": "not_used",
+   "type": "aspect",
+   "closed": false,
+   "notes": "Belongs to another category in this multi-category template (lots, boxes, packs, price guides). Leave blank for single cards."
+  },
+  "C:Contributors": {
+   "tier": "not_used",
+   "type": "aspect",
+   "closed": false,
+   "notes": "Belongs to another category in this multi-category template (lots, boxes, packs, price guides). Leave blank for single cards."
+  },
+  "C:Title": {
+   "tier": "not_used",
+   "type": "aspect",
+   "closed": false,
+   "notes": "Belongs to another category in this multi-category template (lots, boxes, packs, price guides). Leave blank for single cards."
+  },
+  "C:Year Manufactured": {
+   "tier": "extension",
+   "type": "aspect",
+   "closed": false
+  },
+  "C:Print Run": {
+   "tier": "extension",
+   "type": "aspect",
+   "closed": false
+  },
+  "C:Card Size": {
+   "tier": "extension",
+   "type": "aspect",
+   "closed": true
+  },
+  "C:Country of Origin": {
+   "tier": "extension",
+   "type": "aspect",
+   "closed": false
+  },
+  "C:Language": {
+   "tier": "extension",
+   "type": "aspect",
+   "closed": false
+  },
+  "C:Vintage": {
+   "tier": "extension",
+   "type": "aspect",
+   "closed": true
+  },
+  "C:Original/Licensed Reprint": {
+   "tier": "extension",
+   "type": "aspect",
+   "closed": true
+  },
+  "C:Material": {
+   "tier": "extension",
+   "type": "aspect",
+   "closed": true
+  },
+  "C:Insert Set": {
+   "tier": "extension",
+   "type": "aspect",
+   "closed": false
+  }
+ },
+ "aspect_value_max_len": 65,
+ "project_checks": {
+  "title_mentions_grade": true,
+  "sku_pattern": "^(PSA|CGC|BGS|SGC|CSG|TAG|HGA)-[A-Za-z0-9.-]+$",
+  "unique": [
+   "Custom label (SKU)",
+   "CDA:Certification Number - (ID: 27503)"
+  ],
+  "photo_repo_prefix": "https://raw.githubusercontent.com/vb2tech/ebay-images/main/"
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "sku": "PSA-80346625",
+ "template": "cards-261328",
+ "status": "exported",
+ "lot": "lot-2026-12-11-wnba-cards",
+ "item": {
+  "series": "2018 Rittenhouse WNBA",
+  "issue": "14",
+  "player": "Diamond DeShields",
+  "sport": "Basketball",
+  "league": "WNBA",
+  "team": [
+   "Chicago Sky"
+  ],
+  "manufacturer": "Rittenhouse",
+  "season": "2018",
+  "year": "2018",
+  "grader": "PSA",
+  "grade": "10",
+  "cert": "80346625",
+  "parallel": "[Base]",
+  "features": [
+   "Rookie",
+   "Base Set"
+  ],
+  "autographed": false,
+  "key_notes": [
+   "2018 Rookie card",
+   "#3 overall pick, 2018 WNBA Draft (Tennessee)",
+   "2018 Rittenhouse WNBA factory set limited to 500 sets"
+  ]
+ },
+ "listing": {
+  "title": "2018 Rittenhouse WNBA #14 Diamond DeShields RC PSA 10 Gem Mint Chicago Sky"
+ },
+ "photos": [
+  "PSA-80346625-1.jpg",
+  "PSA-80346625-2.jpg"
+ ],
+ "pricing": {
+  "proposed": 59.99,
+  "confidence": "medium",
+  "basis": "PSA 10 sold $49.99 (Jul 2026) and $65 (Nov 2025)",
+  "proposed_at": "2026-12-11",
+  "final": 59.99,
+  "approved_at": "2026-12-11"
+ },
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-11",
+   "event": "ingested",
+   "lot": "lot-2026-12-11-wnba-cards"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_proposed",
+   "price": 59.99
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_approved",
+   "price": 59.99
+  },
+  {
+   "date": "2026-12-11",
+   "event": "exported",
+   "batch": "2026-12-11_cards-261328_13",
+   "action": "Add"
+  }
+ ],
+ "photo_checks": {
+  "PSA-80346625-1.jpg": {
+   "fp": "0061000f2013700371c270a376b37333763376b372b373a36c93fca7f96783ff",
+   "date": "2026-12-11",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2018 Rittenhouse WNBA Diamond DeShields",
+    "issue": "14",
+    "grade": "10",
+    "cert": "80346625"
+   }
+  },
+  "PSA-80346625-2.jpg": {
+   "fp": "0003600c7018740074407841733173317331733173317331ee99e96beb3b96ff",
+   "date": "2026-12-11",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2018 Rittenhouse WNBA Diamond DeShields",
+    "issue": "14",
+    "grade": "",
+    "cert": "80346625"
+   }
+  }
+ }
+}

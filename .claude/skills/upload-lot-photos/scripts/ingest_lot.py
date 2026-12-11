@@ -2,7 +2,10 @@
 """Put a lot of item photos into the repo, one folder per item, with a listing.json beside them.
 
 Usage (from the repo root):
-  python3 -I .claude/skills/upload-lot-photos/scripts/ingest_lot.py lot.json [--group comics-259104] [--lot NAME] [--dry-run]
+  python3 -I .claude/skills/upload-lot-photos/scripts/ingest_lot.py lot.json [--group comics-259104|cards-261328] [--lot NAME] [--dry-run]
+
+Trading cards (--group cards-261328) use the same fields with card meanings: series = set ("2018 Rittenhouse WNBA"),
+issue = card number, plus player, sport, league, team, manufacturer, season, features[], parallel; grader/grade/cert as usual.
 
 lot.json is written by Claude after looking at the photos:
 [
@@ -59,12 +62,19 @@ def main():
     a = ap.parse_args()
     G = L.group(a.group)
     rules = G["rules_data"]
+    required_item = G["defaults_data"].get("required_item", REQUIRED_ITEM)
+    cat = str(rules.get("template", {}).get("category_id", ""))
     grades = None
     try:
         from python_calamine import CalamineWorkbook
-        for r in CalamineWorkbook.from_path(G["template_path"]).get_sheet_by_name("Aspects").to_python(skip_empty_area=False):
-            if len(r) > 5 and r[1] == "C:Grade":
+        wb = CalamineWorkbook.from_path(G["template_path"])
+        for r in wb.get_sheet_by_name("Aspects").to_python(skip_empty_area=False):
+            if len(r) > 5 and r[1] == "C:Grade" and (not cat or str(r[0]) == cat):
                 grades = {str(v).split(" ")[0] for v in r[5:] if v}
+        if grades is None and "ConditionDescriptors" in wb.sheet_names:  # trading cards: grade is a condition descriptor
+            for r in wb.get_sheet_by_name("ConditionDescriptors").to_python(skip_empty_area=False):
+                if len(r) > 7 and str(r[0]) == cat and str(r[2]).startswith("Grade"):
+                    grades = {str(v).split(" ")[0] for v in r[7:] if v}
     except Exception:  # noqa: BLE001
         pass
 
@@ -80,7 +90,7 @@ def main():
             it["cert"] = str(it["cert"]).replace(" ", "")
         sku = e.get("sku") or (f"{it['grader']}-{it['cert']}" if it.get("cert")
                                else f"{it['grader']}-{L.slug(it['series']).upper()}{it['issue']}-{it['grade']}")
-        gaps = [k for k in REQUIRED_ITEM if not it.get(k)]
+        gaps = [k for k in required_item if not it.get(k)]
         review = list(e.get("needs_review", []))
         if not it.get("cert"):
             review.append("cert: not read; SKU uses a placeholder, fix before upload")

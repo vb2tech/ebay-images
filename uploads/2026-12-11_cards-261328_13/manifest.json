@@ -1,0 +1,89 @@
+{
+ "batch": "2026-12-11_cards-261328_13",
+ "group": "cards-261328",
+ "action": "Add",
+ "file": "uploads/2026-12-11_cards-261328_13/2026-12-11_cards-261328_13.xlsx",
+ "validated_xlsx": "uploads/2026-12-11_cards-261328_13/2026-12-11_cards-261328_13.xlsx",
+ "verdict": "PASS",
+ "items": [
+  {
+   "sku": "CGC-6064050141",
+   "title": "2015 Rittenhouse WNBA Amanda Zahui B. Rookie Auto RC CGC 10 Auto 10 Tulsa Shock",
+   "price": 59.99,
+   "folder": "photos/2015-Rittenhouse-WNBA-Autographs/2015-Rittenhouse-WNBA-Autographs-NNO_Amanda-Zahui-B_CGC-10_6064050141"
+  },
+  {
+   "sku": "SGC-3393801",
+   "title": "2016 Rittenhouse WNBA #29 Aerial Powers Rookie RC SGC 10 Gem Mint Dallas Wings",
+   "price": 64.99,
+   "folder": "photos/2016-Rittenhouse-WNBA/2016-Rittenhouse-WNBA-29_Aerial-Powers_SGC-10_3393801"
+  },
+  {
+   "sku": "PSA-95613587",
+   "title": "2016 Rittenhouse WNBA #90 Kayla McBride Signed Auto PSA 10 Auto 10 San Antonio",
+   "price": 99.99,
+   "folder": "photos/2016-Rittenhouse-WNBA/2016-Rittenhouse-WNBA-90_Kayla-McBride_PSA-10_95613587"
+  },
+  {
+   "sku": "SGC-9192015",
+   "title": "2016 Rittenhouse WNBA #92 Moriah Jefferson RC SGC 10 Gem Mint San Antonio UConn",
+   "price": 69.99,
+   "folder": "photos/2016-Rittenhouse-WNBA/2016-Rittenhouse-WNBA-92_Moriah-Jefferson_SGC-10_9192015"
+  },
+  {
+   "sku": "PSA-135769910",
+   "title": "2017 Rittenhouse WNBA #30 Kayla Thornton RC PSA 10 Dallas Wings Valkyries",
+   "price": 179.99,
+   "folder": "photos/2017-Rittenhouse-WNBA/2017-Rittenhouse-WNBA-30_Kayla-Thornton_PSA-10_135769910"
+  },
+  {
+   "sku": "SGC-9383685",
+   "title": "2018 Rittenhouse WNBA #100 Ariel Atkins RC SGC 10 Gem Mint Washington Mystics",
+   "price": 89.99,
+   "folder": "photos/2018-Rittenhouse-WNBA/2018-Rittenhouse-WNBA-100_Ariel-Atkins_SGC-10_9383685"
+  },
+  {
+   "sku": "PSA-80346625",
+   "title": "2018 Rittenhouse WNBA #14 Diamond DeShields RC PSA 10 Gem Mint Chicago Sky",
+   "price": 59.99,
+   "folder": "photos/2018-Rittenhouse-WNBA/2018-Rittenhouse-WNBA-14_Diamond-DeShields_PSA-10_80346625"
+  },
+  {
+   "sku": "CGC-1401018471007",
+   "title": "2018 Rittenhouse WNBA #15 Gabby Williams Rookie RC CGC 10 Gem Mint Chicago Sky",
+   "price": 249.99,
+   "folder": "photos/2018-Rittenhouse-WNBA/2018-Rittenhouse-WNBA-15_Gabby-Williams_CGC-10_1401018471007"
+  },
+  {
+   "sku": "PSA-80346628",
+   "title": "2018 Rittenhouse WNBA #21 Brionna Jones PSA 10 Gem Mint Connecticut Sun",
+   "price": 49.99,
+   "folder": "photos/2018-Rittenhouse-WNBA/2018-Rittenhouse-WNBA-21_Brionna-Jones_PSA-10_80346628"
+  },
+  {
+   "sku": "PSA-134494055",
+   "title": "2018 Rittenhouse WNBA #30 Allisha Gray PSA 10 Gem Mint Dallas Wings",
+   "price": 64.99,
+   "folder": "photos/2018-Rittenhouse-WNBA/2018-Rittenhouse-WNBA-30_Allisha-Gray_PSA-10_134494055"
+  },
+  {
+   "sku": "PSA-141764326",
+   "title": "2018 Rittenhouse WNBA #54 Kelsey Plum PSA 10 Gem Mint Las Vegas Aces",
+   "price": 99.99,
+   "folder": "photos/2018-Rittenhouse-WNBA/2018-Rittenhouse-WNBA-54_Kelsey-Plum_PSA-10_141764326"
+  },
+  {
+   "sku": "PSA-83935705",
+   "title": "2018 Rittenhouse WNBA #78 Kia Nurse RC PSA 10 Gem Mint New York Liberty UConn",
+   "price": 59.99,
+   "folder": "photos/2018-Rittenhouse-WNBA/2018-Rittenhouse-WNBA-78_Kia-Nurse_PSA-10_83935705"
+  },
+  {
+   "sku": "PSA-88464797",
+   "title": "2018 Rittenhouse WNBA #96 Jordin Canada RC PSA 10 Gem Mint Seattle Storm UCLA",
+   "price": 89.99,
+   "folder": "photos/2018-Rittenhouse-WNBA/2018-Rittenhouse-WNBA-96_Jordin-Canada_PSA-10_88464797"
+  }
+ ],
+ "shipping_profile": "Flat:USPS Parcel Se($4.99),3 business days - (ID: 205031845016)"
+}

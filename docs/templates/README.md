@@ -1,10 +1,11 @@
 # eBay templates (listing groups)
 
-Each kind of item we sell gets a **listing group**: one eBay category template plus our rules for filling it. Groups are registered in `templates/registry.json`. Today there is one:
+Each kind of item we sell gets a **listing group**: one eBay category template plus our rules for filling it. Groups are registered in `templates/registry.json`:
 
 | Group | Category | Template | Status |
 |---|---|---|---|
 | `comics-259104` | Comics & Graphic Novels (259104) | `templates/comics-259104/template.xlsx` (downloaded 2026-10-28) | Active. **Comics only.** |
+| `cards-261328` | Trading Card Singles (261328) | `templates/cards-261328/template.xlsx` (downloaded 2026-12-10) | Active. Graded sports cards; see `cards-261328-fields.md`. |
 
 ## Getting a template from eBay
 

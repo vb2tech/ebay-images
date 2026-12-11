@@ -1,0 +1,100 @@
+{
+ "sku": "PSA-88464797",
+ "template": "cards-261328",
+ "status": "exported",
+ "lot": "lot-2026-12-11-wnba-cards",
+ "item": {
+  "series": "2018 Rittenhouse WNBA",
+  "issue": "96",
+  "player": "Jordin Canada",
+  "sport": "Basketball",
+  "league": "WNBA",
+  "team": [
+   "Seattle Storm"
+  ],
+  "manufacturer": "Rittenhouse",
+  "season": "2018",
+  "year": "2018",
+  "grader": "PSA",
+  "grade": "10",
+  "cert": "88464797",
+  "parallel": "[Base]",
+  "features": [
+   "Rookie",
+   "Base Set"
+  ],
+  "autographed": false,
+  "key_notes": [
+   "2018 Rookie card",
+   "#5 overall pick, 2018 WNBA Draft (UCLA)",
+   "2018 Rittenhouse WNBA factory set limited to 500 sets"
+  ]
+ },
+ "listing": {
+  "title": "2018 Rittenhouse WNBA #96 Jordin Canada RC PSA 10 Gem Mint Seattle Storm UCLA"
+ },
+ "photos": [
+  "PSA-88464797-1.jpg",
+  "PSA-88464797-2.jpg"
+ ],
+ "pricing": {
+  "proposed": 89.99,
+  "confidence": "medium",
+  "basis": "PSA 10 listed $109 OBO (pop 16)",
+  "proposed_at": "2026-12-11",
+  "final": 89.99,
+  "approved_at": "2026-12-11"
+ },
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-11",
+   "event": "ingested",
+   "lot": "lot-2026-12-11-wnba-cards"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_proposed",
+   "price": 89.99
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_approved",
+   "price": 89.99
+  },
+  {
+   "date": "2026-12-11",
+   "event": "exported",
+   "batch": "2026-12-11_cards-261328_13",
+   "action": "Add"
+  }
+ ],
+ "photo_checks": {
+  "PSA-88464797-1.jpg": {
+   "fp": "00194209730173e171c16611661167916731663167717b616cb97cb37973e1fb",
+   "date": "2026-12-11",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2018 Rittenhouse WNBA Jordin Canada",
+    "issue": "96",
+    "grade": "10",
+    "cert": "88464797"
+   }
+  },
+  "PSA-88464797-2.jpg": {
+   "fp": "0003218d39103f003ce0396139f1b3113351b351b931b2d1b599bd29f5b9c2ff",
+   "date": "2026-12-11",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2018 Rittenhouse WNBA Jordin Canada",
+    "issue": "96",
+    "grade": "",
+    "cert": "88464797"
+   }
+  }
+ }
+}

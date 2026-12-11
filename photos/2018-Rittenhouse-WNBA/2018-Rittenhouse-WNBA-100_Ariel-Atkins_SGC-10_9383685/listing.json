@@ -1,0 +1,100 @@
+{
+ "sku": "SGC-9383685",
+ "template": "cards-261328",
+ "status": "exported",
+ "lot": "lot-2026-12-11-wnba-cards",
+ "item": {
+  "series": "2018 Rittenhouse WNBA",
+  "issue": "100",
+  "player": "Ariel Atkins",
+  "sport": "Basketball",
+  "league": "WNBA",
+  "team": [
+   "Washington Mystics"
+  ],
+  "manufacturer": "Rittenhouse",
+  "season": "2018",
+  "year": "2018",
+  "grader": "SGC",
+  "grade": "10",
+  "cert": "9383685",
+  "parallel": "[Base]",
+  "features": [
+   "Rookie",
+   "Base Set"
+  ],
+  "autographed": false,
+  "key_notes": [
+   "2018 Rookie card",
+   "#7 overall pick, 2018 WNBA Draft (Texas)",
+   "2018 Rittenhouse WNBA factory set limited to 500 sets"
+  ]
+ },
+ "listing": {
+  "title": "2018 Rittenhouse WNBA #100 Ariel Atkins RC SGC 10 Gem Mint Washington Mystics"
+ },
+ "photos": [
+  "SGC-9383685-1.jpg",
+  "SGC-9383685-2.jpg"
+ ],
+ "pricing": {
+  "proposed": 89.99,
+  "confidence": "low",
+  "basis": "PSA 10 listed $179.99; SGC priced below PSA",
+  "proposed_at": "2026-12-11",
+  "final": 89.99,
+  "approved_at": "2026-12-11"
+ },
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-11",
+   "event": "ingested",
+   "lot": "lot-2026-12-11-wnba-cards"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_proposed",
+   "price": 89.99
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_approved",
+   "price": 89.99
+  },
+  {
+   "date": "2026-12-11",
+   "event": "exported",
+   "batch": "2026-12-11_cards-261328_13",
+   "action": "Add"
+  }
+ ],
+ "photo_checks": {
+  "SGC-9383685-1.jpg": {
+   "fp": "001c000e120219f219f210d2149a577a5732539253125bd46fa57a25ef3dc17d",
+   "date": "2026-12-11",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2018 Rittenhouse WNBA Ariel Atkins",
+    "issue": "100",
+    "grade": "10",
+    "cert": "9383685"
+   }
+  },
+  "SGC-9383685-2.jpg": {
+   "fp": "005c800c3214344530e531c53165b6b5f7b5d335d335dae54f9d4fbdcdfbc3ff",
+   "date": "2026-12-11",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2018 Rittenhouse WNBA",
+    "issue": "100",
+    "grade": "10",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

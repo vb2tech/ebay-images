@@ -59,7 +59,10 @@ def folder_for(item):
     it = item["item"]
     series = slug(it["series"])
     ident = it.get("cert") or sku_of(item).split("-", 1)[1]
-    parts = [f"{series}-{slug(str(it['issue']))}", f"{it['grader']}-{it['grade']}"]
+    parts = [f"{series}-{slug(str(it['issue']))}"]
+    if it.get("player"):  # trading cards: <Set>-<card#>_<Player>_<Grader>-<grade>_<cert>
+        parts.append(slug(it["player"]))
+    parts.append(f"{it['grader']}-{it['grade']}")
     v = variant_tag(it)
     if v:
         parts.append(v)
@@ -160,11 +163,27 @@ def build_description(d, footer):
     import html
     e = html.escape
     it = d["item"]
+    if it.get("player"):
+        return build_card_description(d, footer)
     keys = "".join(f"<li>{e(k)}</li>" for k in it.get("key_notes", []))
     pages = f" &nbsp; <b>Page quality:</b> {e(it['pages'])} Pages" if it.get("pages") else ""
     return (f"<h2>{e(it['series'])} #{e(str(it['issue']))} &ndash; {e(it['grader'])} {e(str(it['grade']))}</h2>"
             f"<p><b>Publisher:</b> {e(it.get('publisher',''))} &nbsp; <b>Cover date:</b> {e(it.get('cover_date',''))}{pages}</p>"
             + (f"<p><b>Certification #:</b> {e(it['cert'])}</p>" if it.get("cert") else "")
             + (f"<p><b>Credits:</b> {e(it['credits'])}</p>" if it.get("credits") else "")
+            + (f"<ul>{keys}</ul>" if keys else "")
+            + f"<p>{e(footer)}</p>")
+
+
+def build_card_description(d, footer):
+    import html
+    e = html.escape
+    it = d["item"]
+    keys = "".join(f"<li>{e(k)}</li>" for k in it.get("key_notes", []))
+    team = it["team"] if isinstance(it.get("team"), str) else ", ".join(it.get("team") or [])
+    return (f"<h2>{e(it['series'])} #{e(str(it['issue']))} {e(it['player'])} &ndash; {e(it['grader'])} {e(str(it['grade']))}</h2>"
+            f"<p><b>Set:</b> {e(it['series'])} &nbsp; <b>Card #:</b> {e(str(it['issue']))} &nbsp; <b>Team:</b> {e(team)}</p>"
+            + (f"<p><b>Grader:</b> {e(it['grader'])} &nbsp; <b>Grade:</b> {e(str(it['grade']))}"
+               + (f" &nbsp; <b>Certification #:</b> {e(it['cert'])}" if it.get("cert") else "") + "</p>")
             + (f"<ul>{keys}</ul>" if keys else "")
             + f"<p>{e(footer)}</p>")

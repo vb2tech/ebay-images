@@ -1,0 +1,100 @@
+{
+ "sku": "SGC-3393801",
+ "template": "cards-261328",
+ "status": "exported",
+ "lot": "lot-2026-12-11-wnba-cards",
+ "item": {
+  "series": "2016 Rittenhouse WNBA",
+  "issue": "29",
+  "player": "Aerial Powers",
+  "sport": "Basketball",
+  "league": "WNBA",
+  "team": [
+   "Dallas Wings"
+  ],
+  "manufacturer": "Rittenhouse",
+  "season": "2016",
+  "year": "2016",
+  "grader": "SGC",
+  "grade": "10",
+  "cert": "3393801",
+  "parallel": "[Base]",
+  "features": [
+   "Rookie",
+   "Base Set"
+  ],
+  "autographed": false,
+  "key_notes": [
+   "2016 Rookie card",
+   "#5 overall pick, 2016 WNBA Draft (Michigan State)",
+   "2016 WNBA All-Rookie Team"
+  ]
+ },
+ "listing": {
+  "title": "2016 Rittenhouse WNBA #29 Aerial Powers Rookie RC SGC 10 Gem Mint Dallas Wings"
+ },
+ "photos": [
+  "SGC-3393801-1.jpg",
+  "SGC-3393801-2.jpg"
+ ],
+ "pricing": {
+  "proposed": 64.99,
+  "confidence": "medium",
+  "basis": "Raw sold $47.40 (Jun 2026)",
+  "proposed_at": "2026-12-11",
+  "final": 64.99,
+  "approved_at": "2026-12-11"
+ },
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-11",
+   "event": "ingested",
+   "lot": "lot-2026-12-11-wnba-cards"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_proposed",
+   "price": 64.99
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_approved",
+   "price": 64.99
+  },
+  {
+   "date": "2026-12-11",
+   "event": "exported",
+   "batch": "2026-12-11_cards-261328_13",
+   "action": "Add"
+  }
+ ],
+ "photo_checks": {
+  "SGC-3393801-1.jpg": {
+   "fp": "00070003426957a551a552f552355725776573237b6379ebef4bea6be57bcfff",
+   "date": "2026-12-11",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2016 Rittenhouse WNBA Aerial Powers",
+    "issue": "29",
+    "grade": "10",
+    "cert": "3393801"
+   }
+  },
+  "SGC-3393801-2.jpg": {
+   "fp": "00060011010d1a251c451d65d9e5513559b559b559b579e36f9b6fbbe37bc3ff",
+   "date": "2026-12-11",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2016 Rittenhouse WNBA",
+    "issue": "29",
+    "grade": "10",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

@@ -4,7 +4,9 @@
   "groups": {
     "comics-259104": {
       "label": "Graded comics (CGC / CBCS / PGX)",
-      "category_ids": ["259104"],
+      "category_ids": [
+        "259104"
+      ],
       "category_name": "/Collectibles/Comic Books & Memorabilia/Comics/Comics & Graphic Novels",
       "template": "templates/comics-259104/template.xlsx",
       "rules": "templates/comics-259104/field_rules.json",
@@ -12,6 +14,19 @@
       "fields_doc": "docs/templates/comics-259104-fields.md",
       "downloaded": "2026-10-28",
       "notes": "Comics only. Business-policy dropdowns are baked in at download time; re-download after changing policies."
+    },
+    "cards-261328": {
+      "label": "Graded sports trading cards (PSA / CGC / BGS / SGC)",
+      "category_ids": [
+        "261328"
+      ],
+      "category_name": "/Sports Mem, Cards & Fan Shop/Sports Trading Cards/Trading Card Singles",
+      "template": "templates/cards-261328/template.xlsx",
+      "rules": "templates/cards-261328/field_rules.json",
+      "defaults": "templates/cards-261328/listing_defaults.json",
+      "fields_doc": "docs/templates/cards-261328-fields.md",
+      "downloaded": "2026-12-10",
+      "notes": "eBay's sports-card template; also lists lots (261329), sealed boxes (261332), packs (261331) and price guides (170135). Graded cards use condition 2750 with descriptors (grader, grade, cert)."
     }
   }
 }

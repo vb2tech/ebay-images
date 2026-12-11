@@ -1,0 +1,100 @@
+{
+ "sku": "PSA-95613587",
+ "template": "cards-261328",
+ "status": "exported",
+ "lot": "lot-2026-12-11-wnba-cards",
+ "item": {
+  "series": "2016 Rittenhouse WNBA",
+  "issue": "90",
+  "player": "Kayla McBride",
+  "sport": "Basketball",
+  "league": "WNBA",
+  "team": [
+   "San Antonio Stars"
+  ],
+  "manufacturer": "Rittenhouse",
+  "season": "2016",
+  "year": "2016",
+  "grader": "PSA",
+  "grade": "10",
+  "cert": "95613587",
+  "parallel": "[Base]",
+  "features": [
+   "Base Set"
+  ],
+  "autographed": true,
+  "key_notes": [
+   "Hand-signed; autograph authenticated by PSA/DNA",
+   "Card graded PSA 10, autograph graded 10"
+  ]
+ },
+ "listing": {
+  "title": "2016 Rittenhouse WNBA #90 Kayla McBride Signed Auto PSA 10 Auto 10 San Antonio"
+ },
+ "photos": [
+  "PSA-95613587-1.jpg",
+  "PSA-95613587-2.jpg"
+ ],
+ "pricing": {
+  "proposed": 99.99,
+  "confidence": "low",
+  "basis": "No sales found for this signed card; PSA-certified signed 2016 Rittenhouse cards listed ~$75-150",
+  "proposed_at": "2026-12-11",
+  "final": 99.99,
+  "approved_at": "2026-12-11"
+ },
+ "needs_review": [
+  "autograph is after-market (signed base card), not a pack-issued auto"
+ ],
+ "history": [
+  {
+   "date": "2026-12-11",
+   "event": "ingested",
+   "lot": "lot-2026-12-11-wnba-cards"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_proposed",
+   "price": 99.99
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_approved",
+   "price": 99.99
+  },
+  {
+   "date": "2026-12-11",
+   "event": "exported",
+   "batch": "2026-12-11_cards-261328_13",
+   "action": "Add"
+  }
+ ],
+ "photo_checks": {
+  "PSA-95613587-1.jpg": {
+   "fp": "00164119610160b1687161b16c916d916633669372f372736cbb74e37b73c7ff",
+   "date": "2026-12-11",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2016 Rittenhouse WNBA Kayla McBride",
+    "issue": "90",
+    "grade": "10",
+    "cert": "95613587"
+   }
+  },
+  "PSA-95613587-2.jpg": {
+   "fp": "0201420970016e116f8173e161d173517311733373336ae369337b5beb7b85ff",
+   "date": "2026-12-11",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2016 Rittenhouse WNBA Kayla McBride",
+    "issue": "90",
+    "grade": "",
+    "cert": "95613587"
+   }
+  }
+ }
+}

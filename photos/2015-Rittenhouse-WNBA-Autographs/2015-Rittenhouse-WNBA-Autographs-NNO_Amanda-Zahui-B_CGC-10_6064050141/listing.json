@@ -1,0 +1,101 @@
+{
+ "sku": "CGC-6064050141",
+ "template": "cards-261328",
+ "status": "exported",
+ "lot": "lot-2026-12-11-wnba-cards",
+ "item": {
+  "series": "2015 Rittenhouse WNBA Autographs",
+  "issue": "NNO",
+  "player": "Amanda Zahui B.",
+  "sport": "Basketball",
+  "league": "WNBA",
+  "team": [
+   "Tulsa Shock"
+  ],
+  "manufacturer": "Rittenhouse",
+  "season": "2015",
+  "year": "2015",
+  "grader": "CGC",
+  "grade": "10",
+  "cert": "6064050141",
+  "parallel": "[Base]",
+  "features": [
+   "Rookie",
+   "Autographed"
+  ],
+  "autographed": true,
+  "key_notes": [
+   "Rittenhouse certified rookie autograph",
+   "#2 overall pick, 2015 WNBA Draft",
+   "Card graded CGC 10, autograph graded 10"
+  ],
+  "set": "2015 Rittenhouse WNBA"
+ },
+ "listing": {
+  "title": "2015 Rittenhouse WNBA Amanda Zahui B. Rookie Auto RC CGC 10 Auto 10 Tulsa Shock"
+ },
+ "photos": [
+  "CGC-6064050141-1.jpg",
+  "CGC-6064050141-2.jpg"
+ ],
+ "pricing": {
+  "proposed": 59.99,
+  "confidence": "low",
+  "basis": "Raw sealed rookie auto listed ~$30; graded 10/10 premium",
+  "proposed_at": "2026-12-11",
+  "final": 59.99,
+  "approved_at": "2026-12-11"
+ },
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-11",
+   "event": "ingested",
+   "lot": "lot-2026-12-11-wnba-cards"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_proposed",
+   "price": 59.99
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_approved",
+   "price": 59.99
+  },
+  {
+   "date": "2026-12-11",
+   "event": "exported",
+   "batch": "2026-12-11_cards-261328_13",
+   "action": "Add"
+  }
+ ],
+ "photo_checks": {
+  "CGC-6064050141-1.jpg": {
+   "fp": "00090111769132513461375133313133733171317cf17ac97c216e29e13bc5ff",
+   "date": "2026-12-11",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2015 Rittenhouse WNBA Autographs Amanda Zahui B.",
+    "issue": "",
+    "grade": "10",
+    "cert": "6064050141"
+   }
+  },
+  "CGC-6064050141-2.jpg": {
+   "fp": "000c40097501745174d13711359133717173797374e3732378337c33fb0381ff",
+   "date": "2026-12-11",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2015 Rittenhouse WNBA Autographs",
+    "issue": "",
+    "grade": "10",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

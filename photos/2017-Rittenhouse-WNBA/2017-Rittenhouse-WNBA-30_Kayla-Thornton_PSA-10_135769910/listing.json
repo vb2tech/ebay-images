@@ -1,0 +1,101 @@
+{
+ "sku": "PSA-135769910",
+ "template": "cards-261328",
+ "status": "exported",
+ "lot": "lot-2026-12-11-wnba-cards",
+ "item": {
+  "series": "2017 Rittenhouse WNBA",
+  "issue": "30",
+  "player": "Kayla Thornton",
+  "sport": "Basketball",
+  "league": "WNBA",
+  "team": [
+   "Dallas Wings"
+  ],
+  "manufacturer": "Rittenhouse",
+  "season": "2017",
+  "year": "2017",
+  "grader": "PSA",
+  "grade": "10",
+  "cert": "135769910",
+  "parallel": "[Base]",
+  "features": [
+   "Rookie",
+   "Base Set"
+  ],
+  "autographed": false,
+  "key_notes": [
+   "First Rittenhouse card (2016 season DNP on the back)",
+   "2025 WNBA All-Star, Golden State Valkyries"
+  ]
+ },
+ "listing": {
+  "title": "2017 Rittenhouse WNBA #30 Kayla Thornton RC PSA 10 Dallas Wings Valkyries"
+ },
+ "photos": [
+  "PSA-135769910-1.jpg",
+  "PSA-135769910-2.jpg"
+ ],
+ "pricing": {
+  "proposed": 179.99,
+  "confidence": "medium",
+  "basis": "SportsCardsPro PSA 10 value $187.50",
+  "proposed_at": "2026-12-11",
+  "final": 179.99,
+  "approved_at": "2026-12-11"
+ },
+ "needs_review": [
+  "features: eBay catalog lists Rookie; Beckett checklist doesn't mark RC"
+ ],
+ "history": [
+  {
+   "date": "2026-12-11",
+   "event": "ingested",
+   "lot": "lot-2026-12-11-wnba-cards"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_proposed",
+   "price": 179.99
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_approved",
+   "price": 179.99
+  },
+  {
+   "date": "2026-12-11",
+   "event": "exported",
+   "batch": "2026-12-11_cards-261328_13",
+   "action": "Add"
+  }
+ ],
+ "photo_checks": {
+  "PSA-135769910-1.jpg": {
+   "fp": "0002403960c16481693169c962d96613673367336693751364b3fca3e37383ff",
+   "date": "2026-12-11",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2017 Rittenhouse WNBA Kayla Thornton",
+    "issue": "30",
+    "grade": "10",
+    "cert": "135769910"
+   }
+  },
+  "PSA-135769910-2.jpg": {
+   "fp": "00030009202137d13549358936d9319931593659b299bbb1b599ad29f53bc2ff",
+   "date": "2026-12-11",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2017 Rittenhouse WNBA Kayla Thornton",
+    "issue": "30",
+    "grade": "",
+    "cert": "135769910"
+   }
+  }
+ }
+}

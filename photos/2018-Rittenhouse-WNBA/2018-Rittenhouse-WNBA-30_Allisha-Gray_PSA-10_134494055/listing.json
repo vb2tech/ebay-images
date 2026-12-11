@@ -1,0 +1,97 @@
+{
+ "sku": "PSA-134494055",
+ "template": "cards-261328",
+ "status": "exported",
+ "lot": "lot-2026-12-11-wnba-cards",
+ "item": {
+  "series": "2018 Rittenhouse WNBA",
+  "issue": "30",
+  "player": "Allisha Gray",
+  "sport": "Basketball",
+  "league": "WNBA",
+  "team": [
+   "Dallas Wings"
+  ],
+  "manufacturer": "Rittenhouse",
+  "season": "2018",
+  "year": "2018",
+  "grader": "PSA",
+  "grade": "10",
+  "cert": "134494055",
+  "parallel": "[Base]",
+  "features": [
+   "Base Set"
+  ],
+  "autographed": false,
+  "key_notes": [
+   "2018 Rittenhouse WNBA factory set limited to 500 sets"
+  ]
+ },
+ "listing": {
+  "title": "2018 Rittenhouse WNBA #30 Allisha Gray PSA 10 Gem Mint Dallas Wings"
+ },
+ "photos": [
+  "PSA-134494055-1.jpg",
+  "PSA-134494055-2.jpg"
+ ],
+ "pricing": {
+  "proposed": 64.99,
+  "confidence": "low",
+  "basis": "No PSA 10 sales found; 2018 PSA 10 vets listed ~$50-70",
+  "proposed_at": "2026-12-11",
+  "final": 64.99,
+  "approved_at": "2026-12-11"
+ },
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-11",
+   "event": "ingested",
+   "lot": "lot-2026-12-11-wnba-cards"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_proposed",
+   "price": 64.99
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_approved",
+   "price": 64.99
+  },
+  {
+   "date": "2026-12-11",
+   "event": "exported",
+   "batch": "2026-12-11_cards-261328_13",
+   "action": "Add"
+  }
+ ],
+ "photo_checks": {
+  "PSA-134494055-1.jpg": {
+   "fp": "100340196801798179c174d170f972797131731973197b31eec9fed1fd31c1ff",
+   "date": "2026-12-11",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2018 Rittenhouse WNBA Allisha Gray",
+    "issue": "30",
+    "grade": "10",
+    "cert": "134494055"
+   }
+  },
+  "PSA-134494055-2.jpg": {
+   "fp": "000740296001770176a179c174e1723173317333733372e36913e97beb5b84ff",
+   "date": "2026-12-11",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2018 Rittenhouse WNBA Allisha Gray",
+    "issue": "30",
+    "grade": "",
+    "cert": "134494055"
+   }
+  }
+ }
+}

@@ -1,0 +1,100 @@
+{
+ "sku": "CGC-1401018471007",
+ "template": "cards-261328",
+ "status": "exported",
+ "lot": "lot-2026-12-11-wnba-cards",
+ "item": {
+  "series": "2018 Rittenhouse WNBA",
+  "issue": "15",
+  "player": "Gabby Williams",
+  "sport": "Basketball",
+  "league": "WNBA",
+  "team": [
+   "Chicago Sky"
+  ],
+  "manufacturer": "Rittenhouse",
+  "season": "2018",
+  "year": "2018",
+  "grader": "CGC",
+  "grade": "10",
+  "cert": "1401018471007",
+  "parallel": "[Base]",
+  "features": [
+   "Rookie",
+   "Base Set"
+  ],
+  "autographed": false,
+  "key_notes": [
+   "2018 Rookie card",
+   "#4 overall pick, 2018 WNBA Draft (Connecticut)",
+   "2018 Rittenhouse WNBA factory set limited to 500 sets"
+  ]
+ },
+ "listing": {
+  "title": "2018 Rittenhouse WNBA #15 Gabby Williams Rookie RC CGC 10 Gem Mint Chicago Sky"
+ },
+ "photos": [
+  "CGC-1401018471007-1.jpg",
+  "CGC-1401018471007-2.jpg"
+ ],
+ "pricing": {
+  "proposed": 249.99,
+  "confidence": "medium",
+  "basis": "PSA 10 sold $309 (Jun 2026); raw $165-340 (2026); CGC priced below PSA",
+  "proposed_at": "2026-12-11",
+  "final": 249.99,
+  "approved_at": "2026-12-11"
+ },
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-11",
+   "event": "ingested",
+   "lot": "lot-2026-12-11-wnba-cards"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_proposed",
+   "price": 249.99
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_approved",
+   "price": 249.99
+  },
+  {
+   "date": "2026-12-11",
+   "event": "exported",
+   "batch": "2026-12-11_cards-261328_13",
+   "action": "Add"
+  }
+ ],
+ "photo_checks": {
+  "CGC-1401018471007-1.jpg": {
+   "fp": "0003002933e132e135e1373126333633763373b373a37c537c436e73e373c2ff",
+   "date": "2026-12-11",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2018 Rittenhouse WNBA Gabby Williams",
+    "issue": "15",
+    "grade": "10",
+    "cert": "1401018471007"
+   }
+  },
+  "CGC-1401018471007-2.jpg": {
+   "fp": "00195011751174c17401716133b1333173317331713177b17cf174b3f733c1ff",
+   "date": "2026-12-11",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2018 Rittenhouse WNBA",
+    "issue": "15",
+    "grade": "10",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

@@ -1,0 +1,98 @@
+{
+ "sku": "PSA-141764326",
+ "template": "cards-261328",
+ "status": "exported",
+ "lot": "lot-2026-12-11-wnba-cards",
+ "item": {
+  "series": "2018 Rittenhouse WNBA",
+  "issue": "54",
+  "player": "Kelsey Plum",
+  "sport": "Basketball",
+  "league": "WNBA",
+  "team": [
+   "Las Vegas Aces"
+  ],
+  "manufacturer": "Rittenhouse",
+  "season": "2018",
+  "year": "2018",
+  "grader": "PSA",
+  "grade": "10",
+  "cert": "141764326",
+  "parallel": "[Base]",
+  "features": [
+   "Base Set"
+  ],
+  "autographed": false,
+  "key_notes": [
+   "First Las Vegas Aces season",
+   "2018 Rittenhouse WNBA factory set limited to 500 sets"
+  ]
+ },
+ "listing": {
+  "title": "2018 Rittenhouse WNBA #54 Kelsey Plum PSA 10 Gem Mint Las Vegas Aces"
+ },
+ "photos": [
+  "PSA-141764326-1.jpg",
+  "PSA-141764326-2.jpg"
+ ],
+ "pricing": {
+  "proposed": 99.99,
+  "confidence": "low",
+  "basis": "No PSA 10 sales found; star-tier 2018 PSA 10 (Stewart) $134-194",
+  "proposed_at": "2026-12-11",
+  "final": 99.99,
+  "approved_at": "2026-12-11"
+ },
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-11",
+   "event": "ingested",
+   "lot": "lot-2026-12-11-wnba-cards"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_proposed",
+   "price": 99.99
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_approved",
+   "price": 99.99
+  },
+  {
+   "date": "2026-12-11",
+   "event": "exported",
+   "batch": "2026-12-11_cards-261328_13",
+   "action": "Add"
+  }
+ ],
+ "photo_checks": {
+  "PSA-141764326-1.jpg": {
+   "fp": "000320097a0179813861325131b17371731173317271f9a1f6d9fcb3f17bc3ff",
+   "date": "2026-12-11",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2018 Rittenhouse WNBA Kelsey Plum",
+    "issue": "54",
+    "grade": "10",
+    "cert": "141764326"
+   }
+  },
+  "PSA-141764326-2.jpg": {
+   "fp": "00050001300939113bd13cf139b1395138b1b931b931fad9f5bbf5abd3ff85ff",
+   "date": "2026-12-11",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2018 Rittenhouse WNBA Kelsey Plum",
+    "issue": "54",
+    "grade": "",
+    "cert": "141764326"
+   }
+  }
+ }
+}

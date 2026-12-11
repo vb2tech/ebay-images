@@ -1,0 +1,100 @@
+{
+ "sku": "SGC-9192015",
+ "template": "cards-261328",
+ "status": "exported",
+ "lot": "lot-2026-12-11-wnba-cards",
+ "item": {
+  "series": "2016 Rittenhouse WNBA",
+  "issue": "92",
+  "player": "Moriah Jefferson",
+  "sport": "Basketball",
+  "league": "WNBA",
+  "team": [
+   "San Antonio Stars"
+  ],
+  "manufacturer": "Rittenhouse",
+  "season": "2016",
+  "year": "2016",
+  "grader": "SGC",
+  "grade": "10",
+  "cert": "9192015",
+  "parallel": "[Base]",
+  "features": [
+   "Rookie",
+   "Base Set"
+  ],
+  "autographed": false,
+  "key_notes": [
+   "2016 Rookie card",
+   "#2 overall pick, 2016 WNBA Draft (Connecticut)",
+   "2016 WNBA All-Rookie Team"
+  ]
+ },
+ "listing": {
+  "title": "2016 Rittenhouse WNBA #92 Moriah Jefferson RC SGC 10 Gem Mint San Antonio UConn"
+ },
+ "photos": [
+  "SGC-9192015-1.jpg",
+  "SGC-9192015-2.jpg"
+ ],
+ "pricing": {
+  "proposed": 69.99,
+  "confidence": "low",
+  "basis": "No graded sales found; 2016 RC raw (Powers) sold $47.40 (Jun 2026)",
+  "proposed_at": "2026-12-11",
+  "final": 69.99,
+  "approved_at": "2026-12-11"
+ },
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-11",
+   "event": "ingested",
+   "lot": "lot-2026-12-11-wnba-cards"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_proposed",
+   "price": 69.99
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_approved",
+   "price": 69.99
+  },
+  {
+   "date": "2026-12-11",
+   "event": "exported",
+   "batch": "2026-12-11_cards-261328_13",
+   "action": "Add"
+  }
+ ],
+ "photo_checks": {
+  "SGC-9192015-1.jpg": {
+   "fp": "0018480c541057925590129050d054f05671539153b178f56b656a65e13d837f",
+   "date": "2026-12-11",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2016 Rittenhouse WNBA Moriah Jefferson",
+    "issue": "92",
+    "grade": "10",
+    "cert": "9192015"
+   }
+  },
+  "SGC-9192015-2.jpg": {
+   "fp": "00064249500516451d451225132551b551b5513551355ae74fb94fbbe9fbc3ff",
+   "date": "2026-12-11",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2016 Rittenhouse WNBA",
+    "issue": "92",
+    "grade": "10",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

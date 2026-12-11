@@ -98,7 +98,7 @@ def read_rows(path):
     return header, body, wb
 
 
-def load_lookups(wb, template):
+def load_lookups(wb, template, category_id=None):
     src = wb
     if src is None or "Categories" not in src.sheet_names:
         if not template:
@@ -120,8 +120,17 @@ def load_lookups(wb, template):
     aspects = {}
     for r in sheet("Aspects"):
         if len(r) > 5 and re.fullmatch(r"\d+", norm(r[0])) and norm(r[1]).startswith("C:"):
+            # a template can cover several categories that share aspect names: keep this group's category
+            if category_id and norm(r[0]) != str(category_id):
+                continue
             aspects[norm(r[1])] = {"level": norm(r[4]), "values": {norm(x) for x in r[5:] if norm(x)}}
-    return {"categories": cats, "policies": pol, "aspects": aspects}
+    descriptors = {}  # (category, condition) -> {"Grade - (ID: 27502)": {"required": bool, "closed": bool, "values": set}}
+    for r in sheet("ConditionDescriptors")[1:]:
+        if len(r) > 6 and norm(r[0]) and norm(r[2]):
+            descriptors.setdefault((norm(r[0]), norm(r[1])), {})[norm(r[2])] = {
+                "required": norm(r[5]).lower() == "true", "closed": norm(r[6]).lower() == "true",
+                "values": {norm(x) for x in r[7:] if norm(x)}}
+    return {"categories": cats, "policies": pol, "aspects": aspects, "descriptors": descriptors}
 
 
 # ----------------------------------------------------------------------------- validator
@@ -153,7 +162,7 @@ def validate(path, rules, template=None, strict=False, repo=None, check_urls=Fal
     header, body, wb = read_rows(path)
     keys = [header_key(h) for h in header]
     idx = {k: i for i, k in enumerate(keys) if k}
-    look = load_lookups(wb, template)
+    look = load_lookups(wb, template, rules.get("template", {}).get("category_id"))
     today = today or dt.date.today()
     tiers_seen = {}
 
@@ -275,6 +284,27 @@ def validate(path, rules, template=None, strict=False, repo=None, check_urls=Fal
                 A("ERROR", "Quantity", f"Quantity '{q}' must be a whole number of at least 1.")
             elif int(q) != rules["fields"]["Quantity"].get("project_expect", int(q)):
                 A("WARNING", "Quantity", f"Quantity {q}: graded slabs are unique, expected 1.")
+
+        # --- condition descriptors (trading cards: grader / grade / cert for 2750-Graded)
+        if look and look.get("descriptors"):
+            cnum = (re.match(r"\d+", g(vals, "Condition ID")) or [None])[0]
+            catid = cid or ((look["categories"].get(cname) or {}).get("id", ""))
+            want = look["descriptors"].get((catid, cnum or ""), {})
+            for k in idx:
+                if not re.match(r"CDA?:", k):
+                    continue
+                dname = re.sub(r"^CDA?:", "", k).strip()
+                v = g(vals, k)
+                d = want.get(dname)
+                if v and not d:
+                    A("ERROR", k, f"'{dname}' doesn't apply to condition {g(vals, 'Condition ID') or '(none)'}.", "Clear it, or fix the Condition ID.")
+                elif d and d["required"] and not v:
+                    A("ERROR", k, f"Required for condition {g(vals, 'Condition ID')}.", "Pick a value from the dropdown.")
+                elif d and v and d["closed"] and d["values"] and v not in d["values"]:
+                    A("ERROR", k, f"'{v}' isn't one of eBay's values.", "Use the dropdown text exactly, e.g. '10 - (ID: 275020)'.")
+            for dname, d in want.items():
+                if d["required"] and not any(re.sub(r"^CDA?:", "", k).strip() == dname for k in idx):
+                    A("ERROR", f"CD:{dname}", f"Condition {g(vals, 'Condition ID')} needs a '{dname}' column.", "Start from eBay's template.")
 
         # --- photos
         urls = g(vals, "Item photo URL")
@@ -514,28 +544,31 @@ def validate(path, rules, template=None, strict=False, repo=None, check_urls=Fal
                 A("WARNING", "Custom label (SKU)", f"SKU '{sku}' doesn't follow <Grader>-<cert>.")
 
         # --- project consistency (graded comics)
-        grade_txt = g(vals, "C:Grade")
+        cd_grade = next((g(vals, k) for k in idx if k.startswith("CD:Grade")), "")
+        grade_txt = g(vals, "C:Grade") or cd_grade
         m = re.match(r"(\d+(?:\.\d)?)", grade_txt)
         if m:
             gnum = float(m.group(1))
             if rules.get("project_checks", {}).get("title_mentions_grade") and title:
-                tg = re.search(r"\b(CGC|CBCS|PGX|PSA)\s+(\d+(?:\.\d)?)\b", title)
+                tg = re.search(r"\b(CGC|CBCS|PGX|PSA|BGS|SGC|CSG|TAG|HGA)\s+(\d+(?:\.\d)?)\b", title)
                 if not tg:
                     A("WARNING", "Title", "Title doesn't show the grader and grade (e.g. 'CGC 9.8').")
                 elif abs(float(tg.group(2)) - gnum) > 0.001:
                     A("ERROR", "Title", f"Title says {tg.group(1)} {tg.group(2)} but C:Grade is {grade_txt}.")
-            if cond_id:
+            if cond_id and rules.get("project_checks", {}).get("condition_from_grade"):
                 want = next(c for lo, c in rules["project_checks"]["condition_from_grade"] if gnum >= lo)
                 if cond_id != want:
                     A("WARNING", "Condition ID", f"Grade {gnum} usually maps to condition {want}, not {cond_id}.")
-        grader = g(vals, "C:Professional Grader")
+        grader = g(vals, "C:Professional Grader") or next((g(vals, k) for k in idx if k.startswith("CD:Professional Grader")), "")
         if grader and sku:
             short = re.search(r"\(([A-Z]+)\)", grader)
             if short and not sku.startswith(short.group(1) + "-"):
                 A("WARNING", "Custom label (SKU)", f"SKU {sku} doesn't start with grader {short.group(1)}.")
-        cert = g(vals, "C:Certification Number")
+        cert_col = "C:Certification Number" if g(vals, "C:Certification Number") else \
+            next((k for k in idx if k.startswith("CDA:Certification Number")), "C:Certification Number")
+        cert = g(vals, cert_col)
         if cert and sku and cert.replace(" ", "") not in sku:
-            A("WARNING", "C:Certification Number", f"Cert {cert} doesn't appear in SKU {sku}.")
+            A("WARNING", cert_col, f"Cert {cert} doesn't appear in SKU {sku}.")
         year, era = g(vals, "C:Publication Year"), g(vals, "C:Era")
         ey = re.search(r"\((\d{4})-(\d{2,4}|Now)\)", era)
         if year.isdigit() and ey:

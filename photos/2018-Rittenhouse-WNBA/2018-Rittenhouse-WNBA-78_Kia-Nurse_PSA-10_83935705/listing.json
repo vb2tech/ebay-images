@@ -1,0 +1,100 @@
+{
+ "sku": "PSA-83935705",
+ "template": "cards-261328",
+ "status": "exported",
+ "lot": "lot-2026-12-11-wnba-cards",
+ "item": {
+  "series": "2018 Rittenhouse WNBA",
+  "issue": "78",
+  "player": "Kia Nurse",
+  "sport": "Basketball",
+  "league": "WNBA",
+  "team": [
+   "New York Liberty"
+  ],
+  "manufacturer": "Rittenhouse",
+  "season": "2018",
+  "year": "2018",
+  "grader": "PSA",
+  "grade": "10",
+  "cert": "83935705",
+  "parallel": "[Base]",
+  "features": [
+   "Rookie",
+   "Base Set"
+  ],
+  "autographed": false,
+  "key_notes": [
+   "2018 Rookie card",
+   "#10 overall pick, 2018 WNBA Draft (Connecticut)",
+   "2018 Rittenhouse WNBA factory set limited to 500 sets"
+  ]
+ },
+ "listing": {
+  "title": "2018 Rittenhouse WNBA #78 Kia Nurse RC PSA 10 Gem Mint New York Liberty UConn"
+ },
+ "photos": [
+  "PSA-83935705-1.jpg",
+  "PSA-83935705-2.jpg"
+ ],
+ "pricing": {
+  "proposed": 59.99,
+  "confidence": "low",
+  "basis": "No PSA 10 sales found; 2018 rookie PSA 10s (DeShields) $50-65",
+  "proposed_at": "2026-12-11",
+  "final": 59.99,
+  "approved_at": "2026-12-11"
+ },
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-11",
+   "event": "ingested",
+   "lot": "lot-2026-12-11-wnba-cards"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_proposed",
+   "price": 59.99
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_approved",
+   "price": 59.99
+  },
+  {
+   "date": "2026-12-11",
+   "event": "exported",
+   "batch": "2026-12-11_cards-261328_13",
+   "action": "Add"
+  }
+ ],
+ "photo_checks": {
+  "PSA-83935705-1.jpg": {
+   "fp": "00074019710179c1702174b174d171f177b176b372b36f637693fc93f17bc3ff",
+   "date": "2026-12-11",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2018 Rittenhouse WNBA Kia Nurse",
+    "issue": "78",
+    "grade": "10",
+    "cert": "83935705"
+   }
+  },
+  "PSA-83935705-2.jpg": {
+   "fp": "0003400972017d4171c179c175a1e63177b17731723177e36f9b7b7b6b7be4ff",
+   "date": "2026-12-11",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2018 Rittenhouse WNBA Kia Nurse",
+    "issue": "78",
+    "grade": "",
+    "cert": "83935705"
+   }
+  }
+ }
+}

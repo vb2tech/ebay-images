@@ -1,0 +1,98 @@
+{
+ "sku": "PSA-80346628",
+ "template": "cards-261328",
+ "status": "exported",
+ "lot": "lot-2026-12-11-wnba-cards",
+ "item": {
+  "series": "2018 Rittenhouse WNBA",
+  "issue": "21",
+  "player": "Brionna Jones",
+  "sport": "Basketball",
+  "league": "WNBA",
+  "team": [
+   "Connecticut Sun"
+  ],
+  "manufacturer": "Rittenhouse",
+  "season": "2018",
+  "year": "2018",
+  "grader": "PSA",
+  "grade": "10",
+  "cert": "80346628",
+  "parallel": "[Base]",
+  "features": [
+   "Base Set"
+  ],
+  "autographed": false,
+  "key_notes": [
+   "2021 WNBA Most Improved Player",
+   "2018 Rittenhouse WNBA factory set limited to 500 sets"
+  ]
+ },
+ "listing": {
+  "title": "2018 Rittenhouse WNBA #21 Brionna Jones PSA 10 Gem Mint Connecticut Sun"
+ },
+ "photos": [
+  "PSA-80346628-1.jpg",
+  "PSA-80346628-2.jpg"
+ ],
+ "pricing": {
+  "proposed": 49.99,
+  "confidence": "low",
+  "basis": "No sales found; 2018 PSA 10 vets listed ~$50-70",
+  "proposed_at": "2026-12-11",
+  "final": 49.99,
+  "approved_at": "2026-12-11"
+ },
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-11",
+   "event": "ingested",
+   "lot": "lot-2026-12-11-wnba-cards"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_proposed",
+   "price": 49.99
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_approved",
+   "price": 49.99
+  },
+  {
+   "date": "2026-12-11",
+   "event": "exported",
+   "batch": "2026-12-11_cards-261328_13",
+   "action": "Add"
+  }
+ ],
+ "photo_checks": {
+  "PSA-80346628-1.jpg": {
+   "fp": "0006401960017381734172c1619173b173336633723376236cb37ca3f97382ff",
+   "date": "2026-12-11",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2018 Rittenhouse WNBA Brionna Jones",
+    "issue": "21",
+    "grade": "10",
+    "cert": "80346628"
+   }
+  },
+  "PSA-80346628-2.jpg": {
+   "fp": "00036009700177017781784173717231723172b173b373f3699be97beb3b96ff",
+   "date": "2026-12-11",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2018 Rittenhouse WNBA Brionna Jones",
+    "issue": "21",
+    "grade": "",
+    "cert": "80346628"
+   }
+  }
+ }
+}
