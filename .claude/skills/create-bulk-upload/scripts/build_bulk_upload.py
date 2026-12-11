@@ -180,6 +180,8 @@ def main():
             hdr_k("CDA:Certification Number"): it.get("cert", ""),
             "Description": d.get("listing", {}).get("description") or L.build_description(d, D["description_footer"]),
             "Format": D["format"], "Duration": D["duration"], "Best Offer Enabled": (D["best_offer_enabled"], True),
+            **({"Minimum Best Offer Price": (L.money(d["pricing"]["floor"]), True)} if d["pricing"].get("floor") else {}),
+            **({"Best Offer Auto Accept Price": (L.money(d["pricing"]["auto_accept"]), True)} if d["pricing"].get("auto_accept") else {}),
             "Location": location, "Shipping profile name": ship, "Return profile name": ret, "Payment profile name": pay,
             "C:Sport": it.get("sport", ""), "C:Player/Athlete": it.get("player", ""), "C:Season": str(it.get("season", "")),
             "C:Manufacturer": it.get("manufacturer", ""), "C:Parallel/Variety": it.get("parallel") or "[Base]",

@@ -107,7 +107,7 @@ footer{font-size:13px;color:var(--mute)}
   <div class="eyebrow">Ebay Listing creation · project map</div>
   <h1>eBay Listing Ecosystem</h1>
   <p class="lede">Photos of graded comics and sports cards go in; a validated eBay bulk upload file comes out. This page lists every skill, what each new chat can reach, where item data lives, and what's still open. It's updated whenever the pipeline changes.</p>
-  <div class="meta"><span>Version <span class="mono">0.8</span></span><span>Updated <span class="mono">2026-12-11</span></span><span>Repo <span class="mono">vb2tech/ebay-images</span></span></div>
+  <div class="meta"><span>Version <span class="mono">0.9</span></span><span>Updated <span class="mono">2026-12-11</span></span><span>Repo <span class="mono">vb2tech/ebay-images</span></span></div>
 </header>
 
 <div class="stats" aria-label="Current numbers">
@@ -255,6 +255,7 @@ footer{font-size:13px;color:var(--mute)}
   <div class="band"><h2 id="log-h">Changelog</h2><span class="tag">newest first</span></div>
   <div class="body log">
     <div><time>2026-11-04</time><span>New <b>photo-label check</b>: every photo has a recorded label read (cert, grade) tied to a picture fingerprint; the strict build fails on any photo that is unverified, changed, shows another slab, or repeats another listing's photo. All 108 listed photos verified. Item location now defaults to Hartford, CT.</span></div>
+    <div><time>2026-12-11</time><span>Pricing: aggressive method for graded sports cards (top recent sale x1.2, checked against live asks, Best Offer floor at the last sale and auto-accept just under list). Card batch repriced; the builder now fills Minimum Best Offer and Auto Accept prices.</span></div>
     <div><time>2026-12-11</time><span>New listing group <code>cards-261328</code> (graded sports cards) from eBay's sports-card template; ingest, builder and validator now handle condition descriptors. Lot of 13 Rittenhouse WNBA slabs (PSA/CGC/SGC) ingested, priced from comps and exported as batch <code>2026-12-11_cards-261328_13</code>: PASS.</span></div>
     <div><time>2026-11-04</time><span>Batch <code>2026-11-04_comics-259104_18</code>: 18 comics re-listed with corrected photos, PASS WITH WARNINGS. Dropped repeated photos on Punisher #77 8.5 and Venom 9.6.</span></div>
     <div><time>2026-11-02</time><span>Read the label on all 110 photos: 20 showed a different slab than their listing (from the original backfill). Put the right image at each path; links unchanged.</span></div>

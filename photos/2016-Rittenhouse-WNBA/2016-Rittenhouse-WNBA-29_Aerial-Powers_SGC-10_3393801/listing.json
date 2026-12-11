@@ -38,12 +38,15 @@
   "SGC-3393801-2.jpg"
  ],
  "pricing": {
-  "proposed": 64.99,
-  "confidence": "medium",
-  "basis": "Raw sold $47.40 (Jun 2026)",
+  "proposed": 99.99,
+  "confidence": "low",
+  "basis": "No graded sales; raw $47.40 (Jun 2026); gem-10 SGC estimate x1.2",
   "proposed_at": "2026-12-11",
-  "final": 64.99,
-  "approved_at": "2026-12-11"
+  "final": 99.99,
+  "approved_at": "2026-12-11",
+  "floor": 69.99,
+  "auto_accept": 89.99,
+  "method": "cards-aggressive-v1"
  },
  "needs_review": [],
  "history": [
@@ -73,6 +76,19 @@
    "event": "exported",
    "batch": "2026-12-11_cards-261328_13",
    "action": "Add"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "exported",
+   "batch": "2026-12-11_cards-261328_13",
+   "action": "Add"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_changed",
+   "old": 64.99,
+   "new": 99.99,
+   "by": "seller (aggressive pricing method)"
   },
   {
    "date": "2026-12-11",

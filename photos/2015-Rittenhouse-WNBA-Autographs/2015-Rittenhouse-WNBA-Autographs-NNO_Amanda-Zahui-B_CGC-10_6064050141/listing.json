@@ -39,12 +39,15 @@
   "CGC-6064050141-2.jpg"
  ],
  "pricing": {
-  "proposed": 59.99,
+  "proposed": 79.99,
   "confidence": "low",
-  "basis": "Raw sealed rookie auto listed ~$30; graded 10/10 premium",
+  "basis": "No graded sales; base RC raw $12.03 (Jul 2026); sealed RC auto asks ~$30; 10/10 premium",
   "proposed_at": "2026-12-11",
-  "final": 59.99,
-  "approved_at": "2026-12-11"
+  "final": 79.99,
+  "approved_at": "2026-12-11",
+  "floor": 59.99,
+  "auto_accept": 74.99,
+  "method": "cards-aggressive-v1"
  },
  "needs_review": [],
  "history": [
@@ -74,6 +77,19 @@
    "event": "exported",
    "batch": "2026-12-11_cards-261328_13",
    "action": "Add"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "exported",
+   "batch": "2026-12-11_cards-261328_13",
+   "action": "Add"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_changed",
+   "old": 59.99,
+   "new": 79.99,
+   "by": "seller (aggressive pricing method)"
   },
   {
    "date": "2026-12-11",

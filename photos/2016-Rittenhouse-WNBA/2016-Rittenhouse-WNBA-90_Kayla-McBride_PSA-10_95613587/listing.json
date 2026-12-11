@@ -36,12 +36,15 @@
   "PSA-95613587-2.jpg"
  ],
  "pricing": {
-  "proposed": 99.99,
+  "proposed": 149.99,
   "confidence": "low",
-  "basis": "No sales found for this signed card; PSA-certified signed 2016 Rittenhouse cards listed ~$75-150",
+  "basis": "No sales; signed 2016-18 Rittenhouse cards sold $23-200 in 2026; PSA 10 card + 10 auto premium",
   "proposed_at": "2026-12-11",
-  "final": 99.99,
-  "approved_at": "2026-12-11"
+  "final": 149.99,
+  "approved_at": "2026-12-11",
+  "floor": 99.99,
+  "auto_accept": 134.99,
+  "method": "cards-aggressive-v1"
  },
  "needs_review": [
   "autograph is after-market (signed base card), not a pack-issued auto"
@@ -73,6 +76,19 @@
    "event": "exported",
    "batch": "2026-12-11_cards-261328_13",
    "action": "Add"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "exported",
+   "batch": "2026-12-11_cards-261328_13",
+   "action": "Add"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_changed",
+   "old": 99.99,
+   "new": 149.99,
+   "by": "seller (aggressive pricing method)"
   },
   {
    "date": "2026-12-11",

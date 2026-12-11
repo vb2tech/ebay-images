@@ -40,6 +40,17 @@ git add -A photos pricing index.csv README.md && git commit -m "Pricing: <n> app
 ```
 Offer the next step: build the bulk upload file for the priced items.
 
+## Graded sports cards: aggressive method (`cards-aggressive-v1`, set by the seller 2026-12-11)
+Rittenhouse WNBA and similar limited sets (500 factory sets) trade thinly in a rising market, so cards are priced to the top of the market, not the median, and protected with a Best Offer floor.
+
+1. **Sold comps first**: same card, same grader, same grade, last 90 days (older if nothing newer; say so). wnbacards.com card pages (`/c/<year>-rittenhouse-wnba-<num>-<player>`) list eBay sales with dates.
+2. **Live asks second**: current eBay Buy It Now prices for the same card and grade. Asks are not sales and are often stale (ended, or months old), so they set context only: never price below the lowest live same-grade ask, and note the highest.
+3. **List price** = highest same-grade sale in the window x **1.20** (x1.25 when the last three sales rise), raised to the lowest live same-grade ask if that's higher; snap to .99.
+4. **Floor** (`pricing.floor` -> *Minimum Best Offer Price*, eBay auto-declines below it) = the most recent same-grade sale, never below the median. **Auto-accept** (`pricing.auto_accept`) about 5-8% under list.
+5. **No same-grade sales**: build the PSA 10 value from the nearest evidence (same card at other grades or raw, or a peer card in the same set at the same grade), then apply the grader ratio: SGC 10 ~70% of PSA 10, CGC 10 ~45-65% (use a real CGC sale when there is one). Mark confidence low and say what's missing.
+6. Autographs: certified (pack-issued) and after-market (PSA/DNA, JSA) signatures are priced separately; dual-10 slabs get a premium over the card-only grade.
+7. Re-check prices before every upload; this market moved 2-4x between June and November 2026.
+
 ## Rules
 - Never set `pricing.final` without the user's approval in chat.
 - Re-pricing an item that's already exported/uploaded is fine, but say the eBay listing must be revised separately.
