@@ -36,13 +36,14 @@
   "PSA-141764326-2.jpg"
  ],
  "pricing": {
-  "proposed": 299.99,
+  "proposed": 318.99,
   "confidence": "medium",
-  "basis": "Last PSA 10 sale $250 (Sep 5) x1.2; earlier $149.99 (Feb), $179.99 (Jun); PSA 8 $109.99 (Oct 21); store ask $229 (may be stale)",
+  "basis": "Last PSA 10 sale $250 (Sep 5) x1.2; earlier $149.99 (Feb), $179.99 (Jun); PSA 8 $109.99 (Oct 21); store ask $229 (may be stale) | Raised to the seller's minimum price.",
   "proposed_at": "2026-12-11",
-  "final": 299.99,
+  "final": 318.99,
   "approved_at": "2026-12-11",
-  "method": "cards-aggressive-v3"
+  "method": "cards-aggressive-v4",
+  "status_note": "awaiting seller approval (2026-12-11 review)"
  },
  "needs_review": [],
  "history": [
@@ -109,6 +110,19 @@
    "date": "2026-12-11",
    "event": "best_offer_removed",
    "by": "seller (fixed price)"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "exported",
+   "batch": "2026-12-11_cards-261328_13",
+   "action": "Add"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_changed",
+   "old": 299.99,
+   "new": 318.99,
+   "by": "seller rule: never below cost +30%"
   },
   {
    "date": "2026-12-11",

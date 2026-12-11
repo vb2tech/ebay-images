@@ -38,13 +38,14 @@
   "PSA-88464797-2.jpg"
  ],
  "pricing": {
-  "proposed": 299.99,
+  "proposed": 455.99,
   "confidence": "high",
-  "basis": "PSA 10 sales $249.99 (Sep 15), $225 (Sep 30), $230.59 (Oct 7) -> high x1.2; raw copy listed $300 OBO",
+  "basis": "PSA 10 sales $249.99 (Sep 15), $225 (Sep 30), $230.59 (Oct 7) -> high x1.2; raw copy listed $300 OBO | Raised to the seller's minimum price.",
   "proposed_at": "2026-12-11",
-  "final": 299.99,
+  "final": 455.99,
   "approved_at": "2026-12-11",
-  "method": "cards-aggressive-v3"
+  "method": "cards-aggressive-v4",
+  "status_note": "awaiting seller approval (2026-12-11 review)"
  },
  "needs_review": [],
  "history": [
@@ -111,6 +112,19 @@
    "date": "2026-12-11",
    "event": "best_offer_removed",
    "by": "seller (fixed price)"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "exported",
+   "batch": "2026-12-11_cards-261328_13",
+   "action": "Add"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_changed",
+   "old": 299.99,
+   "new": 455.99,
+   "by": "seller rule: never below cost +30%"
   },
   {
    "date": "2026-12-11",

@@ -37,13 +37,14 @@
   "PSA-135769910-2.jpg"
  ],
  "pricing": {
-  "proposed": 239.99,
+  "proposed": 294.99,
   "confidence": "medium",
-  "basis": "Last PSA 10 sale $199.99 (Dec 19, 2025) x1.2; live PSA 10 ask $210.20 (COMC)",
+  "basis": "Last PSA 10 sale $199.99 (Dec 19, 2025) x1.2; live PSA 10 ask $210.20 (COMC) | Raised to the seller's minimum price.",
   "proposed_at": "2026-12-11",
-  "final": 239.99,
+  "final": 294.99,
   "approved_at": "2026-12-11",
-  "method": "cards-aggressive-v3"
+  "method": "cards-aggressive-v4",
+  "status_note": "awaiting seller approval (2026-12-11 review)"
  },
  "needs_review": [
   "features: eBay catalog lists Rookie; Beckett checklist doesn't mark RC"
@@ -112,6 +113,19 @@
    "date": "2026-12-11",
    "event": "best_offer_removed",
    "by": "seller (fixed price)"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "exported",
+   "batch": "2026-12-11_cards-261328_13",
+   "action": "Add"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_changed",
+   "old": 239.99,
+   "new": 294.99,
+   "by": "seller rule: never below cost +30%"
   },
   {
    "date": "2026-12-11",

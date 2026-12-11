@@ -38,13 +38,14 @@
   "PSA-80346625-2.jpg"
  ],
  "pricing": {
-  "proposed": 74.99,
+  "proposed": 119.99,
   "confidence": "low",
-  "basis": "Last Gem Mint sale $59.99 (Aug 12, 2026) x1.2; no live PSA 10 asks found",
+  "basis": "Last Gem Mint sale $59.99 (Aug 12, 2026) x1.2; no live PSA 10 asks found | Raised to the seller's minimum price.",
   "proposed_at": "2026-12-11",
-  "final": 74.99,
+  "final": 119.99,
   "approved_at": "2026-12-11",
-  "method": "cards-aggressive-v3"
+  "method": "cards-aggressive-v4",
+  "status_note": "awaiting seller approval (2026-12-11 review)"
  },
  "needs_review": [],
  "history": [
@@ -104,6 +105,19 @@
    "date": "2026-12-11",
    "event": "best_offer_removed",
    "by": "seller (fixed price)"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "exported",
+   "batch": "2026-12-11_cards-261328_13",
+   "action": "Add"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_changed",
+   "old": 74.99,
+   "new": 119.99,
+   "by": "seller rule: never below cost +30%"
   },
   {
    "date": "2026-12-11",

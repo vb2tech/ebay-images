@@ -46,7 +46,8 @@
   "approved_at": "2026-12-11",
   "low": 600,
   "high": 700,
-  "method": "cards-aggressive-v3"
+  "method": "cards-aggressive-v4",
+  "status_note": "awaiting seller approval (2026-12-11 review)"
  },
  "needs_review": [],
  "history": [
@@ -120,6 +121,12 @@
    "date": "2026-12-11",
    "event": "best_offer_removed",
    "by": "seller (fixed price)"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "exported",
+   "batch": "2026-12-11_cards-261328_13",
+   "action": "Add"
   },
   {
    "date": "2026-12-11",
