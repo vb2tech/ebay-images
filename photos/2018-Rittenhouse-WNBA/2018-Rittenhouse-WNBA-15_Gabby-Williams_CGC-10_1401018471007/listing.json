@@ -38,12 +38,14 @@
   "CGC-1401018471007-2.jpg"
  ],
  "pricing": {
-  "proposed": 249.99,
+  "proposed": 649.99,
   "confidence": "medium",
-  "basis": "PSA 10 sold $309 (Jun 2026); raw $165-340 (2026); CGC priced below PSA",
+  "basis": "PSA 10 sold $600 (Sep 1), $549 (Oct 4), $1,399 (Oct 31), $1,999 (Nov 15, 2026); seller reports a CGC 10 sale at $630",
   "proposed_at": "2026-12-11",
-  "final": 249.99,
-  "approved_at": "2026-12-11"
+  "final": 649.99,
+  "approved_at": "2026-12-11",
+  "low": 600,
+  "high": 700
  },
  "needs_review": [],
  "history": [
@@ -61,6 +63,19 @@
    "date": "2026-12-11",
    "event": "price_approved",
    "price": 249.99
+  },
+  {
+   "date": "2026-12-11",
+   "event": "exported",
+   "batch": "2026-12-11_cards-261328_13",
+   "action": "Add"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_changed",
+   "old": 249.99,
+   "new": 649.99,
+   "by": "seller"
   },
   {
    "date": "2026-12-11",
