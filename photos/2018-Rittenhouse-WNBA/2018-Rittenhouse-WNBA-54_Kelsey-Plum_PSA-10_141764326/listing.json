@@ -38,12 +38,11 @@
  "pricing": {
   "proposed": 318.99,
   "confidence": "medium",
-  "basis": "Last PSA 10 sale $250 (Sep 5) x1.2; earlier $149.99 (Feb), $179.99 (Jun); PSA 8 $109.99 (Oct 21); store ask $229 (may be stale) | Raised to the seller's minimum price.",
+  "basis": "Seller minimum. PSA 10 $225 (Sep 5, accepted offer); PSA 8 $109.99 (Oct 21); raw ask $250 | source: 130point (all platforms)",
   "proposed_at": "2026-12-11",
   "final": 318.99,
   "approved_at": "2026-12-11",
-  "method": "cards-aggressive-v4",
-  "status_note": "awaiting seller approval (2026-12-11 review)"
+  "method": "cards-v5"
  },
  "needs_review": [],
  "history": [
@@ -123,6 +122,19 @@
    "old": 299.99,
    "new": 318.99,
    "by": "seller rule: never below cost +30%"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "exported",
+   "batch": "2026-12-11_cards-261328_13",
+   "action": "Add"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_approved",
+   "old": 318.99,
+   "new": 318.99,
+   "by": "seller (approved proposed prices 2026-12-11)"
   },
   {
    "date": "2026-12-11",

@@ -38,16 +38,15 @@
   "CGC-1401018471007-2.jpg"
  ],
  "pricing": {
-  "proposed": 1119.99,
+  "proposed": 1439.99,
   "confidence": "medium",
-  "basis": "CGC 10 = 80% of PSA 10. PSA 10 sales $549 (Oct 4), $1,399 (Oct 31), $1,999 (Nov 15, 2026); PSA list by method $2,499 but capped at 80% of the live PSA 10 ask $1,400 = $1,120. Real CGC 10 sale $630 (seller-reported).",
+  "basis": "CGC 10 = 80% of PSA 10, capped at 80% of live PSA 10 ask $1,800. PSA 10 sold $1,599 (Nov 15, accepted offer), $1,399 (Oct 31); CGC 10 $635 (Oct 9); raw $1,350 (Oct 19) | source: 130point (all platforms)",
   "proposed_at": "2026-12-11",
-  "final": 1119.99,
+  "final": 1439.99,
   "approved_at": "2026-12-11",
   "low": 600,
   "high": 700,
-  "method": "cards-aggressive-v4",
-  "status_note": "awaiting seller approval (2026-12-11 review)"
+  "method": "cards-v5"
  },
  "needs_review": [],
  "history": [
@@ -127,6 +126,19 @@
    "event": "exported",
    "batch": "2026-12-11_cards-261328_13",
    "action": "Add"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "exported",
+   "batch": "2026-12-11_cards-261328_13",
+   "action": "Add"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_approved",
+   "old": 1119.99,
+   "new": 1439.99,
+   "by": "seller (approved proposed prices 2026-12-11)"
   },
   {
    "date": "2026-12-11",

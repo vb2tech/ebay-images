@@ -40,12 +40,11 @@
  "pricing": {
   "proposed": 189.99,
   "confidence": "medium",
-  "basis": "Last PSA 10 sale $136.83 (Oct 8, 2026) x1.2 | Raised to the seller's minimum price.",
+  "basis": "Seller minimum. PSA 10 $136.83 (Oct 8, 2026) | source: 130point (all platforms)",
   "proposed_at": "2026-12-11",
   "final": 189.99,
   "approved_at": "2026-12-11",
-  "method": "cards-aggressive-v4",
-  "status_note": "awaiting seller approval (2026-12-11 review)"
+  "method": "cards-v5"
  },
  "needs_review": [],
  "history": [
@@ -125,6 +124,19 @@
    "old": 164.99,
    "new": 189.99,
    "by": "seller rule: never below cost +30%"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "exported",
+   "batch": "2026-12-11_cards-261328_13",
+   "action": "Add"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_approved",
+   "old": 189.99,
+   "new": 189.99,
+   "by": "seller (approved proposed prices 2026-12-11)"
   },
   {
    "date": "2026-12-11",

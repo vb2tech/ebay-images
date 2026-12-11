@@ -40,12 +40,11 @@
  "pricing": {
   "proposed": 162.99,
   "confidence": "low",
-  "basis": "SGC 10 = 95% of PSA 10. No graded sales; PSA 10 estimate ~$119 from raw $47.40 (Jun 2026) x1.2 = $143; 95% = $136. | Raised to the seller's minimum price.",
+  "basis": "Seller minimum. PSA 10 $49.99 (Jul 1); raw $47.40 (Oct 15, 2026) | source: 130point (all platforms)",
   "proposed_at": "2026-12-11",
   "final": 162.99,
   "approved_at": "2026-12-11",
-  "method": "cards-aggressive-v4",
-  "status_note": "awaiting seller approval (2026-12-11 review)"
+  "method": "cards-v5"
  },
  "needs_review": [],
  "history": [
@@ -125,6 +124,19 @@
    "old": 134.99,
    "new": 162.99,
    "by": "seller rule: never below cost +30%"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "exported",
+   "batch": "2026-12-11_cards-261328_13",
+   "action": "Add"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_approved",
+   "old": 162.99,
+   "new": 162.99,
+   "by": "seller (approved proposed prices 2026-12-11)"
   },
   {
    "date": "2026-12-11",

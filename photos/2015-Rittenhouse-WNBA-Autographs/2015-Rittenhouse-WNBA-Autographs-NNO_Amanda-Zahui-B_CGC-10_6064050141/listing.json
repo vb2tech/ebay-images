@@ -41,12 +41,11 @@
  "pricing": {
   "proposed": 104.99,
   "confidence": "low",
-  "basis": "No graded sales; base RC raw $12.03 (Jul 2026); sealed RC auto asks ~$30; 10/10 premium | Raised to the seller's minimum price.",
+  "basis": "Seller minimum. Same CGC 10/10 sold $29.99 (Jul 23); live PSA 10 auto ask $99.95 | source: 130point (all platforms)",
   "proposed_at": "2026-12-11",
   "final": 104.99,
   "approved_at": "2026-12-11",
-  "method": "cards-aggressive-v4",
-  "status_note": "awaiting seller approval (2026-12-11 review)"
+  "method": "cards-v5"
  },
  "needs_review": [],
  "history": [
@@ -119,6 +118,19 @@
    "old": 79.99,
    "new": 104.99,
    "by": "seller rule: never below cost +30%"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "exported",
+   "batch": "2026-12-11_cards-261328_13",
+   "action": "Add"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_approved",
+   "old": 104.99,
+   "new": 104.99,
+   "by": "seller (approved proposed prices 2026-12-11)"
   },
   {
    "date": "2026-12-11",

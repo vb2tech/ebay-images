@@ -36,14 +36,13 @@
   "PSA-95613587-2.jpg"
  ],
  "pricing": {
-  "proposed": 227.99,
+  "proposed": 359.99,
   "confidence": "low",
-  "basis": "No sales; signed 2016-18 Rittenhouse cards sold $23-200 in 2026; PSA 10 card + 10 auto premium | Raised to the seller's minimum price.",
+  "basis": "Same card PSA/DNA 10/10 sold $299.99 (Jul 8, 2026, accepted offer) x1.2; signed PSA-authentic ask $169.99 | source: 130point (all platforms)",
   "proposed_at": "2026-12-11",
-  "final": 227.99,
+  "final": 359.99,
   "approved_at": "2026-12-11",
-  "method": "cards-aggressive-v4",
-  "status_note": "awaiting seller approval (2026-12-11 review)"
+  "method": "cards-v5"
  },
  "needs_review": [
   "autograph is after-market (signed base card), not a pack-issued auto"
@@ -118,6 +117,19 @@
    "old": 149.99,
    "new": 227.99,
    "by": "seller rule: never below cost +30%"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "exported",
+   "batch": "2026-12-11_cards-261328_13",
+   "action": "Add"
+  },
+  {
+   "date": "2026-12-11",
+   "event": "price_approved",
+   "old": 227.99,
+   "new": 359.99,
+   "by": "seller (approved proposed prices 2026-12-11)"
   },
   {
    "date": "2026-12-11",
