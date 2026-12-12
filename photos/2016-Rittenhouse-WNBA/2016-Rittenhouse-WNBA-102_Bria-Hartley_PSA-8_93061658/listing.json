@@ -1,0 +1,74 @@
+{
+ "sku": "PSA-93061658",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-12-wnba-13",
+ "item": {
+  "sport": "Basketball",
+  "league": "WNBA",
+  "manufacturer": "Rittenhouse",
+  "parallel": "[Base]",
+  "autographed": false,
+  "series": "2016 Rittenhouse WNBA",
+  "issue": "102",
+  "player": "Bria Hartley",
+  "team": [
+   "Washington Mystics"
+  ],
+  "season": "2016",
+  "year": "2016",
+  "grader": "PSA",
+  "grade": "8",
+  "cert": "93061658",
+  "features": [
+   "Base Set"
+  ],
+  "key_notes": [
+   "WNBA 20th anniversary design; 2015 stats on the back"
+  ]
+ },
+ "listing": {
+  "title": "2016 Rittenhouse WNBA #102 Bria Hartley PSA 8 NM-MT Washington Mystics"
+ },
+ "photos": [
+  "PSA-93061658-1.jpg",
+  "PSA-93061658-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-12",
+   "event": "ingested",
+   "lot": "lot-2026-12-12-wnba-13"
+  }
+ ],
+ "photo_checks": {
+  "PSA-93061658-1.jpg": {
+   "fp": "0007080d44dd45dd4d4d492d492d4a7d4a3d450d612d60cd3487b4cb3803200b",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2016 Rittenhouse WNBA Bria Hartley",
+    "issue": "102",
+    "grade": "8",
+    "cert": "93061658"
+   }
+  },
+  "PSA-93061658-2.jpg": {
+   "fp": "8006010d68550845088520bd21dd21cd208d338d2acd380d3e45180719333107",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2016 Rittenhouse WNBA Bria Hartley",
+    "issue": "102",
+    "grade": "8",
+    "cert": "93061658"
+   }
+  }
+ }
+}

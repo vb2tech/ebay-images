@@ -1,0 +1,77 @@
+{
+ "sku": "CGC-1401018471006",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-12-wnba-13",
+ "item": {
+  "sport": "Basketball",
+  "league": "WNBA",
+  "manufacturer": "Rittenhouse",
+  "parallel": "[Base]",
+  "autographed": false,
+  "series": "2016 Rittenhouse WNBA",
+  "issue": "27",
+  "player": "Morgan Tuck",
+  "team": [
+   "Connecticut Sun"
+  ],
+  "season": "2016",
+  "year": "2016",
+  "grader": "CGC",
+  "grade": "9.5",
+  "cert": "1401018471006",
+  "features": [
+   "Rookie",
+   "Base Set"
+  ],
+  "key_notes": [
+   "2016 Rookie card",
+   "#3 overall pick, 2016 WNBA Draft (UConn)",
+   "CGC label reads 2016-17 Rittenhouse WNBA"
+  ]
+ },
+ "listing": {
+  "title": "2016 Rittenhouse WNBA #27 Morgan Tuck Rookie RC CGC 9.5 Mint+ Connecticut Sun"
+ },
+ "photos": [
+  "CGC-1401018471006-1.jpg",
+  "CGC-1401018471006-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-12",
+   "event": "ingested",
+   "lot": "lot-2026-12-12-wnba-13"
+  }
+ ],
+ "photo_checks": {
+  "CGC-1401018471006-1.jpg": {
+   "fp": "401fc80d461d42cd43cd432d4bcd4b4d484d470d672d600db007341770076003",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2016-17 Rittenhouse WNBA Morgan Tuck",
+    "issue": "27",
+    "grade": "9.5",
+    "cert": "1401018471006"
+   }
+  },
+  "CGC-1401018471006-2.jpg": {
+   "fp": "20076005203529b52815213d202d206d237531cd30cd300d102f18693061b407",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2016 Rittenhouse WNBA",
+    "issue": "27",
+    "grade": "9.5",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

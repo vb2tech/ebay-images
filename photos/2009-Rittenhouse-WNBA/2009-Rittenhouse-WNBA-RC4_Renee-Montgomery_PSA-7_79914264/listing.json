@@ -1,0 +1,78 @@
+{
+ "sku": "PSA-79914264",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-12-wnba-13",
+ "item": {
+  "sport": "Basketball",
+  "league": "WNBA",
+  "manufacturer": "Rittenhouse",
+  "parallel": "[Base]",
+  "autographed": false,
+  "series": "2009 Rittenhouse WNBA",
+  "issue": "RC4",
+  "player": "Renee Montgomery",
+  "team": [
+   "Minnesota Lynx"
+  ],
+  "season": "2009",
+  "year": "2009",
+  "grader": "PSA",
+  "grade": "7",
+  "cert": "79914264",
+  "features": [
+   "Rookie",
+   "Serial Numbered"
+  ],
+  "key_notes": [
+   "Series 2 Rookies insert, serial numbered 462/499",
+   "Rookie card: #4 overall pick, 2009 WNBA Draft (UConn)"
+  ],
+  "set": "2009 Rittenhouse WNBA Series 2 Rookies",
+  "print_run": "462/499"
+ },
+ "listing": {
+  "title": "2009 Rittenhouse WNBA Rookies #RC4 Renee Montgomery RC /499 PSA 7 NM Lynx"
+ },
+ "photos": [
+  "PSA-79914264-1.jpg",
+  "PSA-79914264-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-12",
+   "event": "ingested",
+   "lot": "lot-2026-12-12-wnba-13"
+  }
+ ],
+ "photo_checks": {
+  "PSA-79914264-1.jpg": {
+   "fp": "400d305330f32c832ddb2ddb2d9b357711771167107790973087bcc7b8033803",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2009 Rittenhouse WNBA Renee Montgomery Series 2 Rookies",
+    "issue": "RC4",
+    "grade": "7",
+    "cert": "79914264"
+   }
+  },
+  "PSA-79914264-2.jpg": {
+   "fp": "000f101330f33173313330f310d310f710f7133710773017640d300733273007",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2009 Rittenhouse WNBA Renee Montgomery Series 2 Rookies",
+    "issue": "RC4",
+    "grade": "7",
+    "cert": "79914264"
+   }
+  }
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "sku": "PSA-87377829",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-12-wnba-13",
+ "item": {
+  "sport": "Basketball",
+  "league": "WNBA",
+  "manufacturer": "Rittenhouse",
+  "parallel": "[Base]",
+  "autographed": false,
+  "series": "2010 Rittenhouse WNBA",
+  "issue": "9",
+  "player": "Renee Montgomery",
+  "team": [
+   "Connecticut Sun"
+  ],
+  "season": "2010",
+  "year": "2010",
+  "grader": "PSA",
+  "grade": "9",
+  "cert": "87377829",
+  "features": [
+   "Base Set"
+  ],
+  "key_notes": [
+   "Two-player card: Renee Montgomery on the front, Anete Jekabsone-Zogota (Connecticut Sun) on the back",
+   "PSA label: MNTGMRY/JKBSN-ZGTA"
+  ],
+  "card_name": "Renee Montgomery / Anete Jekabsone-Zogota"
+ },
+ "listing": {
+  "title": "2010 Rittenhouse WNBA #9 Renee Montgomery Jekabsone-Zogota PSA 9 Mint CT Sun"
+ },
+ "photos": [
+  "PSA-87377829-1.jpg",
+  "PSA-87377829-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-12",
+   "event": "ingested",
+   "lot": "lot-2026-12-12-wnba-13"
+  }
+ ],
+ "photo_checks": {
+  "PSA-87377829-1.jpg": {
+   "fp": "000740050c030d015b8d5d1749274c374d0f4d9f0e378e2eb007b49778036003",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2010 Rittenhouse WNBA Mntgmry/Jkbsn-Zgta",
+    "issue": "9",
+    "grade": "9",
+    "cert": "87377829"
+   }
+  },
+  "PSA-87377829-2.jpg": {
+   "fp": "8003c10d4f851e07432943b951e551a54b4d4b9f4b37496e64c7d007b1276117",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2010 Rittenhouse WNBA Mntgmry/Jkbsn-Zgta",
+    "issue": "9",
+    "grade": "9",
+    "cert": "87377829"
+   }
+  }
+ }
+}

@@ -17,28 +17,41 @@ photos/<Series>/<Series>-<issue>_<Grader>-<grade>[_<Variant>]_<cert>/<SKU>-<n>.j
 This repo also holds the tools that turn these photos into eBay bulk uploads: see [CLAUDE.md](CLAUDE.md).
 Each book folder gets a `listing.json` (item details, price, upload status). Field requirements per eBay template: [docs/templates/](docs/templates/).
 
-## Books (124)
+## Books (137)
 
 | Series | Issue | Grade | Cert | Status | Folder |
 |---|---|---|---|---|---|
+| 2009 Rittenhouse WNBA | RC4 | PSA 7 | 79914264 | new | [2009-Rittenhouse-WNBA-RC4_Renee-Montgomery_PSA-7_79914264](photos/2009-Rittenhouse-WNBA/2009-Rittenhouse-WNBA-RC4_Renee-Montgomery_PSA-7_79914264/) |
+| 2010 Rittenhouse WNBA | 9 | PSA 9 | 87377829 | new | [2010-Rittenhouse-WNBA-9_Renee-Montgomery_PSA-9_87377829](photos/2010-Rittenhouse-WNBA/2010-Rittenhouse-WNBA-9_Renee-Montgomery_PSA-9_87377829/) |
+| 2014 Rittenhouse WNBA | 25 | PSA 7 | 96873816 | new | [2014-Rittenhouse-WNBA-25_Renee-Montgomery_PSA-7_96873816](photos/2014-Rittenhouse-WNBA/2014-Rittenhouse-WNBA-25_Renee-Montgomery_PSA-7_96873816/) |
 | 2015 Rittenhouse WNBA | 18 | PSA 9 | 125661918 | new | [2015-Rittenhouse-WNBA-18_Alyssa-Thomas_PSA-9_125661918](photos/2015-Rittenhouse-WNBA/2015-Rittenhouse-WNBA-18_Alyssa-Thomas_PSA-9_125661918/) |
 | 2015 Rittenhouse WNBA | 54 | CGC 8.5 | 1401013697020 | new | [2015-Rittenhouse-WNBA-54_Kiah-Stokes_CGC-8.5_1401013697020](photos/2015-Rittenhouse-WNBA/2015-Rittenhouse-WNBA-54_Kiah-Stokes_CGC-8.5_1401013697020/) |
+| 2015 Rittenhouse WNBA | 68 | PSA 7 | 66846163 | new | [2015-Rittenhouse-WNBA-68_Dearica-Hamby_PSA-7_66846163](photos/2015-Rittenhouse-WNBA/2015-Rittenhouse-WNBA-68_Dearica-Hamby_PSA-7_66846163/) |
 | 2015 Rittenhouse WNBA | 68 | BGS 8 | 0017991414 | new | [2015-Rittenhouse-WNBA-68_Dearica-Hamby_BGS-8_0017991414](photos/2015-Rittenhouse-WNBA/2015-Rittenhouse-WNBA-68_Dearica-Hamby_BGS-8_0017991414/) |
+| 2015 Rittenhouse WNBA | 72 | PSA 9 | 96685598 | new | [2015-Rittenhouse-WNBA-72_Kayla-McBride_PSA-9_96685598](photos/2015-Rittenhouse-WNBA/2015-Rittenhouse-WNBA-72_Kayla-McBride_PSA-9_96685598/) |
 | 2015 Rittenhouse WNBA | 80 | CGC 9 | 1401013697019 | new | [2015-Rittenhouse-WNBA-80_Kaleena-Mosqueda-Lewis_CGC-9_1401013697019](photos/2015-Rittenhouse-WNBA/2015-Rittenhouse-WNBA-80_Kaleena-Mosqueda-Lewis_CGC-9_1401013697019/) |
 | 2015 Rittenhouse WNBA Autographs | NNO | CGC 10 | 6064050141 | uploaded | [2015-Rittenhouse-WNBA-Autographs-NNO_Amanda-Zahui-B_CGC-10_6064050141](photos/2015-Rittenhouse-WNBA-Autographs/2015-Rittenhouse-WNBA-Autographs-NNO_Amanda-Zahui-B_CGC-10_6064050141/) |
+| 2016 Rittenhouse WNBA | 102 | PSA 8 | 93061658 | new | [2016-Rittenhouse-WNBA-102_Bria-Hartley_PSA-8_93061658](photos/2016-Rittenhouse-WNBA/2016-Rittenhouse-WNBA-102_Bria-Hartley_PSA-8_93061658/) |
 | 2016 Rittenhouse WNBA | 105 | PSA 9 | 126143610 | new | [2016-Rittenhouse-WNBA-105_Kahleah-Copper_PSA-9_126143610](photos/2016-Rittenhouse-WNBA/2016-Rittenhouse-WNBA-105_Kahleah-Copper_PSA-9_126143610/) |
+| 2016 Rittenhouse WNBA | 27 | CGC 9.5 | 1401018471006 | new | [2016-Rittenhouse-WNBA-27_Morgan-Tuck_CGC-9.5_1401018471006](photos/2016-Rittenhouse-WNBA/2016-Rittenhouse-WNBA-27_Morgan-Tuck_CGC-9.5_1401018471006/) |
 | 2016 Rittenhouse WNBA | 29 | SGC 10 | 3393801 | uploaded | [2016-Rittenhouse-WNBA-29_Aerial-Powers_SGC-10_3393801](photos/2016-Rittenhouse-WNBA/2016-Rittenhouse-WNBA-29_Aerial-Powers_SGC-10_3393801/) |
 | 2016 Rittenhouse WNBA | 90 | PSA 10 | 95613587 | uploaded | [2016-Rittenhouse-WNBA-90_Kayla-McBride_PSA-10_95613587](photos/2016-Rittenhouse-WNBA/2016-Rittenhouse-WNBA-90_Kayla-McBride_PSA-10_95613587/) |
 | 2016 Rittenhouse WNBA | 92 | SGC 10 | 9192015 | uploaded | [2016-Rittenhouse-WNBA-92_Moriah-Jefferson_SGC-10_9192015](photos/2016-Rittenhouse-WNBA/2016-Rittenhouse-WNBA-92_Moriah-Jefferson_SGC-10_9192015/) |
+| 2016 Rittenhouse WNBA | 92 | PSA 9 | 93061638 | new | [2016-Rittenhouse-WNBA-92_Moriah-Jefferson_PSA-9_93061638](photos/2016-Rittenhouse-WNBA/2016-Rittenhouse-WNBA-92_Moriah-Jefferson_PSA-9_93061638/) |
 | 2017 Rittenhouse WNBA | 2 | PSA 9 | 138183026 | new | [2017-Rittenhouse-WNBA-2_Brittney-Sykes_PSA-9_138183026](photos/2017-Rittenhouse-WNBA/2017-Rittenhouse-WNBA-2_Brittney-Sykes_PSA-9_138183026/) |
 | 2017 Rittenhouse WNBA | 26 | PSA 9 | 135769906 | new | [2017-Rittenhouse-WNBA-26_Allisha-Gray_PSA-9_135769906](photos/2017-Rittenhouse-WNBA/2017-Rittenhouse-WNBA-26_Allisha-Gray_PSA-9_135769906/) |
 | 2017 Rittenhouse WNBA | 30 | PSA 10 | 135769910 | uploaded | [2017-Rittenhouse-WNBA-30_Kayla-Thornton_PSA-10_135769910](photos/2017-Rittenhouse-WNBA/2017-Rittenhouse-WNBA-30_Kayla-Thornton_PSA-10_135769910/) |
+| 2017 Rittenhouse WNBA | 66 | PSA 9 | 87378606 | new | [2017-Rittenhouse-WNBA-66_Kiah-Stokes_PSA-9_87378606](photos/2017-Rittenhouse-WNBA/2017-Rittenhouse-WNBA-66_Kiah-Stokes_PSA-9_87378606/) |
+| 2017 Rittenhouse WNBA | 82 | PSA 9 | 96777921 | new | [2017-Rittenhouse-WNBA-82_Dearica-Hamby_PSA-9_96777921](photos/2017-Rittenhouse-WNBA/2017-Rittenhouse-WNBA-82_Dearica-Hamby_PSA-9_96777921/) |
+| 2017 Rittenhouse WNBA | 86 | PSA 9 | 96777919 | new | [2017-Rittenhouse-WNBA-86_Kayla-McBride_PSA-9_96777919](photos/2017-Rittenhouse-WNBA/2017-Rittenhouse-WNBA-86_Kayla-McBride_PSA-9_96777919/) |
+| 2017 Rittenhouse WNBA | 88 | PSA 9 | 96777918 | new | [2017-Rittenhouse-WNBA-88_Moriah-Jefferson_PSA-9_96777918](photos/2017-Rittenhouse-WNBA/2017-Rittenhouse-WNBA-88_Moriah-Jefferson_PSA-9_96777918/) |
 | 2018 Rittenhouse WNBA | 100 | SGC 10 | 9383685 | uploaded | [2018-Rittenhouse-WNBA-100_Ariel-Atkins_SGC-10_9383685](photos/2018-Rittenhouse-WNBA/2018-Rittenhouse-WNBA-100_Ariel-Atkins_SGC-10_9383685/) |
 | 2018 Rittenhouse WNBA | 14 | PSA 10 | 80346625 | uploaded | [2018-Rittenhouse-WNBA-14_Diamond-DeShields_PSA-10_80346625](photos/2018-Rittenhouse-WNBA/2018-Rittenhouse-WNBA-14_Diamond-DeShields_PSA-10_80346625/) |
 | 2018 Rittenhouse WNBA | 14 | SGC 10 | 0596109 | new | [2018-Rittenhouse-WNBA-14_Diamond-DeShields_SGC-10_0596109](photos/2018-Rittenhouse-WNBA/2018-Rittenhouse-WNBA-14_Diamond-DeShields_SGC-10_0596109/) |
 | 2018 Rittenhouse WNBA | 15 | CGC 10 | 1401018471007 | uploaded | [2018-Rittenhouse-WNBA-15_Gabby-Williams_CGC-10_1401018471007](photos/2018-Rittenhouse-WNBA/2018-Rittenhouse-WNBA-15_Gabby-Williams_CGC-10_1401018471007/) |
 | 2018 Rittenhouse WNBA | 21 | PSA 10 | 80346628 | uploaded | [2018-Rittenhouse-WNBA-21_Brionna-Jones_PSA-10_80346628](photos/2018-Rittenhouse-WNBA/2018-Rittenhouse-WNBA-21_Brionna-Jones_PSA-10_80346628/) |
 | 2018 Rittenhouse WNBA | 30 | PSA 10 | 134494055 | uploaded | [2018-Rittenhouse-WNBA-30_Allisha-Gray_PSA-10_134494055](photos/2018-Rittenhouse-WNBA/2018-Rittenhouse-WNBA-30_Allisha-Gray_PSA-10_134494055/) |
+| 2018 Rittenhouse WNBA | 35 | PSA 9 | 87379256 | new | [2018-Rittenhouse-WNBA-35_Kayla-Thornton_PSA-9_87379256](photos/2018-Rittenhouse-WNBA/2018-Rittenhouse-WNBA-35_Kayla-Thornton_PSA-9_87379256/) |
 | 2018 Rittenhouse WNBA | 54 | PSA 10 | 141764326 | uploaded | [2018-Rittenhouse-WNBA-54_Kelsey-Plum_PSA-10_141764326](photos/2018-Rittenhouse-WNBA/2018-Rittenhouse-WNBA-54_Kelsey-Plum_PSA-10_141764326/) |
 | 2018 Rittenhouse WNBA | 78 | PSA 10 | 83935705 | uploaded | [2018-Rittenhouse-WNBA-78_Kia-Nurse_PSA-10_83935705](photos/2018-Rittenhouse-WNBA/2018-Rittenhouse-WNBA-78_Kia-Nurse_PSA-10_83935705/) |
 | 2018 Rittenhouse WNBA | 78 | MNT 9 | 0000012022 | new | [2018-Rittenhouse-WNBA-78_Kia-Nurse_MNT-9_0000012022](photos/2018-Rittenhouse-WNBA/2018-Rittenhouse-WNBA-78_Kia-Nurse_MNT-9_0000012022/) |

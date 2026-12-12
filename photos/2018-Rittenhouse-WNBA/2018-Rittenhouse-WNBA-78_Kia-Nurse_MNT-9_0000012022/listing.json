@@ -50,7 +50,7 @@
  ],
  "photo_checks": {
   "MNT-0000012022-1.jpg": {
-   "fp": "1406202e10b618f6103614bf14db107a129a129b129b9c720c2f8c2fd9d6e7fd",
+   "fp": "a0f5c11960f968f964b949ad48cd497d451d449d669d29dd3079b8b6382672c9",
    "date": "2026-12-12",
    "method": "label-read",
    "result": "match-no-cert",
@@ -63,7 +63,7 @@
    }
   },
   "MNT-0000012022-2.jpg": {
-   "fp": "06071047141b183b98f31c631a1b191b999a999a991a9c07862dcc2ef937f805",
+   "fp": "40e3c02c532ec8b4c0f57065649d669d66cd678d670da74de089980398136017",
    "date": "2026-12-12",
    "method": "label-read",
    "result": "match",

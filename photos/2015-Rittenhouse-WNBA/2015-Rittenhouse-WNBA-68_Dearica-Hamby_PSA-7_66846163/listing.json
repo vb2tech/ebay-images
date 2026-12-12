@@ -1,0 +1,76 @@
+{
+ "sku": "PSA-66846163",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-12-wnba-13",
+ "item": {
+  "sport": "Basketball",
+  "league": "WNBA",
+  "manufacturer": "Rittenhouse",
+  "parallel": "[Base]",
+  "autographed": false,
+  "series": "2015 Rittenhouse WNBA",
+  "issue": "68",
+  "player": "Dearica Hamby",
+  "team": [
+   "San Antonio Stars"
+  ],
+  "season": "2015",
+  "year": "2015",
+  "grader": "PSA",
+  "grade": "7",
+  "cert": "66846163",
+  "features": [
+   "Rookie",
+   "Base Set"
+  ],
+  "key_notes": [
+   "2015 Rookie card",
+   "#6 overall pick, 2015 WNBA Draft (Wake Forest)"
+  ]
+ },
+ "listing": {
+  "title": "2015 Rittenhouse WNBA #68 Dearica Hamby Rookie RC PSA 7 NM San Antonio Stars"
+ },
+ "photos": [
+  "PSA-66846163-1.jpg",
+  "PSA-66846163-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-12",
+   "event": "ingested",
+   "lot": "lot-2026-12-12-wnba-13"
+  }
+ ],
+ "photo_checks": {
+  "PSA-66846163-1.jpg": {
+   "fp": "000701ac058d1b174087011f0917050e0d161aa69c269d16b003b647b0013003",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2015 Rittenhouse WNBA Dearica Hamby",
+    "issue": "68",
+    "grade": "7",
+    "cert": "66846163"
+   }
+  },
+  "PSA-66846163-2.jpg": {
+   "fp": "0107802d13f707d305570117437f6079697930e932d130c77507b003b133601f",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2015 Rittenhouse WNBA Dearica Hamby",
+    "issue": "68",
+    "grade": "7",
+    "cert": "66846163"
+   }
+  }
+ }
+}

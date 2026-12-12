@@ -1,0 +1,74 @@
+{
+ "sku": "PSA-96777919",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-12-wnba-13",
+ "item": {
+  "sport": "Basketball",
+  "league": "WNBA",
+  "manufacturer": "Rittenhouse",
+  "parallel": "[Base]",
+  "autographed": false,
+  "series": "2017 Rittenhouse WNBA",
+  "issue": "86",
+  "player": "Kayla McBride",
+  "team": [
+   "San Antonio Stars"
+  ],
+  "season": "2017",
+  "year": "2017",
+  "grader": "PSA",
+  "grade": "9",
+  "cert": "96777919",
+  "features": [
+   "Base Set"
+  ],
+  "key_notes": [
+   "2016 stats on the back"
+  ]
+ },
+ "listing": {
+  "title": "2017 Rittenhouse WNBA #86 Kayla McBride PSA 9 Mint San Antonio Stars"
+ },
+ "photos": [
+  "PSA-96777919-1.jpg",
+  "PSA-96777919-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-12",
+   "event": "ingested",
+   "lot": "lot-2026-12-12-wnba-13"
+  }
+ ],
+ "photo_checks": {
+  "PSA-96777919-1.jpg": {
+   "fp": "0087821d40c59d85132d99cd9b8d118d9b9d0f0d816da48db007b4cfb0036003",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2017 Rittenhouse WNBA Kayla McBride",
+    "issue": "86",
+    "grade": "9",
+    "cert": "96777919"
+   }
+  },
+  "PSA-96777919-2.jpg": {
+   "fp": "8007410940c5488558154a6d4a0d4b0d4b4d4f0d412d600d7cc5300711232007",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2017 Rittenhouse WNBA Kayla McBride",
+    "issue": "86",
+    "grade": "9",
+    "cert": "96777919"
+   }
+  }
+ }
+}

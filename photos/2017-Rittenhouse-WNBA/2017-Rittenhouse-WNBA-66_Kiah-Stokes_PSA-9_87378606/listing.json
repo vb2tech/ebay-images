@@ -1,0 +1,74 @@
+{
+ "sku": "PSA-87378606",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-12-wnba-13",
+ "item": {
+  "sport": "Basketball",
+  "league": "WNBA",
+  "manufacturer": "Rittenhouse",
+  "parallel": "[Base]",
+  "autographed": false,
+  "series": "2017 Rittenhouse WNBA",
+  "issue": "66",
+  "player": "Kiah Stokes",
+  "team": [
+   "New York Liberty"
+  ],
+  "season": "2017",
+  "year": "2017",
+  "grader": "PSA",
+  "grade": "9",
+  "cert": "87378606",
+  "features": [
+   "Base Set"
+  ],
+  "key_notes": [
+   "2016 stats on the back"
+  ]
+ },
+ "listing": {
+  "title": "2017 Rittenhouse WNBA #66 Kiah Stokes PSA 9 Mint New York Liberty"
+ },
+ "photos": [
+  "PSA-87378606-1.jpg",
+  "PSA-87378606-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-12",
+   "event": "ingested",
+   "lot": "lot-2026-12-12-wnba-13"
+  }
+ ],
+ "photo_checks": {
+  "PSA-87378606-1.jpg": {
+   "fp": "8007c0044b8d578d4b554aaf46854e2d4f2d4f0d430de50df00734c738033103",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2017 Rittenhouse WNBA Kiah Stokes",
+    "issue": "66",
+    "grade": "9",
+    "cert": "87378606"
+   }
+  },
+  "PSA-87378606-2.jpg": {
+   "fp": "8006400d40c548c5495548b548dd4a9d48cd0ecd060d100d70c310071133211f",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2017 Rittenhouse WNBA Kiah Stokes",
+    "issue": "66",
+    "grade": "9",
+    "cert": "87378606"
+   }
+  }
+ }
+}

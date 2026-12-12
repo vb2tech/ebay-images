@@ -1,0 +1,74 @@
+{
+ "sku": "PSA-96685598",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-12-wnba-13",
+ "item": {
+  "sport": "Basketball",
+  "league": "WNBA",
+  "manufacturer": "Rittenhouse",
+  "parallel": "[Base]",
+  "autographed": false,
+  "series": "2015 Rittenhouse WNBA",
+  "issue": "72",
+  "player": "Kayla McBride",
+  "team": [
+   "San Antonio Stars"
+  ],
+  "season": "2015",
+  "year": "2015",
+  "grader": "PSA",
+  "grade": "9",
+  "cert": "96685598",
+  "features": [
+   "Base Set"
+  ],
+  "key_notes": [
+   "2014 stats on the back"
+  ]
+ },
+ "listing": {
+  "title": "2015 Rittenhouse WNBA #72 Kayla McBride PSA 9 Mint San Antonio Stars"
+ },
+ "photos": [
+  "PSA-96685598-1.jpg",
+  "PSA-96685598-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-12",
+   "event": "ingested",
+   "lot": "lot-2026-12-12-wnba-13"
+  }
+ ],
+ "photo_checks": {
+  "PSA-96685598-1.jpg": {
+   "fp": "0007c09d018d4f1d406d507d409d4e1d4b8d498d488d418d7047748e78227087",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2015 Rittenhouse WNBA Kayla McBride",
+    "issue": "72",
+    "grade": "9",
+    "cert": "96685598"
+   }
+  },
+  "PSA-96685598-2.jpg": {
+   "fp": "800f800d50554a1d434d42ed42bd41bf408f04dd112d886d609db0073226620f",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2015 Rittenhouse WNBA Kayla McBride",
+    "issue": "72",
+    "grade": "9",
+    "cert": "96685598"
+   }
+  }
+ }
+}

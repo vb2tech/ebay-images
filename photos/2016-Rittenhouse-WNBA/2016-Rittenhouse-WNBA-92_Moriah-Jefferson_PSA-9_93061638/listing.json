@@ -1,0 +1,76 @@
+{
+ "sku": "PSA-93061638",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-12-wnba-13",
+ "item": {
+  "sport": "Basketball",
+  "league": "WNBA",
+  "manufacturer": "Rittenhouse",
+  "parallel": "[Base]",
+  "autographed": false,
+  "series": "2016 Rittenhouse WNBA",
+  "issue": "92",
+  "player": "Moriah Jefferson",
+  "team": [
+   "San Antonio Stars"
+  ],
+  "season": "2016",
+  "year": "2016",
+  "grader": "PSA",
+  "grade": "9",
+  "cert": "93061638",
+  "features": [
+   "Rookie",
+   "Base Set"
+  ],
+  "key_notes": [
+   "2016 Rookie card",
+   "#2 overall pick, 2016 WNBA Draft (UConn)"
+  ]
+ },
+ "listing": {
+  "title": "2016 Rittenhouse WNBA #92 Moriah Jefferson RC PSA 9 Mint San Antonio Stars"
+ },
+ "photos": [
+  "PSA-93061638-1.jpg",
+  "PSA-93061638-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-12",
+   "event": "ingested",
+   "lot": "lot-2026-12-12-wnba-13"
+  }
+ ],
+ "photo_checks": {
+  "PSA-93061638-1.jpg": {
+   "fp": "8003490448944b864c9e4a5e48c64cb74ca5438d019ca00cb483b4c7b003348b",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2016 Rittenhouse WNBA Moriah Jefferson",
+    "issue": "92",
+    "grade": "9",
+    "cert": "93061638"
+   }
+  },
+  "PSA-93061638-2.jpg": {
+   "fp": "8006480c48554a354a96609d41ad418d439d338d238d300d7487100731232207",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2016 Rittenhouse WNBA Moriah Jefferson",
+    "issue": "92",
+    "grade": "9",
+    "cert": "93061638"
+   }
+  }
+ }
+}

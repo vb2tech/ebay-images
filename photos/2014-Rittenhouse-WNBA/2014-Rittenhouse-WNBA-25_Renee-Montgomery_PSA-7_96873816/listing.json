@@ -1,0 +1,74 @@
+{
+ "sku": "PSA-96873816",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-12-wnba-13",
+ "item": {
+  "sport": "Basketball",
+  "league": "WNBA",
+  "manufacturer": "Rittenhouse",
+  "parallel": "[Base]",
+  "autographed": false,
+  "series": "2014 Rittenhouse WNBA",
+  "issue": "25",
+  "player": "Renee Montgomery",
+  "team": [
+   "Connecticut Sun"
+  ],
+  "season": "2014",
+  "year": "2014",
+  "grader": "PSA",
+  "grade": "7",
+  "cert": "96873816",
+  "features": [
+   "Base Set"
+  ],
+  "key_notes": [
+   "2013 stats on the back; drafted #4 in 2009 (UConn)"
+  ]
+ },
+ "listing": {
+  "title": "2014 Rittenhouse WNBA #25 Renee Montgomery PSA 7 NM Connecticut Sun"
+ },
+ "photos": [
+  "PSA-96873816-1.jpg",
+  "PSA-96873816-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-12",
+   "event": "ingested",
+   "lot": "lot-2026-12-12-wnba-13"
+  }
+ ],
+ "photo_checks": {
+  "PSA-96873816-1.jpg": {
+   "fp": "e00c000f11bf25ef09c701c701d701c795a7991799269c9698079c8fb8033003",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2014 Rittenhouse WNBA Renee Montgomery",
+    "issue": "25",
+    "grade": "7",
+    "cert": "96873816"
+   }
+  },
+  "PSA-96873816-2.jpg": {
+   "fp": "0007001b3123225b2c7724b73327336731e731a73027280fe08d60062267421f",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2014 Rittenhouse WNBA Renee Montgomery",
+    "issue": "25",
+    "grade": "7",
+    "cert": "96873816"
+   }
+  }
+ }
+}

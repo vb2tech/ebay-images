@@ -1,0 +1,74 @@
+{
+ "sku": "PSA-87379256",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-12-wnba-13",
+ "item": {
+  "sport": "Basketball",
+  "league": "WNBA",
+  "manufacturer": "Rittenhouse",
+  "parallel": "[Base]",
+  "autographed": false,
+  "series": "2018 Rittenhouse WNBA",
+  "issue": "35",
+  "player": "Kayla Thornton",
+  "team": [
+   "Dallas Wings"
+  ],
+  "season": "2018",
+  "year": "2018",
+  "grader": "PSA",
+  "grade": "9",
+  "cert": "87379256",
+  "features": [
+   "Base Set"
+  ],
+  "key_notes": [
+   "2017 stats on the back"
+  ]
+ },
+ "listing": {
+  "title": "2018 Rittenhouse WNBA #35 Kayla Thornton PSA 9 Mint Dallas Wings"
+ },
+ "photos": [
+  "PSA-87379256-1.jpg",
+  "PSA-87379256-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-12",
+   "event": "ingested",
+   "lot": "lot-2026-12-12-wnba-13"
+  }
+ ],
+ "photo_checks": {
+  "PSA-87379256-1.jpg": {
+   "fp": "c007401161b965d966a962ed608d616d676d66cd628d622d410364cf780b2003",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2018 Rittenhouse WNBA Kayla Thornton",
+    "issue": "35",
+    "grade": "9",
+    "cert": "87379256"
+   }
+  },
+  "PSA-87379256-2.jpg": {
+   "fp": "0007409d611d611964d931a920b9207b255b221b211b21196c8f50075126301f",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2018 Rittenhouse WNBA Kayla Thornton",
+    "issue": "35",
+    "grade": "9",
+    "cert": "87379256"
+   }
+  }
+ }
+}

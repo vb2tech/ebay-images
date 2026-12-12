@@ -1,0 +1,74 @@
+{
+ "sku": "PSA-96777921",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-12-wnba-13",
+ "item": {
+  "sport": "Basketball",
+  "league": "WNBA",
+  "manufacturer": "Rittenhouse",
+  "parallel": "[Base]",
+  "autographed": false,
+  "series": "2017 Rittenhouse WNBA",
+  "issue": "82",
+  "player": "Dearica Hamby",
+  "team": [
+   "San Antonio Stars"
+  ],
+  "season": "2017",
+  "year": "2017",
+  "grader": "PSA",
+  "grade": "9",
+  "cert": "96777921",
+  "features": [
+   "Base Set"
+  ],
+  "key_notes": [
+   "2016 stats on the back"
+  ]
+ },
+ "listing": {
+  "title": "2017 Rittenhouse WNBA #82 Dearica Hamby PSA 9 Mint San Antonio Stars"
+ },
+ "photos": [
+  "PSA-96777921-1.jpg",
+  "PSA-96777921-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-12",
+   "event": "ingested",
+   "lot": "lot-2026-12-12-wnba-13"
+  }
+ ],
+ "photo_checks": {
+  "PSA-96777921-1.jpg": {
+   "fp": "000740594cc55d87498f498d4c2d4e2d4e3d4b3d4e1d4e1d108714873803b007",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2017 Rittenhouse WNBA Dearica Hamby",
+    "issue": "82",
+    "grade": "9",
+    "cert": "96777921"
+   }
+  },
+  "PSA-96777921-2.jpg": {
+   "fp": "0307811940c54ae55ad54a4d43c543674f2f4e0f430f448d6e4571071133600f",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2017 Rittenhouse WNBA Dearica Hamby",
+    "issue": "82",
+    "grade": "9",
+    "cert": "96777921"
+   }
+  }
+ }
+}

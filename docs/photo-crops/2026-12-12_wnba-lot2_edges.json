@@ -1,0 +1,270 @@
+{
+ "pad": 30,
+ "bottom_extra": 15,
+ "edges": {
+  "photos/2015-Rittenhouse-WNBA/2015-Rittenhouse-WNBA-80_Kaleena-Mosqueda-Lewis_CGC-9_1401013697019/CGC-1401013697019-1.jpg": {
+   "top": 188,
+   "bottom": 1835,
+   "left": 247,
+   "right": 1258
+  },
+  "photos/2015-Rittenhouse-WNBA/2015-Rittenhouse-WNBA-80_Kaleena-Mosqueda-Lewis_CGC-9_1401013697019/CGC-1401013697019-2.jpg": {
+   "top": 233,
+   "bottom": 1752,
+   "left": 312,
+   "right": 1238
+  },
+  "photos/2015-Rittenhouse-WNBA/2015-Rittenhouse-WNBA-54_Kiah-Stokes_CGC-8.5_1401013697020/CGC-1401013697020-1.jpg": {
+   "top": 210,
+   "bottom": 1838,
+   "left": 220,
+   "right": 1212
+  },
+  "photos/2015-Rittenhouse-WNBA/2015-Rittenhouse-WNBA-54_Kiah-Stokes_CGC-8.5_1401013697020/CGC-1401013697020-2.jpg": {
+   "top": 188,
+   "bottom": 1846,
+   "left": 200,
+   "right": 1215
+  },
+  "photos/2015-Rittenhouse-WNBA/2015-Rittenhouse-WNBA-68_Dearica-Hamby_BGS-8_0017991414/BGS-0017991414-1.jpg": {
+   "top": 150,
+   "bottom": 1910,
+   "left": 150,
+   "right": 1300
+  },
+  "photos/2015-Rittenhouse-WNBA/2015-Rittenhouse-WNBA-68_Dearica-Hamby_BGS-8_0017991414/BGS-0017991414-2.jpg": {
+   "top": 143,
+   "bottom": 1999,
+   "left": 92,
+   "right": 1306
+  },
+  "photos/2015-Rittenhouse-WNBA/2015-Rittenhouse-WNBA-18_Alyssa-Thomas_PSA-9_125661918/PSA-125661918-1.jpg": {
+   "top": 118,
+   "bottom": 1850,
+   "left": 215,
+   "right": 1300
+  },
+  "photos/2015-Rittenhouse-WNBA/2015-Rittenhouse-WNBA-18_Alyssa-Thomas_PSA-9_125661918/PSA-125661918-2.jpg": {
+   "top": 103,
+   "bottom": 1800,
+   "left": 298,
+   "right": 1287
+  },
+  "photos/2016-Rittenhouse-WNBA/2016-Rittenhouse-WNBA-105_Kahleah-Copper_PSA-9_126143610/PSA-126143610-1.jpg": {
+   "top": 112,
+   "bottom": 1842,
+   "left": 185,
+   "right": 1235
+  },
+  "photos/2016-Rittenhouse-WNBA/2016-Rittenhouse-WNBA-105_Kahleah-Copper_PSA-9_126143610/PSA-126143610-2.jpg": {
+   "top": 98,
+   "bottom": 1852,
+   "left": 200,
+   "right": 1242
+  },
+  "photos/2017-Rittenhouse-WNBA/2017-Rittenhouse-WNBA-2_Brittney-Sykes_PSA-9_138183026/PSA-138183026-1.jpg": {
+   "top": 155,
+   "bottom": 1802,
+   "left": 222,
+   "right": 1217
+  },
+  "photos/2017-Rittenhouse-WNBA/2017-Rittenhouse-WNBA-2_Brittney-Sykes_PSA-9_138183026/PSA-138183026-2.jpg": {
+   "top": 98,
+   "bottom": 1822,
+   "left": 205,
+   "right": 1262
+  },
+  "photos/2017-Rittenhouse-WNBA/2017-Rittenhouse-WNBA-26_Allisha-Gray_PSA-9_135769906/PSA-135769906-1.jpg": {
+   "top": 160,
+   "bottom": 1826,
+   "left": 210,
+   "right": 1202
+  },
+  "photos/2017-Rittenhouse-WNBA/2017-Rittenhouse-WNBA-26_Allisha-Gray_PSA-9_135769906/PSA-135769906-2.jpg": {
+   "top": 193,
+   "bottom": 1892,
+   "left": 205,
+   "right": 1247
+  },
+  "photos/2018-Rittenhouse-WNBA/2018-Rittenhouse-WNBA-78_Kia-Nurse_MNT-9_0000012022/MNT-0000012022-1.jpg": {
+   "top": 193,
+   "bottom": 1822,
+   "left": 192,
+   "right": 1272
+  },
+  "photos/2018-Rittenhouse-WNBA/2018-Rittenhouse-WNBA-78_Kia-Nurse_MNT-9_0000012022/MNT-0000012022-2.jpg": {
+   "top": 268,
+   "bottom": 1832,
+   "left": 215,
+   "right": 1197
+  },
+  "photos/2018-Rittenhouse-WNBA/2018-Rittenhouse-WNBA-14_Diamond-DeShields_SGC-10_0596109/SGC-0596109-1.jpg": {
+   "top": 138,
+   "bottom": 1890,
+   "left": 140,
+   "right": 1268
+  },
+  "photos/2018-Rittenhouse-WNBA/2018-Rittenhouse-WNBA-14_Diamond-DeShields_SGC-10_0596109/SGC-0596109-2.jpg": {
+   "top": 103,
+   "bottom": 1866,
+   "left": 158,
+   "right": 1302
+  },
+  "photos/2014-Rittenhouse-WNBA/2014-Rittenhouse-WNBA-25_Renee-Montgomery_PSA-7_96873816/PSA-96873816-1.jpg": {
+   "top": 55,
+   "bottom": 1970,
+   "left": 160,
+   "right": 1352
+  },
+  "photos/2014-Rittenhouse-WNBA/2014-Rittenhouse-WNBA-25_Renee-Montgomery_PSA-7_96873816/PSA-96873816-2.jpg": {
+   "top": 95,
+   "bottom": 1970,
+   "left": 125,
+   "right": 1240
+  },
+  "photos/2010-Rittenhouse-WNBA/2010-Rittenhouse-WNBA-9_Renee-Montgomery_PSA-9_87377829/PSA-87377829-1.jpg": {
+   "top": 85,
+   "bottom": 1900,
+   "left": 200,
+   "right": 1345
+  },
+  "photos/2010-Rittenhouse-WNBA/2010-Rittenhouse-WNBA-9_Renee-Montgomery_PSA-9_87377829/PSA-87377829-2.jpg": {
+   "top": 115,
+   "bottom": 1960,
+   "left": 187,
+   "right": 1327
+  },
+  "photos/2009-Rittenhouse-WNBA/2009-Rittenhouse-WNBA-RC4_Renee-Montgomery_PSA-7_79914264/PSA-79914264-1.jpg": {
+   "top": 165,
+   "bottom": 1850,
+   "left": 295,
+   "right": 1335
+  },
+  "photos/2009-Rittenhouse-WNBA/2009-Rittenhouse-WNBA-RC4_Renee-Montgomery_PSA-7_79914264/PSA-79914264-2.jpg": {
+   "top": 165,
+   "bottom": 1845,
+   "left": 185,
+   "right": 1260
+  },
+  "photos/2017-Rittenhouse-WNBA/2017-Rittenhouse-WNBA-82_Dearica-Hamby_PSA-9_96777921/PSA-96777921-1.jpg": {
+   "top": 140,
+   "bottom": 1782,
+   "left": 227,
+   "right": 1325
+  },
+  "photos/2017-Rittenhouse-WNBA/2017-Rittenhouse-WNBA-82_Dearica-Hamby_PSA-9_96777921/PSA-96777921-2.jpg": {
+   "top": 140,
+   "bottom": 1815,
+   "left": 225,
+   "right": 1260
+  },
+  "photos/2016-Rittenhouse-WNBA/2016-Rittenhouse-WNBA-102_Bria-Hartley_PSA-8_93061658/PSA-93061658-1.jpg": {
+   "top": 90,
+   "bottom": 1845,
+   "left": 210,
+   "right": 1325
+  },
+  "photos/2016-Rittenhouse-WNBA/2016-Rittenhouse-WNBA-102_Bria-Hartley_PSA-8_93061658/PSA-93061658-2.jpg": {
+   "top": 102,
+   "bottom": 1885,
+   "left": 232,
+   "right": 1365
+  },
+  "photos/2015-Rittenhouse-WNBA/2015-Rittenhouse-WNBA-68_Dearica-Hamby_PSA-7_66846163/PSA-66846163-1.jpg": {
+   "top": 132,
+   "bottom": 1825,
+   "left": 280,
+   "right": 1310
+  },
+  "photos/2015-Rittenhouse-WNBA/2015-Rittenhouse-WNBA-68_Dearica-Hamby_PSA-7_66846163/PSA-66846163-2.jpg": {
+   "top": 90,
+   "bottom": 1872,
+   "left": 177,
+   "right": 1270
+  },
+  "photos/2017-Rittenhouse-WNBA/2017-Rittenhouse-WNBA-88_Moriah-Jefferson_PSA-9_96777918/PSA-96777918-1.jpg": {
+   "top": 115,
+   "bottom": 1885,
+   "left": 220,
+   "right": 1352
+  },
+  "photos/2017-Rittenhouse-WNBA/2017-Rittenhouse-WNBA-88_Moriah-Jefferson_PSA-9_96777918/PSA-96777918-2.jpg": {
+   "top": 115,
+   "bottom": 1905,
+   "left": 205,
+   "right": 1342
+  },
+  "photos/2017-Rittenhouse-WNBA/2017-Rittenhouse-WNBA-86_Kayla-McBride_PSA-9_96777919/PSA-96777919-1.jpg": {
+   "top": 152,
+   "bottom": 1867,
+   "left": 245,
+   "right": 1265
+  },
+  "photos/2017-Rittenhouse-WNBA/2017-Rittenhouse-WNBA-86_Kayla-McBride_PSA-9_96777919/PSA-96777919-2.jpg": {
+   "top": 102,
+   "bottom": 1897,
+   "left": 187,
+   "right": 1345
+  },
+  "photos/2015-Rittenhouse-WNBA/2015-Rittenhouse-WNBA-72_Kayla-McBride_PSA-9_96685598/PSA-96685598-1.jpg": {
+   "top": 165,
+   "bottom": 1810,
+   "left": 155,
+   "right": 1237
+  },
+  "photos/2015-Rittenhouse-WNBA/2015-Rittenhouse-WNBA-72_Kayla-McBride_PSA-9_96685598/PSA-96685598-2.jpg": {
+   "top": 102,
+   "bottom": 1910,
+   "left": 135,
+   "right": 1310
+  },
+  "photos/2016-Rittenhouse-WNBA/2016-Rittenhouse-WNBA-92_Moriah-Jefferson_PSA-9_93061638/PSA-93061638-1.jpg": {
+   "top": 140,
+   "bottom": 1907,
+   "left": 245,
+   "right": 1325
+  },
+  "photos/2016-Rittenhouse-WNBA/2016-Rittenhouse-WNBA-92_Moriah-Jefferson_PSA-9_93061638/PSA-93061638-2.jpg": {
+   "top": 127,
+   "bottom": 1825,
+   "left": 257,
+   "right": 1330
+  },
+  "photos/2016-Rittenhouse-WNBA/2016-Rittenhouse-WNBA-27_Morgan-Tuck_CGC-9.5_1401018471006/CGC-1401018471006-1.jpg": {
+   "top": 77,
+   "bottom": 1907,
+   "left": 102,
+   "right": 1270
+  },
+  "photos/2016-Rittenhouse-WNBA/2016-Rittenhouse-WNBA-27_Morgan-Tuck_CGC-9.5_1401018471006/CGC-1401018471006-2.jpg": {
+   "top": 115,
+   "bottom": 1870,
+   "left": 172,
+   "right": 1332
+  },
+  "photos/2018-Rittenhouse-WNBA/2018-Rittenhouse-WNBA-35_Kayla-Thornton_PSA-9_87379256/PSA-87379256-1.jpg": {
+   "top": 147,
+   "bottom": 1792,
+   "left": 185,
+   "right": 1262
+  },
+  "photos/2018-Rittenhouse-WNBA/2018-Rittenhouse-WNBA-35_Kayla-Thornton_PSA-9_87379256/PSA-87379256-2.jpg": {
+   "top": 190,
+   "bottom": 1822,
+   "left": 187,
+   "right": 1260
+  },
+  "photos/2017-Rittenhouse-WNBA/2017-Rittenhouse-WNBA-66_Kiah-Stokes_PSA-9_87378606/PSA-87378606-1.jpg": {
+   "top": 102,
+   "bottom": 1885,
+   "left": 192,
+   "right": 1340
+  },
+  "photos/2017-Rittenhouse-WNBA/2017-Rittenhouse-WNBA-66_Kiah-Stokes_PSA-9_87378606/PSA-87378606-2.jpg": {
+   "top": 90,
+   "bottom": 1910,
+   "left": 165,
+   "right": 1337
+  }
+ }
+}

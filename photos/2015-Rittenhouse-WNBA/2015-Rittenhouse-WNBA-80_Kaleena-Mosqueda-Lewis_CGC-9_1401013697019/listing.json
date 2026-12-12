@@ -48,7 +48,7 @@
  ],
  "photo_checks": {
   "CGC-1401013697019-1.jpg": {
-   "fp": "000c103604d6079e103e115e04de049e065e031e915e880e8e2e880ec816f781",
+   "fp": "410d40fd4dc54435422d4a6748ef4c8f4c5e4e1e4b2e6806340b340b300a300d",
    "date": "2026-12-12",
    "method": "label-read",
    "result": "match",
@@ -61,7 +61,7 @@
    }
   },
   "CGC-1401013697019-2.jpg": {
-   "fp": "7400000c107c976c966c943c90dc98ec986498c49a9c887c98c4d8cdc81df7f3",
+   "fp": "4087403c4b554d314d534857696569706930687062406846302e706870612003",
    "date": "2026-12-12",
    "method": "label-read",
    "result": "match-no-cert",

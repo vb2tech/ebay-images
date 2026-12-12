@@ -1,0 +1,74 @@
+{
+ "sku": "PSA-96777918",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-12-wnba-13",
+ "item": {
+  "sport": "Basketball",
+  "league": "WNBA",
+  "manufacturer": "Rittenhouse",
+  "parallel": "[Base]",
+  "autographed": false,
+  "series": "2017 Rittenhouse WNBA",
+  "issue": "88",
+  "player": "Moriah Jefferson",
+  "team": [
+   "San Antonio Stars"
+  ],
+  "season": "2017",
+  "year": "2017",
+  "grader": "PSA",
+  "grade": "9",
+  "cert": "96777918",
+  "features": [
+   "Base Set"
+  ],
+  "key_notes": [
+   "Second-year card (2016 stats on the back)"
+  ]
+ },
+ "listing": {
+  "title": "2017 Rittenhouse WNBA #88 Moriah Jefferson PSA 9 Mint San Antonio Stars"
+ },
+ "photos": [
+  "PSA-96777918-1.jpg",
+  "PSA-96777918-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-12",
+   "event": "ingested",
+   "lot": "lot-2026-12-12-wnba-13"
+  }
+ ],
+ "photo_checks": {
+  "PSA-96777918-1.jpg": {
+   "fp": "0007c00944e5160746c7488f49cd4a6d49f54c2d460d510d58071a471803b003",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2017 Rittenhouse WNBA Moriah Jefferson",
+    "issue": "88",
+    "grade": "9",
+    "cert": "96777918"
+   }
+  },
+  "PSA-96777918-2.jpg": {
+   "fp": "00078809418d41ad588558cd486d596d494d0e8d038d100d7485b007b227600f",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2017 Rittenhouse WNBA Moriah Jefferson",
+    "issue": "88",
+    "grade": "9",
+    "cert": "96777918"
+   }
+  }
+ }
+}
