@@ -157,6 +157,27 @@ def rule_for(rules, key):
     return None
 
 
+def listings_sheet_xml(path):
+    """Raw XML of the Listings sheet of an .xlsx, or None."""
+    import zipfile
+    try:
+        z = zipfile.ZipFile(path)
+        wbx = z.read("xl/workbook.xml").decode("utf-8", "ignore")
+        rels = z.read("xl/_rels/workbook.xml.rels").decode("utf-8", "ignore")
+    except Exception:
+        return None
+    m = re.search(r'<sheet [^>]*name="Listings"[^>]*r:id="([^"]+)"', wbx) or re.search(r'<sheet [^>]*r:id="([^"]+)"[^>]*name="Listings"', wbx)
+    if not m:
+        return None
+    t = re.search(r'<Relationship [^>]*Id="%s"[^>]*Target="([^"]+)"' % re.escape(m.group(1)), rels) \
+        or re.search(r'<Relationship [^>]*Target="([^"]+)"[^>]*Id="%s"' % re.escape(m.group(1)), rels)
+    if not t:
+        return None
+    target = t.group(1).lstrip("/")
+    target = target if target.startswith("xl/") else "xl/" + target
+    return z.read(target).decode("utf-8", "ignore")
+
+
 def validate(path, rules, template=None, strict=False, repo=None, check_urls=False, today=None):
     rep = Report()
     header, body, wb = read_rows(path)
@@ -186,6 +207,32 @@ def validate(path, rules, template=None, strict=False, repo=None, check_urls=Fal
                 "policies and item-specific values were NOT checked.", "Re-run with --template templates/ebay-category-template-259104.xlsx")
     if not body:
         rep.add("ERROR", 0, "", "", "No listing rows found below the header.", "Fill rows starting at row 5.")
+
+    # --- how eBay reads the Category ID cell (Dec 2026: 13 of 13 rows failed with error 37
+    #     "Item.PrimaryCategory.CategoryID invalid or missing" when the formula's stored result was a number;
+    #     Excel stores it as text, which is what eBay's reader expects)
+    if path.lower().endswith(".xlsx") and "Category ID" in idx:
+        x = listings_sheet_xml(path)
+        if x:
+            colc = col_letter(idx["Category ID"])
+            bad = []
+            for m in re.finditer(r'<c r="%s(\d+)"([^>]*)>(.*?)</c>' % colc, x, re.S):
+                rn, attrs, inner = int(m.group(1)), m.group(2), m.group(3)
+                if rn <= 4 or "<f" not in inner:
+                    continue
+                v = re.search(r"<v>([^<]*)</v>", inner)
+                if v and v.group(1) not in ("", "0", "0.0") and 't="str"' not in attrs:
+                    bad.append(rn)
+            if bad:
+                rep.add("ERROR", 0, "", "Category ID",
+                        f"Category ID on row(s) {', '.join(map(str, bad[:10]))} is a formula whose stored result is a number. "
+                        "eBay rejects these rows (error 37, CategoryID invalid or missing).",
+                        "Store the formula result as text (t=\"str\"), as Excel does, or type the ID as a plain value.")
+            hid = re.search(r'<col min="(\d+)" max="(\d+)"[^>]*hidden="(?:true|1)"', x[:x.find("</cols>") + 1] if "</cols>" in x else "")
+            ci = idx["Category ID"] + 1
+            if hid and int(hid.group(1)) <= ci <= int(hid.group(2)):
+                rep.add("INFO", 0, "", "Category ID", "The Category ID column is hidden (eBay's template default).",
+                        "Fine if the IDs are stored as text; unhide it to see them.")
 
     def g(vals, k):
         i = idx.get(k)

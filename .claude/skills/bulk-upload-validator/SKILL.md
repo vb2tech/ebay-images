@@ -32,7 +32,8 @@ python3 -I .claude/skills/bulk-upload-validator/scripts/validate.py <file> \
 2. **Formats and lists**: closed item-specific lists (Format, Era, Grade, Professional Grader), 65-char aspect values, Buy It Now ≥ 30% over an auction start, best-offer prices below Start price, schedule time in the next 3 weeks.
 3. **Project standard** (errors in `--strict`): SKU and the 14 item specifics we can read off a slab.
 4. **Photo shows the right slab** (with `--repo`): every photo must have a recorded label read whose cert matches the listing (see below). Errors: the label read shows another slab; the picture is the same as a photo in a different listing; (strict) the photo was never read or has changed since. Warning: the same picture repeated inside one listing.
-5. **Consistency**: duplicate SKU/cert (errors), title grade = C:Grade, condition fits grade, year fits era, SKU matches grader/cert/photo filenames.
+5. **Category ID cell** (.xlsx): eBay reads the stored result of the template's Category ID formula and fails every row (error 37, "Item.PrimaryCategory.CategoryID invalid or missing") unless that result is stored as text, as Excel saves it. A formula with a numeric stored result is an error.
+6. **Consistency**: duplicate SKU/cert (errors), title grade = C:Grade, condition fits grade, year fits era, SKU matches grader/cert/photo filenames.
 
 ## Photo-label check (`scripts/photo_check.py`)
 File names can't prove a photo shows the right book. In Nov 2026, 20 of 110 photos sat in the wrong item's folder, so **every photo needs a label read on record** before it can go into an upload file.

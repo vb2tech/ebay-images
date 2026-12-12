@@ -145,6 +145,18 @@
    "event": "exported",
    "batch": "2026-12-12_cards-261328_13_review",
    "action": "Add"
+  },
+  {
+   "date": "2026-12-12",
+   "event": "upload_failed",
+   "batch": "2026-12-12_cards-261328_13_review",
+   "reason": "Failure 37 Error - Input data for tag <Item.PrimaryCategory.CategoryID> is invalid or missing. Please check API documentation.|Item.PrimaryCategory.CategoryID|"
+  },
+  {
+   "date": "2026-12-12",
+   "event": "exported",
+   "batch": "2026-12-12_cards-261328_13_review-v2",
+   "action": "Add"
   }
  ],
  "photo_checks": {

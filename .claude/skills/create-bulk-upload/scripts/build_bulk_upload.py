@@ -294,7 +294,9 @@ def main():
         for h in header:
             k, ref = key[h], f"{COL[h]}{n}"
             if k == "Category ID":
-                cells.append(f'<c r="{ref}" s="{colstyle.get("C", "28")}" t="n"><f>IF(NOT(ISBLANK(D{n})), VLOOKUP(D{n},Categories!$A$2:$B$51,2,FALSE), "")</f><v>{v["Category ID"]}</v></c>')
+                # eBay reads the stored result of this formula and needs it as text, exactly as Excel saves it
+                # (a numeric result failed every row with error 37, Dec 2026)
+                cells.append(f'<c r="{ref}" s="{colstyle.get("C", "28")}" t="str"><f>IF(NOT(ISBLANK(D{n})), VLOOKUP(D{n},Categories!$A$2:$B$51,2,FALSE), &quot;&quot;)</f><v>{v["Category ID"]}</v></c>')
                 continue
             if k in ("C:Issue Number", "C:Features", "C:Cover Artist", "C:Language", "C:Signed", "C:Unit of Sale", "C:Vintage") and h not in ext_cols \
                     and D.get("kind") != "trading_cards":  # comics-only extension aspects
@@ -307,6 +309,8 @@ def main():
         s, cnt = re.subn(rf'<row r="{n}"[^>]*>.*?</row>', lambda m: rowxml, s, count=1, flags=re.S)
         if not cnt:
             sys.exit(f"Template has no row {n}")
+    # show the Category ID column (eBay's template hides it) so the IDs can be checked by eye
+    s = re.sub(r'(<col min="3" max="3"[^>]*?) hidden="(?:true|1)"', r"\1", s, count=1)
     # eBay's template caches 0 as the Category ID formula result in every blank row, so viewers that don't
     # recalculate show a column of zeros. Keep the formula, cache an empty result instead.
     s = re.sub(r'<c r="([A-Z]+\d+)"((?: s="\d+")?) t="n"><f>(IF\(NOT\(ISBLANK[^<]*)</f><v>0(?:\.0)?</v></c>',
