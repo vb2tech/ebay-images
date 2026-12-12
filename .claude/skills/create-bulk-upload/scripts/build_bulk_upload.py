@@ -263,6 +263,8 @@ def main():
                 v.update({"Shipping profile name": "", "Shipping service 1 option": fb["service"],
                           "Shipping service 1 cost": (L.money(fb["cost"]), True),
                           "Shipping service 1 priority": (fb["priority"], True), "Max dispatch time": (fb["max_dispatch"], True)})
+            if not ret:   # template lists no return policy: say it on the listing instead
+                v.update({"Return profile name": "", "Returns accepted option": D.get("returns_legacy", "ReturnsNotAccepted")})
             if schedule:
                 v["Schedule Time"] = schedule
             rows.append(v)
@@ -304,6 +306,8 @@ def main():
             v.update({"Shipping profile name": "", "Shipping service 1 option": fb["service"],
                       "Shipping service 1 cost": (L.money(fb["cost"]), True),
                       "Shipping service 1 priority": (fb["priority"], True), "Max dispatch time": (fb["max_dispatch"], True)})
+        if not ret:   # template lists no return policy: say it on the listing instead
+            v.update({"Return profile name": "", "Returns accepted option": D.get("returns_legacy", "ReturnsNotAccepted")})
         if schedule:
             v["Schedule Time"] = schedule
         rows.append(v)

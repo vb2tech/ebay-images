@@ -1,7 +1,7 @@
 {
  "sku": "CGC-6064050141",
  "template": "cards-261328",
- "status": "priced",
+ "status": "exported",
  "lot": "lot-2026-12-11-wnba-cards",
  "item": {
   "series": "2015 Rittenhouse WNBA Autographs",
@@ -205,6 +205,12 @@
    "event": "upload_failed",
    "batch": "2026-12-12_cards-261328_12_active-report",
    "reason": "marked failed by seller"
+  },
+  {
+   "date": "2026-12-12",
+   "event": "exported",
+   "batch": "2026-12-12_cards-261328_12",
+   "action": "Add"
   }
  ],
  "photo_checks": {

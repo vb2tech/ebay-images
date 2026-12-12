@@ -26,3 +26,7 @@ The same template also lists lots, sealed boxes, sealed packs and price guides; 
 Folder: `photos/<Set>/<Set>-<card#>_<Player>_<Grader>-<grade>_<cert>/`. SKU `<Grader>-<cert>`.
 
 Defaults (shipping $4.99 Parcel Select policy, no returns, Best Offer on, Hartford, CT) live in `templates/cards-261328/listing_defaults.json`.
+
+
+## Template update 2026-12-12
+The card template downloaded 2026-12-12 has 82 columns (it dropped the lot/box aspects) and an **empty BusinessPolicy sheet**. With no policy names available, shipping and returns go on each listing: `Shipping service 1 option` USPSParcel, cost 6.99, priority 1, `Max dispatch time` 3, `Returns accepted option` ReturnsNotAccepted. Policy name columns stay blank (never mix the two).

@@ -1,59 +1,61 @@
 {
- "_about": "Seller choices applied to every graded sports-card listing by create-bulk-upload. Edit here, not in the scripts.",
- "kind": "trading_cards",
- "action": "Add",
- "action_note": "Comics use Draft via the drafts CSV, but that CSV has no condition descriptors (grader/grade/cert), which graded cards require. Cards go up with Add in eBay's template, so rows publish live: review prices first.",
- "category_name": "/Sports Mem, Cards & Fan Shop/Sports Trading Cards/Trading Card Singles",
- "category_id": "261328",
- "condition_graded": "2750-Graded",
- "format": "FixedPrice",
- "duration": "GTC",
- "quantity": 1,
- "best_offer_enabled": 0,
- "location": "Hartford, CT",
- "shipping": {
-  "profile_exact": "Flat:USPS Parcel Se($4.99),3 business days - (ID: 205031845016)",
-  "profile_contains": "($4.99),3 business days",
-  "fallback_legacy": {
-   "service": "USPSParcel",
-   "cost": 4.99,
-   "priority": 1,
-   "max_dispatch": 3
-  }
- },
- "return_profile_startswith": "No returns accepted - ",
- "payment_profile_contains": "eBay Payments",
- "type": "Sports Trading Card",
- "required_item": [
-  "series",
-  "issue",
-  "player",
-  "sport",
-  "league",
-  "team",
-  "manufacturer",
-  "season",
-  "grader",
-  "grade",
-  "cert"
- ],
- "grader_descriptor": {
-  "PSA": "Professional Sports Authenticator (PSA)",
-  "CGC": "Certified Guaranty Company (CGC)",
-  "BGS": "Beckett Grading Services (BGS)",
-  "SGC": "Sportscard Guaranty Corporation (SGC)",
-  "CSG": "Certified Sports Guaranty (CSG)",
-  "TAG": "Technical Authentication & Grading (TAG)",
-  "HGA": "Hybrid Grading Approach (HGA)"
- },
- "league_names": {
-  "WNBA": "Women's National Basketball Association (WNBA)",
-  "NBA": "National Basketball Association (NBA)",
-  "NFL": "National Football League (NFL)",
-  "MLB": "Major League Baseball (MLB)",
-  "NHL": "National Hockey League (NHL)"
- },
- "include_extension_aspects": false,
- "description_footer": "You will receive the exact slab pictured. Photos show the actual item. Ships in a padded mailer with slab protection.",
- "best_offer_note": "Seller rule 2026-12-11: no Best Offer on cards; these are rare and the list price is the price."
+  "_about": "Seller choices applied to every graded sports-card listing by create-bulk-upload. Edit here, not in the scripts.",
+  "kind": "trading_cards",
+  "action": "Add",
+  "action_note": "Comics use Draft via the drafts CSV, but that CSV has no condition descriptors (grader/grade/cert), which graded cards require. Cards go up with Add in eBay's template, so rows publish live: review prices first.",
+  "category_name": "/Sports Mem, Cards & Fan Shop/Sports Trading Cards/Trading Card Singles",
+  "category_id": "261328",
+  "condition_graded": "2750-Graded",
+  "format": "FixedPrice",
+  "duration": "GTC",
+  "quantity": 1,
+  "best_offer_enabled": 0,
+  "location": "Hartford, CT",
+  "shipping": {
+    "profile_exact": null,
+    "profile_contains": "($6.99)",
+    "fallback_legacy": {
+      "service": "USPSParcel",
+      "cost": 6.99,
+      "priority": 1,
+      "max_dispatch": 3
+    },
+    "note": "2026-12-12: seller set card shipping to $6.99. The Dec 12 template lists no business policies, so shipping goes on each listing (USPSParcel, $6.99, 3-day handling), as in the comics file eBay accepted."
+  },
+  "return_profile_startswith": "No returns accepted - ",
+  "payment_profile_contains": "eBay Payments",
+  "type": "Sports Trading Card",
+  "required_item": [
+    "series",
+    "issue",
+    "player",
+    "sport",
+    "league",
+    "team",
+    "manufacturer",
+    "season",
+    "grader",
+    "grade",
+    "cert"
+  ],
+  "grader_descriptor": {
+    "PSA": "Professional Sports Authenticator (PSA)",
+    "CGC": "Certified Guaranty Company (CGC)",
+    "BGS": "Beckett Grading Services (BGS)",
+    "SGC": "Sportscard Guaranty Corporation (SGC)",
+    "CSG": "Certified Sports Guaranty (CSG)",
+    "TAG": "Technical Authentication & Grading (TAG)",
+    "HGA": "Hybrid Grading Approach (HGA)"
+  },
+  "league_names": {
+    "WNBA": "Women's National Basketball Association (WNBA)",
+    "NBA": "National Basketball Association (NBA)",
+    "NFL": "National Football League (NFL)",
+    "MLB": "Major League Baseball (MLB)",
+    "NHL": "National Hockey League (NHL)"
+  },
+  "include_extension_aspects": false,
+  "description_footer": "You will receive the exact slab pictured. Photos show the actual item. Ships in a padded mailer with slab protection.",
+  "best_offer_note": "Seller rule 2026-12-11: no Best Offer on cards; these are rare and the list price is the price.",
+  "returns_legacy": "ReturnsNotAccepted"
 }
