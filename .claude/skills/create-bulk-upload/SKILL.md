@@ -24,8 +24,9 @@ If it reports anything other than `0 problem(s)`, run the read-and-record workfl
 ## Build
 ```bash
 cd /home/claude/ebay-images
-python3 -I .claude/skills/create-bulk-upload/scripts/build_bulk_upload.py [--group comics-259104] [--sku ...] [--location "City, ST"] [--action Draft|Add] [--dry-run]
+python3 -I .claude/skills/create-bulk-upload/scripts/build_bulk_upload.py [--group comics-259104] [--sku ...] [--location "City, ST"] [--action Draft|Add] [--schedule +7d] [--dry-run]
 ```
+- **Review before going live (graded cards):** eBay's drafts upload can't carry the grader, grade or cert, so card batches use `--schedule +7d` instead. The listings upload complete and wait in Seller Hub → Listings → Scheduled, hidden from buyers, until the start date (00:00 GMT = 7 pm Eastern the evening before). The seller reviews them there, then starts them early or lets them start on the date. `--schedule` also takes `YYYY-MM-DD HH:MM:SS` in GMT, 3 weeks at most. eBay sometimes keeps the date but changes the start time, so check the start time in Seller Hub after upload.
 - Default picks every item with status `priced` (approved price, never exported). `--sku` builds specific items.
 - Fills the group's eBay template (one row per item, rows 5+), keeps eBay's dropdowns and hidden sheets intact, and writes `uploads/<date>_<group>_<n>/`.
 - Runs the **bulk-upload-validator** in `--strict` mode with `--repo` (photo files must exist on `main`).
