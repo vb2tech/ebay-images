@@ -221,8 +221,8 @@
  ],
  "photo_checks": {
   "PSA-88464797-1.jpg": {
-   "fp": "00194209730173e171c16611661167916731663167717b616cb97cb37973e1fb",
-   "date": "2026-12-11",
+   "fp": "010cc104f380f1a0e560e658e698e398eb18e638e538d3b0d4dcfc91f939c1bd",
+   "date": "2026-12-12",
    "method": "label-read",
    "result": "match",
    "reason": "",
@@ -234,15 +234,15 @@
    }
   },
   "PSA-88464797-2.jpg": {
-   "fp": "0003218d39103f003ce0396139f1b3113351b351b931b2d1b599bd29f5b9c2ff",
-   "date": "2026-12-11",
+   "fp": "010cc104eb18ed60e8e0f960e2d8e618e658e658e718f5d0ce8cd935db2d64dd",
+   "date": "2026-12-12",
    "method": "label-read",
    "result": "match",
    "reason": "",
    "label": {
     "title": "2018 Rittenhouse WNBA Jordin Canada",
     "issue": "96",
-    "grade": "",
+    "grade": "10",
     "cert": "88464797"
    }
   }

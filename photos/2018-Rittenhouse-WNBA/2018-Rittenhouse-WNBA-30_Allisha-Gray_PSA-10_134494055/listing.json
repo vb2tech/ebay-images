@@ -211,8 +211,8 @@
  ],
  "photo_checks": {
   "PSA-134494055-1.jpg": {
-   "fp": "100340196801798179c174d170f972797131731973197b31eec9fed1fd31c1ff",
-   "date": "2026-12-11",
+   "fp": "001cc004f180f180f540e1c8e2f8e578e738e618e518f330c6dcfc99f931c3ff",
+   "date": "2026-12-12",
    "method": "label-read",
    "result": "match",
    "reason": "",
@@ -224,15 +224,15 @@
    }
   },
   "PSA-134494055-2.jpg": {
-   "fp": "000740296001770176a179c174e1723173317333733372e36913e97beb5b84ff",
-   "date": "2026-12-11",
+   "fp": "0014c034e910e710e6d0f9e0e4f0e218e518e718f519f371ee89db3ddb2de4ef",
+   "date": "2026-12-12",
    "method": "label-read",
    "result": "match",
    "reason": "",
    "label": {
     "title": "2018 Rittenhouse WNBA Allisha Gray",
     "issue": "30",
-    "grade": "",
+    "grade": "10",
     "cert": "134494055"
    }
   }

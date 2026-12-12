@@ -215,8 +215,8 @@
  ],
  "photo_checks": {
   "CGC-6064050141-1.jpg": {
-   "fp": "00090111769132513461375133313133733171317cf17ac97c216e29e13bc5ff",
-   "date": "2026-12-11",
+   "fp": "001ca108a6c8b268282827682338a338f318f338e8f0f4e8dc94dc14d13c81df",
+   "date": "2026-12-12",
    "method": "label-read",
    "result": "match",
    "reason": "",
@@ -228,8 +228,8 @@
    }
   },
   "CGC-6064050141-2.jpg": {
-   "fp": "000c40097501745174d13711359133717173797374e3732378337c33fb0381ff",
-   "date": "2026-12-11",
+   "fp": "0004a002eb88e868e8c86b086c886338e338e928ec68f310f0b8f498f31400ff",
+   "date": "2026-12-12",
    "method": "label-read",
    "result": "match-no-cert",
    "reason": "cert unreadable; series, issue and grade match",

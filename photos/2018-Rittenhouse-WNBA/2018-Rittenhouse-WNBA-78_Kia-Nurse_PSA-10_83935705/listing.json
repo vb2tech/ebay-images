@@ -221,8 +221,8 @@
  ],
  "photo_checks": {
   "PSA-83935705-1.jpg": {
-   "fp": "00074019710179c1702174b174d171f177b176b372b36f637693fc93f17bc3ff",
-   "date": "2026-12-11",
+   "fp": "0000c10cf180f1c0f2b0f4b8e4c8e1787798669876d87d706edd7cd9e93dc3ff",
+   "date": "2026-12-12",
    "method": "label-read",
    "result": "match",
    "reason": "",
@@ -234,15 +234,15 @@
    }
   },
   "PSA-83935705-2.jpg": {
-   "fp": "0003400972017d4171c179c175a1e63177b17731723177e36f9b7b7b6b7be4ff",
-   "date": "2026-12-11",
+   "fp": "0004c104eb007d4079e0f9c0e4b0e6b8e6d8e718f718f7f0ce8cd9355b2de6dd",
+   "date": "2026-12-12",
    "method": "label-read",
    "result": "match",
    "reason": "",
    "label": {
     "title": "2018 Rittenhouse WNBA Kia Nurse",
     "issue": "78",
-    "grade": "",
+    "grade": "10",
     "cert": "83935705"
    }
   }

@@ -219,8 +219,8 @@
  ],
  "photo_checks": {
   "PSA-141764326-1.jpg": {
-   "fp": "000320097a0179813861325131b17371731173317271f9a1f6d9fcb3f17bc3ff",
-   "date": "2026-12-11",
+   "fp": "0008c004f640fba0f070e248e3b8e338e718e698e678f5b1c6ddfc91f931c2fd",
+   "date": "2026-12-12",
    "method": "label-read",
    "result": "match",
    "reason": "",
@@ -232,15 +232,15 @@
    }
   },
   "PSA-141764326-2.jpg": {
-   "fp": "00050001300939113bd13cf139b1395138b1b931b931fad9f5bbf5abd3ff85ff",
-   "date": "2026-12-11",
+   "fp": "0001c024e910ef10e690f960e370e258e598e730e631f5f1dd99d36dd32d6dff",
+   "date": "2026-12-12",
    "method": "label-read",
    "result": "match",
    "reason": "",
    "label": {
     "title": "2018 Rittenhouse WNBA Kelsey Plum",
     "issue": "54",
-    "grade": "",
+    "grade": "10",
     "cert": "141764326"
    }
   }

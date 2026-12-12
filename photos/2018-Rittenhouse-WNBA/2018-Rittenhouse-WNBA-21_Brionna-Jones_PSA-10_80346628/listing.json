@@ -219,8 +219,8 @@
  ],
  "photo_checks": {
   "PSA-80346628-1.jpg": {
-   "fp": "0006401960017381734172c1619173b173336633723376236cb37ca3f97382ff",
-   "date": "2026-12-11",
+   "fp": "00098104e200f380e240eb58e598e298e798e718e359f651d49dfc91f97982ff",
+   "date": "2026-12-12",
    "method": "label-read",
    "result": "match",
    "reason": "",
@@ -232,15 +232,15 @@
    }
   },
   "PSA-80346628-2.jpg": {
-   "fp": "00036009700177017781784173717231723172b173b373f3699be97beb3b96ff",
-   "date": "2026-12-11",
+   "fp": "000cc00cf900e700f690f960f338e218e618e698f698f5f1ce8dd92ddb2d64ff",
+   "date": "2026-12-12",
    "method": "label-read",
    "result": "match",
    "reason": "",
    "label": {
     "title": "2018 Rittenhouse WNBA Brionna Jones",
     "issue": "21",
-    "grade": "",
+    "grade": "10",
     "cert": "80346628"
    }
   }

@@ -214,8 +214,8 @@
  ],
  "photo_checks": {
   "PSA-95613587-1.jpg": {
-   "fp": "00164119610160b1687161b16c916d916633669372f372736cbb74e37b73c7ff",
-   "date": "2026-12-11",
+   "fp": "01088304e8a8e2d8c878c198ca88cbd8ce18e658e678f378dcfdfcf1fb3187fd",
+   "date": "2026-12-12",
    "method": "label-read",
    "result": "match",
    "reason": "",
@@ -227,15 +227,15 @@
    }
   },
   "PSA-95613587-2.jpg": {
-   "fp": "0201420970016e116f8173e161d173517311733373336ae369337b5beb7b85ff",
-   "date": "2026-12-11",
+   "fp": "0300c304e840ee48ef88e2b0e1e8e1a8e348f399e199f351c599db2ddb2dc6df",
+   "date": "2026-12-12",
    "method": "label-read",
    "result": "match",
    "reason": "",
    "label": {
     "title": "2016 Rittenhouse WNBA Kayla McBride",
     "issue": "90",
-    "grade": "",
+    "grade": "10",
     "cert": "95613587"
    }
   }

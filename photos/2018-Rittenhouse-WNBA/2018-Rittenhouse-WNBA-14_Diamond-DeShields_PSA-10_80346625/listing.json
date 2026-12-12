@@ -214,8 +214,8 @@
  ],
  "photo_checks": {
   "PSA-80346625-1.jpg": {
-   "fp": "0061000f2013700371c270a376b37333763376b372b373a36c93fca7f96783ff",
-   "date": "2026-12-11",
+   "fp": "0003c10cf000f5e0f4d8e658e318e738e618e2d8e3d8f730d6ddfcd1f13906ff",
+   "date": "2026-12-12",
    "method": "label-read",
    "result": "match",
    "reason": "",
@@ -227,15 +227,15 @@
    }
   },
   "PSA-80346625-2.jpg": {
-   "fp": "0003600c7018740074407841733173317331733173317331ee99e96beb3b96ff",
-   "date": "2026-12-11",
+   "fp": "0005c00ce018ec08e8e0f040e330e318e738e719e731e731ce89d369d36925bb",
+   "date": "2026-12-12",
    "method": "label-read",
    "result": "match",
    "reason": "",
    "label": {
     "title": "2018 Rittenhouse WNBA Diamond DeShields",
     "issue": "14",
-    "grade": "",
+    "grade": "10",
     "cert": "80346625"
    }
   }

@@ -222,8 +222,8 @@
  ],
  "photo_checks": {
   "PSA-135769910-1.jpg": {
-   "fp": "0002403960c16481693169c962d96613673367336693751364b3fca3e37383ff",
-   "date": "2026-12-11",
+   "fp": "000cc004ecc0ef98e928e9ece2a8ea28ef18e799e659f559649dfc91f97902ff",
+   "date": "2026-12-12",
    "method": "label-read",
    "result": "match",
    "reason": "",
@@ -235,15 +235,15 @@
    }
   },
   "PSA-135769910-2.jpg": {
-   "fp": "00030009202137d13549358936d9319931593659b299bbb1b599ad29f53bc2ff",
-   "date": "2026-12-11",
+   "fp": "000cc014e7e8ebeceb2468c8ed88e1ace348ee6ce49cf2b86e9c59344934a6df",
+   "date": "2026-12-12",
    "method": "label-read",
    "result": "match",
    "reason": "",
    "label": {
     "title": "2017 Rittenhouse WNBA Kayla Thornton",
     "issue": "30",
-    "grade": "",
+    "grade": "10",
     "cert": "135769910"
    }
   }
