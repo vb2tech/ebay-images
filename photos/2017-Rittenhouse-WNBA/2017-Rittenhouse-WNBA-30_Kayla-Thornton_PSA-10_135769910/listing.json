@@ -168,6 +168,12 @@
    "event": "exported",
    "batch": "2026-12-12_cards-261328_13_review-v2",
    "action": "Add"
+  },
+  {
+   "date": "2026-12-12",
+   "event": "exported",
+   "batch": "2026-12-12_cards-261328_13_review-v2",
+   "action": "Add"
   }
  ],
  "photo_checks": {

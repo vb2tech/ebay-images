@@ -63,6 +63,41 @@ def write_drafts_csv(path, rows, cols):
             w.writerow(["Draft"] + out)
 
 
+
+def write_listing_csv(xlsx_path, csv_path):
+    """Plain-CSV copy of a filled category template: eBay's #INFO rows and header exactly as in the template,
+    then one row per listing with every value as plain text (no formulas, no hidden columns, no cell types).
+    This mirrors the comics drafts CSV that eBay accepted (Nov 2026); the .xlsx's Category ID formula is what
+    failed (Dec 2026, error 37)."""
+    import csv
+    from python_calamine import CalamineWorkbook
+    L = CalamineWorkbook.from_path(xlsx_path).get_sheet_by_name("Listings").to_python(skip_empty_area=False)
+    hdr_i = next(i for i, r in enumerate(L) if r and "Action(" in str(r[0]))
+    width = max(j for j, c in enumerate(L[hdr_i]) if c not in ("", None)) + 1
+
+    def txt(v):
+        if v is None:
+            return ""
+        if isinstance(v, float):
+            return str(int(v)) if v.is_integer() else f"{v:.2f}".rstrip("0").rstrip(".")
+        return str(v)
+
+    def trim(r):
+        r = [txt(c) for c in r]
+        while r and r[-1] == "":
+            r.pop()
+        return r
+
+    with open(csv_path, "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f, lineterminator="\r\n")
+        for r in L[:hdr_i]:
+            w.writerow(trim(r))
+        w.writerow([txt(c) for c in L[hdr_i][:width]])
+        for r in L[hdr_i + 1:]:
+            if r and r[0] not in ("", None):
+                w.writerow([txt(c) for c in r[:width]])
+    return csv_path
+
 def _src(c):
     return "Start price" if c == "Price" else c
 
@@ -332,6 +367,9 @@ def main():
     out_csv = None
     if action == "Draft" and D.get("kind") == "trading_cards":
         sys.exit("Draft isn't supported for trading cards: eBay's drafts CSV has no condition descriptors. Use --action Add.")
+    plain_csv = None
+    if action == "Add":
+        plain_csv = write_listing_csv(out_xlsx, os.path.join(outdir, f"{batch}.csv"))
     if action == "Draft":
         out_csv = os.path.join(outdir, f"{batch}_drafts.csv")
         cspec = [h for h in header if h.startswith("C:") and (h in hdr or h in ext_cols)
@@ -345,11 +383,20 @@ def main():
                         "--repo", L.ROOT, "--md", md, "--json", js], capture_output=True, text=True)
     res = json.load(open(js))
     json.dump({"batch": batch, "group": G["name"], "action": action, "file": os.path.relpath(out_csv or out_xlsx, L.ROOT), "validated_xlsx": os.path.relpath(out_xlsx, L.ROOT),
-               "verdict": res["verdict"], "items": manifest, "shipping_profile": ship or "(legacy columns)", "schedule_gmt": schedule or None},
+               "verdict": res["verdict"], "plain_csv": os.path.relpath(plain_csv, L.ROOT) if plain_csv else None, "items": manifest, "shipping_profile": ship or "(legacy columns)", "schedule_gmt": schedule or None},
               open(os.path.join(outdir, "manifest.json"), "w"), indent=1)
     print(f"{len(rows)} listings -> {os.path.relpath(out_xlsx, L.ROOT)}")
     if out_csv:
         print(f"Drafts upload file (upload this one) -> {os.path.relpath(out_csv, L.ROOT)}")
+    if plain_csv:
+        rc = subprocess.run([sys.executable, "-I", VALIDATOR, plain_csv, "--strict", "--group", G["name"], "--repo", L.ROOT,
+                             "--md", os.path.join(outdir, "validation_csv.md"), "--json", os.path.join(outdir, "validation_csv.json")],
+                            capture_output=True, text=True)
+        rcj = json.load(open(os.path.join(outdir, "validation_csv.json")))
+        print(f"Plain CSV (upload this one; same listings, no formulas) -> {os.path.relpath(plain_csv, L.ROOT)}: "
+              f"{rcj['verdict']} ({rcj['errors']} errors, {rcj['warnings']} warnings)")
+        if rcj["verdict"] == "FAIL":
+            print("Plain CSV failed validation; items NOT marked exported."); sys.exit(1)
     print(f"Validation: {res['verdict']} ({res['errors']} errors, {res['warnings']} warnings) -> {os.path.relpath(md, L.ROOT)}")
     if res["verdict"] == "FAIL":
         print("Items NOT marked exported. Fix the listing.json files (or defaults) and rebuild.")
