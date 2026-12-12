@@ -286,6 +286,10 @@ def main():
         s, cnt = re.subn(rf'<row r="{n}"[^>]*>.*?</row>', lambda m: rowxml, s, count=1, flags=re.S)
         if not cnt:
             sys.exit(f"Template has no row {n}")
+    # eBay's template caches 0 as the Category ID formula result in every blank row, so viewers that don't
+    # recalculate show a column of zeros. Keep the formula, cache an empty result instead.
+    s = re.sub(r'<c r="([A-Z]+\d+)"((?: s="\d+")?) t="n"><f>(IF\(NOT\(ISBLANK[^<]*)</f><v>0(?:\.0)?</v></c>',
+               r'<c r="\1"\2 t="str"><f>\3</f><v></v></c>', s)
     s = re.sub(r'<dimension ref="[^"]+"/>', f'<dimension ref="A1:{col_letter(len(header)-1)}{4+len(rows)}"/>', s)
     open(sp, "w", encoding="utf-8").write(s)
     wx = os.path.join(work, "xl/workbook.xml")

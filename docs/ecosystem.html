@@ -107,7 +107,7 @@ footer{font-size:13px;color:var(--mute)}
   <div class="eyebrow">Ebay Listing creation · project map</div>
   <h1>eBay Listing Ecosystem</h1>
   <p class="lede">Photos of graded comics and sports cards go in; a validated eBay bulk upload file comes out. This page lists every skill, what each new chat can reach, where item data lives, and what's still open. It's updated whenever the pipeline changes.</p>
-  <div class="meta"><span>Version <span class="mono">0.9</span></span><span>Updated <span class="mono">2026-12-11</span></span><span>Repo <span class="mono">vb2tech/ebay-images</span></span></div>
+  <div class="meta"><span>Version <span class="mono">0.9.1</span></span><span>Updated <span class="mono">2026-12-12</span></span><span>Repo <span class="mono">vb2tech/ebay-images</span></span></div>
 </header>
 
 <div class="stats" aria-label="Current numbers">
@@ -255,6 +255,7 @@ footer{font-size:13px;color:var(--mute)}
   <div class="band"><h2 id="log-h">Changelog</h2><span class="tag">newest first</span></div>
   <div class="body log">
     <div><time>2026-11-04</time><span>New <b>photo-label check</b>: every photo has a recorded label read (cert, grade) tied to a picture fingerprint; the strict build fails on any photo that is unverified, changed, shows another slab, or repeats another listing's photo. All 108 listed photos verified. Item location now defaults to Hartford, CT.</span></div>
+    <div><time>2026-12-12</time><span>Upload files no longer show a column of zeros under Category ID in the blank rows: the builder keeps eBay's formula there but stores an empty result. Card batch rebuilt, all checks PASS.</span></div>
     <div><time>2026-12-11</time><span>Card pricing starts from the highest sale and highest live listing of the last 90 days, shown to the seller for approval; prices never go below purchase cost + 30% (costs kept privately in the claude.ai project, not in this public repo).</span></div>
     <div><time>2026-12-11</time><span>Cards list at a fixed price: Best Offer off, no offer floor or auto-accept (seller rule).</span></div>
     <div><time>2026-12-11</time><span>Grader ratios for cards: SGC 10 = 95% and CGC 10 = 80% of the PSA 10 price, capped by the live PSA 10 ask. Gabby Williams CGC, Atkins, Jefferson and Powers SGC repriced.</span></div>
