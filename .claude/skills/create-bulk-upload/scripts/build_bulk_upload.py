@@ -64,11 +64,12 @@ def write_drafts_csv(path, rows, cols):
 
 
 
-def write_listing_csv(xlsx_path, csv_path):
-    """Plain-CSV copy of a filled category template: eBay's #INFO rows and header exactly as in the template,
-    then one row per listing with every value as plain text (no formulas, no hidden columns, no cell types).
-    This mirrors the comics drafts CSV that eBay accepted (Nov 2026); the .xlsx's Category ID formula is what
-    failed (Dec 2026, error 37)."""
+def write_listing_csv(xlsx_path, csv_path, action=None):
+    """Plain-CSV copy of a filled category template, in the exact layout of the comics file eBay accepted
+    (eBay-listing-upload-102-comics-17.99-shipping-2026-10-31.csv, uploaded as drafts):
+    the template's header is line 1 (no #INFO rows above it), one row per listing, every value plain text,
+    Condition ID as the bare number (2750, not 2750-Graded), LF line endings. action overrides the Action
+    column (e.g. "Draft"); Drafts carry no Schedule Time."""
     import csv
     from python_calamine import CalamineWorkbook
     L = CalamineWorkbook.from_path(xlsx_path).get_sheet_by_name("Listings").to_python(skip_empty_area=False)
@@ -88,14 +89,22 @@ def write_listing_csv(xlsx_path, csv_path):
             r.pop()
         return r
 
+    head = [txt(c) for c in L[hdr_i][:width]]
+    cond = next((j for j, h in enumerate(head) if h == "Condition ID"), None)
+    sched = next((j for j, h in enumerate(head) if h == "Schedule Time"), None)
     with open(csv_path, "w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f, lineterminator="\r\n")
-        for r in L[:hdr_i]:
-            w.writerow(trim(r))
-        w.writerow([txt(c) for c in L[hdr_i][:width]])
+        w = csv.writer(f, lineterminator="\n")
+        w.writerow(head)
         for r in L[hdr_i + 1:]:
             if r and r[0] not in ("", None):
-                w.writerow([txt(c) for c in r[:width]])
+                row = [txt(c) for c in r[:width]]
+                if action:
+                    row[0] = action
+                if cond is not None and row[cond]:
+                    row[cond] = row[cond].split("-")[0].strip()
+                if sched is not None and action == "Draft":
+                    row[sched] = ""
+                w.writerow(row)
     return csv_path
 
 def _src(c):
@@ -365,12 +374,12 @@ def main():
     shutil.rmtree(work, ignore_errors=True)
 
     out_csv = None
-    if action == "Draft" and D.get("kind") == "trading_cards":
-        sys.exit("Draft isn't supported for trading cards: eBay's drafts CSV has no condition descriptors. Use --action Add.")
     plain_csv = None
-    if action == "Add":
-        plain_csv = write_listing_csv(out_xlsx, os.path.join(outdir, f"{batch}.csv"))
-    if action == "Draft":
+    if action == "Add" or (action == "Draft" and D.get("kind") == "trading_cards"):
+        # cards go up as drafts in the category-template layout (that's what worked for the comics);
+        # eBay's separate drafts template can't hold the grader / grade / cert descriptors
+        plain_csv = write_listing_csv(out_xlsx, os.path.join(outdir, f"{batch}.csv"), action=action)
+    if action == "Draft" and D.get("kind") != "trading_cards":
         out_csv = os.path.join(outdir, f"{batch}_drafts.csv")
         cspec = [h for h in header if h.startswith("C:") and (h in hdr or h in ext_cols)
                  and (h not in ("C:Issue Number", "C:Features", "C:Cover Artist", "C:Language", "C:Signed",

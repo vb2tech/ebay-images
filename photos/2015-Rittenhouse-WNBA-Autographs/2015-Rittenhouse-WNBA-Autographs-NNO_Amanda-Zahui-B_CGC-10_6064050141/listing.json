@@ -167,6 +167,18 @@
    "event": "exported",
    "batch": "2026-12-12_cards-261328_13_review-v2",
    "action": "Add"
+  },
+  {
+   "date": "2026-12-12",
+   "event": "upload_failed",
+   "batch": "2026-12-12_cards-261328_13_review-v2",
+   "reason": "marked failed by seller"
+  },
+  {
+   "date": "2026-12-12",
+   "event": "exported",
+   "batch": "2026-12-12_cards-261328_13_drafts",
+   "action": "Draft"
   }
  ],
  "photo_checks": {
