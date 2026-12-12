@@ -107,7 +107,7 @@ footer{font-size:13px;color:var(--mute)}
   <div class="eyebrow">Ebay Listing creation · project map</div>
   <h1>eBay Listing Ecosystem</h1>
   <p class="lede">Photos of graded comics and sports cards go in; a validated eBay bulk upload file comes out. This page lists every skill, what each new chat can reach, where item data lives, and what's still open. It's updated whenever the pipeline changes.</p>
-  <div class="meta"><span>Version <span class="mono">0.10</span></span><span>Updated <span class="mono">2026-12-12</span></span><span>Repo <span class="mono">vb2tech/ebay-images</span></span></div>
+  <div class="meta"><span>Version <span class="mono">0.10.1</span></span><span>Updated <span class="mono">2026-12-12</span></span><span>Repo <span class="mono">vb2tech/ebay-images</span></span></div>
 </header>
 
 <div class="stats" aria-label="Current numbers">
@@ -254,6 +254,7 @@ footer{font-size:13px;color:var(--mute)}
   <div class="band"><h2 id="log-h">Changelog</h2><span class="tag">newest first</span></div>
   <div class="body log">
     <div><time>2026-11-04</time><span>New <b>photo-label check</b>: every photo has a recorded label read (cert, grade) tied to a picture fingerprint; the strict build fails on any photo that is unverified, changed, shows another slab, or repeats another listing's photo. All 108 listed photos verified. Item location now defaults to Hartford, CT.</span></div>
+    <div><time>2026-12-12</time><span>All 26 WNBA card photos cropped close to the slab (about a 100 px background margin, nothing of the slab or label cut), saved in place so every photo link stays the same. Labels re-read on the cropped photos: 26 verified.</span></div>
     <div><time>2026-12-12</time><span>New card template (downloaded Dec 12) adopted; the Dec 10 one is archived as <code>template_2026-12-10.xlsx</code>. It lists <b>no business policies</b>, so card listings now carry shipping and returns on each row: USPSParcel $6.99, 3-day handling, ReturnsNotAccepted (the comics file's proven method). The builder fills returns this way whenever the template has no return policy. Batch <code>2026-12-12_cards-261328_12</code>: PASS.</span></div>
     <div><time>2026-12-12</time><span>The active-listings-report upload failed too; that report can't create listings (no action, photo, description or shipping columns). The 12 cards are back to <b>priced</b>, and there's a Sell-similar kit (photos + values per card) for listing them by hand from the Gabby listing. Bulk upload for cards is still unresolved: the next failure needs eBay's results file or error text.</span></div>
     <div><time>2026-12-12</time><span>Gabby Williams CGC 10 is live on eBay (item 407428124325, $1,439.99): marked <b>uploaded</b>. The other 12 cards were added to the seller's active listings report (header and Gabby row unchanged) as batch <code>2026-12-12_cards-261328_12_active-report</code>.</span></div>
