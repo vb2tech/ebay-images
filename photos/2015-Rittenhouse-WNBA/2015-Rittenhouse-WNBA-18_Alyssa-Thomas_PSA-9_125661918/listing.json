@@ -1,0 +1,74 @@
+{
+ "sku": "PSA-125661918",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-12-wnba-9",
+ "item": {
+  "sport": "Basketball",
+  "league": "WNBA",
+  "manufacturer": "Rittenhouse",
+  "parallel": "[Base]",
+  "autographed": false,
+  "series": "2015 Rittenhouse WNBA",
+  "issue": "18",
+  "player": "Alyssa Thomas",
+  "team": [
+   "Connecticut Sun"
+  ],
+  "season": "2015",
+  "year": "2015",
+  "grader": "PSA",
+  "grade": "9",
+  "cert": "125661918",
+  "features": [
+   "Base Set"
+  ],
+  "key_notes": [
+   "Second-year card (2014 stats on the back)"
+  ]
+ },
+ "listing": {
+  "title": "2015 Rittenhouse WNBA #18 Alyssa Thomas PSA 9 Mint Connecticut Sun"
+ },
+ "photos": [
+  "PSA-125661918-1.jpg",
+  "PSA-125661918-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-12",
+   "event": "ingested",
+   "lot": "lot-2026-12-12-wnba-9"
+  }
+ ],
+ "photo_checks": {
+  "PSA-125661918-1.jpg": {
+   "fp": "000e1086007e065e065e045e00de019e071e0c1e0c1e0e1e0c8e0c969c06d2df",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2015 Rittenhouse WNBA Alyssa Thomas",
+    "issue": "18",
+    "grade": "9",
+    "cert": "125661918"
+   }
+  },
+  "PSA-125661918-2.jpg": {
+   "fp": "0401141c003e017e05de049e091e091e0e3c0cbe0b1e095cbc1e184d9a4db5b5",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2015 Rittenhouse WNBA Alyssa Thomas",
+    "issue": "18",
+    "grade": "9",
+    "cert": "125661918"
+   }
+  }
+ }
+}

@@ -1,0 +1,76 @@
+{
+ "sku": "PSA-135769906",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-12-wnba-9",
+ "item": {
+  "sport": "Basketball",
+  "league": "WNBA",
+  "manufacturer": "Rittenhouse",
+  "parallel": "[Base]",
+  "autographed": false,
+  "series": "2017 Rittenhouse WNBA",
+  "issue": "26",
+  "player": "Allisha Gray",
+  "team": [
+   "Dallas Wings"
+  ],
+  "season": "2017",
+  "year": "2017",
+  "grader": "PSA",
+  "grade": "9",
+  "cert": "135769906",
+  "features": [
+   "Rookie",
+   "Base Set"
+  ],
+  "key_notes": [
+   "2017 Rookie card",
+   "#4 overall pick, 2017 WNBA Draft (South Carolina)"
+  ]
+ },
+ "listing": {
+  "title": "2017 Rittenhouse WNBA #26 Allisha Gray Rookie RC PSA 9 Mint Dallas Wings"
+ },
+ "photos": [
+  "PSA-135769906-1.jpg",
+  "PSA-135769906-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-12",
+   "event": "ingested",
+   "lot": "lot-2026-12-12-wnba-9"
+  }
+ ],
+ "photo_checks": {
+  "PSA-135769906-1.jpg": {
+   "fp": "020f0803010b87df809f113f111f129f124f938f11af980f9e4edc16e826f1fb",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2017 Rittenhouse WNBA Allisha Gray",
+    "issue": "26",
+    "grade": "9",
+    "cert": "135769906"
+   }
+  },
+  "PSA-135769906-2.jpg": {
+   "fp": "000f001602ca84ee846e003e00de011e073e011e909e9a1a880e892dd90ef7f3",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2017 Rittenhouse WNBA Allisha Gray",
+    "issue": "26",
+    "grade": "9",
+    "cert": "135769906"
+   }
+  }
+ }
+}

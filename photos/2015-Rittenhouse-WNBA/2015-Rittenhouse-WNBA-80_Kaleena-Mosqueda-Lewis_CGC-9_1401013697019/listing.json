@@ -1,0 +1,77 @@
+{
+ "sku": "CGC-1401013697019",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-12-wnba-9",
+ "item": {
+  "sport": "Basketball",
+  "league": "WNBA",
+  "manufacturer": "Rittenhouse",
+  "parallel": "[Base]",
+  "autographed": false,
+  "series": "2015 Rittenhouse WNBA",
+  "issue": "80",
+  "player": "Kaleena Mosqueda-Lewis",
+  "team": [
+   "Seattle Storm"
+  ],
+  "season": "2015",
+  "year": "2015",
+  "grader": "CGC",
+  "grade": "9",
+  "cert": "1401013697019",
+  "features": [
+   "Rookie",
+   "Base Set"
+  ],
+  "key_notes": [
+   "2015 Rookie card",
+   "#3 overall pick, 2015 WNBA Draft (UConn)",
+   "CGC label reads 2015-16 Rittenhouse WNBA"
+  ]
+ },
+ "listing": {
+  "title": "2015 Rittenhouse WNBA #80 Kaleena Mosqueda-Lewis RC CGC 9 Mint Seattle Storm"
+ },
+ "photos": [
+  "CGC-1401013697019-1.jpg",
+  "CGC-1401013697019-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-12",
+   "event": "ingested",
+   "lot": "lot-2026-12-12-wnba-9"
+  }
+ ],
+ "photo_checks": {
+  "CGC-1401013697019-1.jpg": {
+   "fp": "000c103604d6079e103e115e04de049e065e031e915e880e8e2e880ec816f781",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2015-16 Rittenhouse WNBA #80 Kaleena Mosqueda-Lewis",
+    "issue": "80",
+    "grade": "9",
+    "cert": "1401013697019"
+   }
+  },
+  "CGC-1401013697019-2.jpg": {
+   "fp": "7400000c107c976c966c943c90dc98ec986498c49a9c887c98c4d8cdc81df7f3",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2015 Rittenhouse WNBA",
+    "issue": "80",
+    "grade": "9",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

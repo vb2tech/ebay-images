@@ -45,7 +45,8 @@
     "SGC": "Sportscard Guaranty Corporation (SGC)",
     "CSG": "Certified Sports Guaranty (CSG)",
     "TAG": "Technical Authentication & Grading (TAG)",
-    "HGA": "Hybrid Grading Approach (HGA)"
+    "HGA": "Hybrid Grading Approach (HGA)",
+    "MNT": "MNT Grading (MNT)"
   },
   "league_names": {
     "WNBA": "Women's National Basketball Association (WNBA)",

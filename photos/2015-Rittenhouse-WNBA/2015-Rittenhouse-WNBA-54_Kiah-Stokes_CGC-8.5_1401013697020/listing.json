@@ -1,0 +1,77 @@
+{
+ "sku": "CGC-1401013697020",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-12-wnba-9",
+ "item": {
+  "sport": "Basketball",
+  "league": "WNBA",
+  "manufacturer": "Rittenhouse",
+  "parallel": "[Base]",
+  "autographed": false,
+  "series": "2015 Rittenhouse WNBA",
+  "issue": "54",
+  "player": "Kiah Stokes",
+  "team": [
+   "New York Liberty"
+  ],
+  "season": "2015",
+  "year": "2015",
+  "grader": "CGC",
+  "grade": "8.5",
+  "cert": "1401013697020",
+  "features": [
+   "Rookie",
+   "Base Set"
+  ],
+  "key_notes": [
+   "2015 Rookie card",
+   "#11 overall pick, 2015 WNBA Draft (UConn)",
+   "CGC label reads 2015-16 Rittenhouse WNBA"
+  ]
+ },
+ "listing": {
+  "title": "2015 Rittenhouse WNBA #54 Kiah Stokes RC CGC 8.5 NM/Mint+ New York Liberty"
+ },
+ "photos": [
+  "CGC-1401013697020-1.jpg",
+  "CGC-1401013697020-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-12",
+   "event": "ingested",
+   "lot": "lot-2026-12-12-wnba-9"
+  }
+ ],
+ "photo_checks": {
+  "CGC-1401013697020-1.jpg": {
+   "fp": "0a0c0016013e053e806e024e063e043e064e033e817e880e8a0ec80ec806f0a1",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2015-16 Rittenhouse WNBA #54 Kiah Stokes",
+    "issue": "54",
+    "grade": "8.5",
+    "cert": "1401013697020"
+   }
+  },
+  "CGC-1401013697020-2.jpg": {
+   "fp": "010e001e05fe83a6822e80ce011e071e110e012e908e881e88d6d846c80ef000",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2015 Rittenhouse WNBA",
+    "issue": "54",
+    "grade": "8.5",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

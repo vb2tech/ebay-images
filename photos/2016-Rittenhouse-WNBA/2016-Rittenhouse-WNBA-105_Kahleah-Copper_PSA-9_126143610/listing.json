@@ -1,0 +1,76 @@
+{
+ "sku": "PSA-126143610",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-12-wnba-9",
+ "item": {
+  "sport": "Basketball",
+  "league": "WNBA",
+  "manufacturer": "Rittenhouse",
+  "parallel": "[Base]",
+  "autographed": false,
+  "series": "2016 Rittenhouse WNBA",
+  "issue": "105",
+  "player": "Kahleah Copper",
+  "team": [
+   "Washington Mystics"
+  ],
+  "season": "2016",
+  "year": "2016",
+  "grader": "PSA",
+  "grade": "9",
+  "cert": "126143610",
+  "features": [
+   "Rookie",
+   "Base Set"
+  ],
+  "key_notes": [
+   "2016 Rookie card (WNBA 20th season logo)",
+   "#7 overall pick, 2016 WNBA Draft (Rutgers)"
+  ]
+ },
+ "listing": {
+  "title": "2016 Rittenhouse WNBA #105 Kahleah Copper RC PSA 9 Mint Washington Mystics"
+ },
+ "photos": [
+  "PSA-126143610-1.jpg",
+  "PSA-126143610-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-12",
+   "event": "ingested",
+   "lot": "lot-2026-12-12-wnba-9"
+  }
+ ],
+ "photo_checks": {
+  "PSA-126143610-1.jpg": {
+   "fp": "08071007106b139b906f116f119f11bb112f112f990f989b8a479e4fd807fbff",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2016 Rittenhouse WNBA Kahleah Copper",
+    "issue": "105",
+    "grade": "9",
+    "cert": "126143610"
+   }
+  },
+  "PSA-126143610-2.jpg": {
+   "fp": "0007000f001b146b05af113b117b10db119a191a999a983a9a0e8d26c926d2d3",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2016 Rittenhouse WNBA Kahleah Copper",
+    "issue": "105",
+    "grade": "9",
+    "cert": "126143610"
+   }
+  }
+ }
+}

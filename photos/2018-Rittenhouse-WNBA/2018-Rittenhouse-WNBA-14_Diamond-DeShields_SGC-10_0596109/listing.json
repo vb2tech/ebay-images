@@ -1,0 +1,76 @@
+{
+ "sku": "SGC-0596109",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-12-wnba-9",
+ "item": {
+  "sport": "Basketball",
+  "league": "WNBA",
+  "manufacturer": "Rittenhouse",
+  "parallel": "[Base]",
+  "autographed": false,
+  "series": "2018 Rittenhouse WNBA",
+  "issue": "14",
+  "player": "Diamond DeShields",
+  "team": [
+   "Chicago Sky"
+  ],
+  "season": "2018",
+  "year": "2018",
+  "grader": "SGC",
+  "grade": "10",
+  "cert": "0596109",
+  "features": [
+   "Rookie",
+   "Base Set"
+  ],
+  "key_notes": [
+   "2018 Rookie card",
+   "#3 overall pick, 2018 WNBA Draft (Tennessee)"
+  ]
+ },
+ "listing": {
+  "title": "2018 Rittenhouse WNBA #14 Diamond DeShields RC SGC 10 Gem Mint Chicago Sky"
+ },
+ "photos": [
+  "SGC-0596109-1.jpg",
+  "SGC-0596109-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-12",
+   "event": "ingested",
+   "lot": "lot-2026-12-12-wnba-9"
+  }
+ ],
+ "photo_checks": {
+  "SGC-0596109-1.jpg": {
+   "fp": "0007000b183318f31853195b131b1b1b1b1b185b185308168b064a06c806f7f9",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2018 Rittenhouse WNBA #14 Diamond DeShields",
+    "issue": "14",
+    "grade": "10",
+    "cert": "0596109"
+   }
+  },
+  "SGC-0596109-2.jpg": {
+   "fp": "000f01479533983398f31873193311331333133313331d160c060c068c06d917",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2018 Rittenhouse WNBA",
+    "issue": "14",
+    "grade": "10",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

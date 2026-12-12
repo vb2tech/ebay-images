@@ -1,0 +1,76 @@
+{
+ "sku": "PSA-138183026",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-12-wnba-9",
+ "item": {
+  "sport": "Basketball",
+  "league": "WNBA",
+  "manufacturer": "Rittenhouse",
+  "parallel": "[Base]",
+  "autographed": false,
+  "series": "2017 Rittenhouse WNBA",
+  "issue": "2",
+  "player": "Brittney Sykes",
+  "team": [
+   "Atlanta Dream"
+  ],
+  "season": "2017",
+  "year": "2017",
+  "grader": "PSA",
+  "grade": "9",
+  "cert": "138183026",
+  "features": [
+   "Rookie",
+   "Base Set"
+  ],
+  "key_notes": [
+   "2017 Rookie card",
+   "#7 overall pick, 2017 WNBA Draft (Syracuse)"
+  ]
+ },
+ "listing": {
+  "title": "2017 Rittenhouse WNBA #2 Brittney Sykes Rookie RC PSA 9 Mint Atlanta Dream"
+ },
+ "photos": [
+  "PSA-138183026-1.jpg",
+  "PSA-138183026-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-12",
+   "event": "ingested",
+   "lot": "lot-2026-12-12-wnba-9"
+  }
+ ],
+ "photo_checks": {
+  "PSA-138183026-1.jpg": {
+   "fp": "0a04001e1076829e859e825e02de919e131e931e019e891e8e4ecc06ec06fbfb",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2017 Rittenhouse WNBA Brittney Sykes",
+    "issue": "2",
+    "grade": "9",
+    "cert": "138183026"
+   }
+  },
+  "PSA-138183026-2.jpg": {
+   "fp": "1005000e001606ca0dee0d6e043e059e049e041e031e811a9e9e892e892ed29f",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2017 Rittenhouse WNBA Brittney Sykes",
+    "issue": "2",
+    "grade": "9",
+    "cert": "138183026"
+   }
+  }
+ }
+}

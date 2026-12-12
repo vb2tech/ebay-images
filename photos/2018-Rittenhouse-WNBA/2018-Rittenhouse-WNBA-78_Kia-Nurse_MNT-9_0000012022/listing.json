@@ -1,0 +1,79 @@
+{
+ "sku": "MNT-0000012022",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-12-wnba-9",
+ "item": {
+  "sport": "Basketball",
+  "league": "WNBA",
+  "manufacturer": "Rittenhouse",
+  "parallel": "[Base]",
+  "autographed": false,
+  "series": "2018 Rittenhouse WNBA",
+  "issue": "78",
+  "player": "Kia Nurse",
+  "team": [
+   "New York Liberty"
+  ],
+  "season": "2018",
+  "year": "2018",
+  "grader": "MNT",
+  "grade": "9",
+  "cert": "0000012022",
+  "features": [
+   "Rookie",
+   "Base Set"
+  ],
+  "key_notes": [
+   "2018 Rookie card",
+   "#10 overall pick, 2018 WNBA Draft (UConn)",
+   "MNT 9.0 subgrades: corners 9.5, edges 8.5, surface 9.5, centering 9.5"
+  ]
+ },
+ "listing": {
+  "title": "2018 Rittenhouse WNBA #78 Kia Nurse Rookie RC MNT 9 Mint New York Liberty"
+ },
+ "photos": [
+  "MNT-0000012022-1.jpg",
+  "MNT-0000012022-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [
+  "cert read from the MNT back label (0000012022); the front label shows no number"
+ ],
+ "history": [
+  {
+   "date": "2026-12-12",
+   "event": "ingested",
+   "lot": "lot-2026-12-12-wnba-9"
+  }
+ ],
+ "photo_checks": {
+  "MNT-0000012022-1.jpg": {
+   "fp": "1406202e10b618f6103614bf14db107a129a129b129b9c720c2f8c2fd9d6e7fd",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2018 Rittenhouse WNBA Rookie #78 Kia Nurse",
+    "issue": "78",
+    "grade": "9",
+    "cert": "UNREADABLE"
+   }
+  },
+  "MNT-0000012022-2.jpg": {
+   "fp": "06071047141b183b98f31c631a1b191b999a999a991a9c07862dcc2ef937f805",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2018 Rittenhouse WNBA",
+    "issue": "78",
+    "grade": "9",
+    "cert": "0000012022"
+   }
+  }
+ }
+}

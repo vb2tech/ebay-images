@@ -495,7 +495,7 @@
   "aspect_value_max_len": 65,
   "project_checks": {
     "title_mentions_grade": true,
-    "sku_pattern": "^(PSA|CGC|BGS|SGC|CSG|TAG|HGA)-[A-Za-z0-9.-]+$",
+    "sku_pattern": "^(PSA|CGC|BGS|SGC|CSG|TAG|HGA|MNT)-[A-Za-z0-9.-]+$",
     "unique": [
       "Custom label (SKU)",
       "CDA:Certification Number - (ID: 27503)"

@@ -597,7 +597,7 @@ def validate(path, rules, template=None, strict=False, repo=None, check_urls=Fal
         if m:
             gnum = float(m.group(1))
             if rules.get("project_checks", {}).get("title_mentions_grade") and title:
-                tg = re.search(r"\b(CGC|CBCS|PGX|PSA|BGS|SGC|CSG|TAG|HGA)\s+(\d+(?:\.\d)?)\b", title)
+                tg = re.search(r"\b(CGC|CBCS|PGX|PSA|BGS|SGC|CSG|TAG|HGA|MNT)\s+(\d+(?:\.\d)?)\b", title)
                 if not tg:
                     A("WARNING", "Title", "Title doesn't show the grader and grade (e.g. 'CGC 9.8').")
                 elif abs(float(tg.group(2)) - gnum) > 0.001:

@@ -1,0 +1,77 @@
+{
+ "sku": "BGS-0017991414",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-12-wnba-9",
+ "item": {
+  "sport": "Basketball",
+  "league": "WNBA",
+  "manufacturer": "Rittenhouse",
+  "parallel": "[Base]",
+  "autographed": false,
+  "series": "2015 Rittenhouse WNBA",
+  "issue": "68",
+  "player": "Dearica Hamby",
+  "team": [
+   "San Antonio Stars"
+  ],
+  "season": "2015",
+  "year": "2015",
+  "grader": "BGS",
+  "grade": "8",
+  "cert": "0017991414",
+  "features": [
+   "Rookie",
+   "Base Set"
+  ],
+  "key_notes": [
+   "2015 Rookie card",
+   "#6 overall pick, 2015 WNBA Draft (Wake Forest)",
+   "BGS label reads 2015 WNBA; Rittenhouse logo on the card back"
+  ]
+ },
+ "listing": {
+  "title": "2015 Rittenhouse WNBA #68 Dearica Hamby Rookie RC BGS 8 NM-MT San Antonio Stars"
+ },
+ "photos": [
+  "BGS-0017991414-1.jpg",
+  "BGS-0017991414-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-12",
+   "event": "ingested",
+   "lot": "lot-2026-12-12-wnba-9"
+  }
+ ],
+ "photo_checks": {
+  "BGS-0017991414-1.jpg": {
+   "fp": "200b6003239f278f200f211f211f211f253f044f041b5c1b58333c179837effd",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2015 WNBA #68 Dearica Hamby",
+    "issue": "68",
+    "grade": "8",
+    "cert": "0017991414"
+   }
+  },
+  "BGS-0017991414-2.jpg": {
+   "fp": "600b002f23e7277726b7213f217f387b347b3e633adb30cf380f1c0f9807e7fb",
+   "date": "2026-12-12",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2015 Rittenhouse WNBA",
+    "issue": "68",
+    "grade": "8",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}
