@@ -17,7 +17,7 @@ photos/<Series>/<Series>-<issue>_<Grader>-<grade>[_<Variant>]_<cert>/<SKU>-<n>.j
 This repo also holds the tools that turn these photos into eBay bulk uploads: see [CLAUDE.md](CLAUDE.md).
 Each book folder gets a `listing.json` (item details, price, upload status). Field requirements per eBay template: [docs/templates/](docs/templates/).
 
-## Books (137)
+## Books (138)
 
 | Series | Issue | Grade | Cert | Status | Folder |
 |---|---|---|---|---|---|
@@ -38,6 +38,7 @@ Each book folder gets a `listing.json` (item details, price, upload status). Fie
 | 2016 Rittenhouse WNBA | 90 | PSA 10 | 95613587 | uploaded | [2016-Rittenhouse-WNBA-90_Kayla-McBride_PSA-10_95613587](photos/2016-Rittenhouse-WNBA/2016-Rittenhouse-WNBA-90_Kayla-McBride_PSA-10_95613587/) |
 | 2016 Rittenhouse WNBA | 92 | SGC 10 | 9192015 | uploaded | [2016-Rittenhouse-WNBA-92_Moriah-Jefferson_SGC-10_9192015](photos/2016-Rittenhouse-WNBA/2016-Rittenhouse-WNBA-92_Moriah-Jefferson_SGC-10_9192015/) |
 | 2016 Rittenhouse WNBA | 92 | PSA 9 | 93061638 | new | [2016-Rittenhouse-WNBA-92_Moriah-Jefferson_PSA-9_93061638](photos/2016-Rittenhouse-WNBA/2016-Rittenhouse-WNBA-92_Moriah-Jefferson_PSA-9_93061638/) |
+| 2016 Rittenhouse WNBA | AUTO | CGC TBD | PENDING-KML-AUTO | hold | [2016-Rittenhouse-WNBA-AUTO_Kaleena-Mosqueda-Lewis_CGC-TBD_PENDING-KML-AUTO](photos/2016-Rittenhouse-WNBA/2016-Rittenhouse-WNBA-AUTO_Kaleena-Mosqueda-Lewis_CGC-TBD_PENDING-KML-AUTO/) |
 | 2017 Rittenhouse WNBA | 2 | PSA 9 | 138183026 | new | [2017-Rittenhouse-WNBA-2_Brittney-Sykes_PSA-9_138183026](photos/2017-Rittenhouse-WNBA/2017-Rittenhouse-WNBA-2_Brittney-Sykes_PSA-9_138183026/) |
 | 2017 Rittenhouse WNBA | 26 | PSA 9 | 135769906 | new | [2017-Rittenhouse-WNBA-26_Allisha-Gray_PSA-9_135769906](photos/2017-Rittenhouse-WNBA/2017-Rittenhouse-WNBA-26_Allisha-Gray_PSA-9_135769906/) |
 | 2017 Rittenhouse WNBA | 30 | PSA 10 | 135769910 | uploaded | [2017-Rittenhouse-WNBA-30_Kayla-Thornton_PSA-10_135769910](photos/2017-Rittenhouse-WNBA/2017-Rittenhouse-WNBA-30_Kayla-Thornton_PSA-10_135769910/) |
