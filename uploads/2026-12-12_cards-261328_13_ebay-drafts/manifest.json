@@ -1,0 +1,63 @@
+{
+ "batch": "2026-12-12_cards-261328_13_ebay-drafts",
+ "group": "cards-261328",
+ "action": "Draft",
+ "file": "uploads/2026-12-12_cards-261328_13_ebay-drafts/2026-12-12_cards-261328_13_ebay-drafts.csv",
+ "template": "uploads/2026-12-12_cards-261328_13_ebay-drafts/ebay-draft-template_2026-12-12.csv",
+ "source": "uploads/2026-12-12_cards-261328_13_drafts/2026-12-12_cards-261328_13_drafts.csv",
+ "created": "2026-12-12",
+ "items": [
+  {
+   "sku": "CGC-6064050141",
+   "price": 104.99
+  },
+  {
+   "sku": "SGC-3393801",
+   "price": 162.99
+  },
+  {
+   "sku": "PSA-95613587",
+   "price": 359.99
+  },
+  {
+   "sku": "SGC-9192015",
+   "price": 156.99
+  },
+  {
+   "sku": "PSA-135769910",
+   "price": 294.99
+  },
+  {
+   "sku": "SGC-9383685",
+   "price": 169.99
+  },
+  {
+   "sku": "PSA-80346625",
+   "price": 299.99
+  },
+  {
+   "sku": "CGC-1401018471007",
+   "price": 1439.99
+  },
+  {
+   "sku": "PSA-80346628",
+   "price": 172.99
+  },
+  {
+   "sku": "PSA-134494055",
+   "price": 105.99
+  },
+  {
+   "sku": "PSA-141764326",
+   "price": 318.99
+  },
+  {
+   "sku": "PSA-83935705",
+   "price": 189.99
+  },
+  {
+   "sku": "PSA-88464797",
+   "price": 499.99
+  }
+ ]
+}
