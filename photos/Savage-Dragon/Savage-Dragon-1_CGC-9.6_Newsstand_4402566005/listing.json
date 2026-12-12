@@ -1,7 +1,7 @@
 {
  "sku": "CGC-4402566005",
  "template": "comics-259104",
- "status": "exported",
+ "status": "uploaded",
  "lot": "pre-2026-11 backfill",
  "item": {
   "series": "Savage Dragon",
@@ -79,6 +79,18 @@
    "event": "exported",
    "batch": "2026-11-04_comics-259104_18",
    "action": "Draft"
+  },
+  {
+   "date": "2026-12-12",
+   "event": "uploaded",
+   "batch": "2026-11-01_comics-259104_101b",
+   "note": "as drafts (finish and publish in Seller Hub > Listings > Drafts); confirmed by seller 2026-12-11"
+  },
+  {
+   "date": "2026-12-12",
+   "event": "uploaded",
+   "batch": "2026-11-04_comics-259104_18",
+   "note": "as drafts (finish and publish in Seller Hub > Listings > Drafts); confirmed by seller 2026-12-11"
   }
  ],
  "photo_checks": {

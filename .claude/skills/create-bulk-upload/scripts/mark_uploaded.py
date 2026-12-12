@@ -19,6 +19,7 @@ def main():
     ap.add_argument("--batch", required=True)
     ap.add_argument("--results")
     ap.add_argument("--failed", nargs="*", default=[])
+    ap.add_argument("--note", help="saved with the uploaded event, e.g. 'as drafts'")
     a = ap.parse_args()
     man = json.load(open(os.path.join(L.ROOT, "uploads", a.batch, "manifest.json")))
     failed = {s: "marked failed by seller" for s in a.failed}
@@ -45,9 +46,11 @@ def main():
         if it["sku"] in failed:
             d["status"] = "priced"; L.log(d, "upload_failed", batch=a.batch, reason=failed[it["sku"]]); back.append(it["sku"])
         else:
-            d["status"] = "uploaded"; L.log(d, "uploaded", batch=a.batch); up.append(it["sku"])
+            d["status"] = "uploaded"; L.log(d, "uploaded", batch=a.batch, **({"note": a.note} if a.note else {})); up.append(it["sku"])
         L.save_item(d)
     man["uploaded"] = up; man["failed"] = back; man["confirmed_at"] = L.today()
+    if a.note:
+        man["upload_note"] = a.note
     json.dump(man, open(os.path.join(L.ROOT, "uploads", a.batch, "manifest.json"), "w"), indent=1)
     L.rebuild_index()
     print(f"{len(up)} uploaded, {len(back)} sent back to 'priced'" + (": " + ", ".join(back) if back else ""))
