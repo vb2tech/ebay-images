@@ -79,6 +79,8 @@ def main():
     ap.add_argument("--batch")
     ap.add_argument("--action")
     ap.add_argument("--location")
+    ap.add_argument("--schedule", help="start the listings later, for review in Seller Hub > Listings > Scheduled: "
+                    "'+7d' (7 days out, 00:00 GMT = 7 pm Eastern the evening before) or 'YYYY-MM-DD HH:MM:SS' in GMT; max 3 weeks")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--allow-warnings", action="store_true", help="kept for clarity; warnings never block")
     a = ap.parse_args()
@@ -128,6 +130,21 @@ def main():
     pay = next((r[2] for r in pol if r[2] and D["payment_profile_contains"] in r[2]), "")
     action = a.action or D["action"]
     location = a.location if a.location is not None else D.get("location", "")
+    schedule = ""
+    if a.schedule:
+        import datetime as _dt
+        m = re.fullmatch(r"\+(\d+)d", a.schedule.strip())
+        if m:
+            day = _dt.datetime.now(_dt.timezone.utc).date() + _dt.timedelta(days=int(m.group(1)))
+            when = _dt.datetime.combine(day, _dt.time(0, 0))
+        else:
+            when = _dt.datetime.strptime(a.schedule.strip(), "%Y-%m-%d %H:%M:%S")
+        now = _dt.datetime.now(_dt.timezone.utc).replace(tzinfo=None)
+        if not (now < when <= now + _dt.timedelta(days=21)):
+            sys.exit(f"--schedule {when} GMT must be in the future and within 3 weeks.")
+        if action != "Add":
+            sys.exit("--schedule only works with Add (scheduled listings).")
+        schedule = when.strftime("%Y-%m-%d %H:%M:%S")
 
     ext_cols = []
     if D.get("include_extension_aspects"):
@@ -202,6 +219,8 @@ def main():
                 v.update({"Shipping profile name": "", "Shipping service 1 option": fb["service"],
                           "Shipping service 1 cost": (L.money(fb["cost"]), True),
                           "Shipping service 1 priority": (fb["priority"], True), "Max dispatch time": (fb["max_dispatch"], True)})
+            if schedule:
+                v["Schedule Time"] = schedule
             rows.append(v)
             manifest.append({"sku": d["sku"], "title": v["Title"], "price": d["pricing"]["final"], "folder": d["_folder"]})
             continue
@@ -241,6 +260,8 @@ def main():
             v.update({"Shipping profile name": "", "Shipping service 1 option": fb["service"],
                       "Shipping service 1 cost": (L.money(fb["cost"]), True),
                       "Shipping service 1 priority": (fb["priority"], True), "Max dispatch time": (fb["max_dispatch"], True)})
+        if schedule:
+            v["Schedule Time"] = schedule
         rows.append(v)
         manifest.append({"sku": d["sku"], "title": v["Title"], "price": d["pricing"]["final"], "folder": d["_folder"]})
 
@@ -320,7 +341,7 @@ def main():
                         "--repo", L.ROOT, "--md", md, "--json", js], capture_output=True, text=True)
     res = json.load(open(js))
     json.dump({"batch": batch, "group": G["name"], "action": action, "file": os.path.relpath(out_csv or out_xlsx, L.ROOT), "validated_xlsx": os.path.relpath(out_xlsx, L.ROOT),
-               "verdict": res["verdict"], "items": manifest, "shipping_profile": ship or "(legacy columns)"},
+               "verdict": res["verdict"], "items": manifest, "shipping_profile": ship or "(legacy columns)", "schedule_gmt": schedule or None},
               open(os.path.join(outdir, "manifest.json"), "w"), indent=1)
     print(f"{len(rows)} listings -> {os.path.relpath(out_xlsx, L.ROOT)}")
     if out_csv:

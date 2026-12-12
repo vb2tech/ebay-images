@@ -139,6 +139,12 @@
    "event": "exported",
    "batch": "2026-12-11_cards-261328_13",
    "action": "Add"
+  },
+  {
+   "date": "2026-12-12",
+   "event": "exported",
+   "batch": "2026-12-12_cards-261328_13_review",
+   "action": "Add"
   }
  ],
  "photo_checks": {
