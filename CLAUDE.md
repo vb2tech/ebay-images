@@ -8,6 +8,7 @@ The photos are served to eBay from `https://raw.githubusercontent.com/vb2tech/eb
 2. **pricing-proposal**: research sold comps → numbered review report → user approves → `pricing.final`, status `priced`.
 3. **create-bulk-upload**: every `priced` item → eBay template .xlsx in `uploads/<batch>/`, validated, status `exported`; after the user uploads, `uploaded`.
 4. **bulk-upload-validator**: checks any filled upload file (ours or hand-made) and reports PASS / WARN / FAIL.
+5. **list-graded-cards**: the proven end-to-end recipe for graded sports cards (group `cards-261328`, Dec 12 template), including photo trimming with `tools/slab_crop.py`.
 
 ## Layout
 - `photos/<Series>/<Series>-<issue>_<Grader>-<grade>[_<Variant>]_<cert>/` → `<SKU>-<n>.jpg` + `listing.json` (source of truth for the item and its status).

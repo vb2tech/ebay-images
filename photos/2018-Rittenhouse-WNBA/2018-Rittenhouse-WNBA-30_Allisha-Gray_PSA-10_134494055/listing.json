@@ -1,7 +1,7 @@
 {
  "sku": "PSA-134494055",
  "template": "cards-261328",
- "status": "exported",
+ "status": "uploaded",
  "lot": "lot-2026-12-11-wnba-cards",
  "item": {
   "series": "2018 Rittenhouse WNBA",
@@ -207,6 +207,12 @@
    "event": "exported",
    "batch": "2026-12-12_cards-261328_12",
    "action": "Add"
+  },
+  {
+   "date": "2026-12-12",
+   "event": "uploaded",
+   "batch": "2026-12-12_cards-261328_12",
+   "note": "uploaded live from the Dec 12 card template (Add, per-listing USPSParcel $6.99, ReturnsNotAccepted); seller confirmed success 2026-12-12"
   }
  ],
  "photo_checks": {

@@ -81,5 +81,22 @@
   }
  ],
  "shipping_profile": "(legacy columns)",
- "schedule_gmt": null
+ "schedule_gmt": null,
+ "uploaded": [
+  "CGC-6064050141",
+  "SGC-3393801",
+  "PSA-95613587",
+  "SGC-9192015",
+  "PSA-135769910",
+  "SGC-9383685",
+  "PSA-80346625",
+  "PSA-80346628",
+  "PSA-134494055",
+  "PSA-141764326",
+  "PSA-83935705",
+  "PSA-88464797"
+ ],
+ "failed": [],
+ "confirmed_at": "2026-12-12",
+ "upload_note": "uploaded live from the Dec 12 card template (Add, per-listing USPSParcel $6.99, ReturnsNotAccepted); seller confirmed success 2026-12-12"
 }
