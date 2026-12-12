@@ -54,5 +54,22 @@
    "sku": "PSA-88464797",
    "price": 499.99
   }
- ]
+ ],
+ "uploaded": [],
+ "failed": [
+  "CGC-6064050141",
+  "SGC-3393801",
+  "PSA-95613587",
+  "SGC-9192015",
+  "PSA-135769910",
+  "SGC-9383685",
+  "PSA-80346625",
+  "PSA-80346628",
+  "PSA-134494055",
+  "PSA-141764326",
+  "PSA-83935705",
+  "PSA-88464797"
+ ],
+ "confirmed_at": "2026-12-12",
+ "upload_note": "seller reported the active-listings-report upload failed"
 }

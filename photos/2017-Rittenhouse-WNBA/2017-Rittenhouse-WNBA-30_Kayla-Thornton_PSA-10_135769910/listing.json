@@ -1,7 +1,7 @@
 {
  "sku": "PSA-135769910",
  "template": "cards-261328",
- "status": "exported",
+ "status": "priced",
  "lot": "lot-2026-12-11-wnba-cards",
  "item": {
   "series": "2017 Rittenhouse WNBA",
@@ -206,6 +206,12 @@
    "batch": "2026-12-12_cards-261328_12_active-report",
    "file": "uploads/2026-12-12_cards-261328_12_active-report/2026-12-12_cards-261328_12_active-report.csv",
    "note": "seller's active listings report layout, header unchanged"
+  },
+  {
+   "date": "2026-12-12",
+   "event": "upload_failed",
+   "batch": "2026-12-12_cards-261328_12_active-report",
+   "reason": "marked failed by seller"
   }
  ],
  "photo_checks": {
