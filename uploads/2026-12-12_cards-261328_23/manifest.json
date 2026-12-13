@@ -1,0 +1,151 @@
+{
+ "batch": "2026-12-12_cards-261328_23",
+ "group": "cards-261328",
+ "action": "Add",
+ "file": "uploads/2026-12-12_cards-261328_23/2026-12-12_cards-261328_23.xlsx",
+ "validated_xlsx": "uploads/2026-12-12_cards-261328_23/2026-12-12_cards-261328_23.xlsx",
+ "verdict": "PASS",
+ "plain_csv": "uploads/2026-12-12_cards-261328_23/2026-12-12_cards-261328_23.csv",
+ "items": [
+  {
+   "sku": "PSA-79914264",
+   "title": "2009 Rittenhouse WNBA Rookies #RC4 Renee Montgomery RC /499 PSA 7 NM Lynx",
+   "price": 90.99,
+   "folder": "photos/2009-Rittenhouse-WNBA/2009-Rittenhouse-WNBA-RC4_Renee-Montgomery_PSA-7_79914264"
+  },
+  {
+   "sku": "PSA-87377829",
+   "title": "2010 Rittenhouse WNBA #9 Renee Montgomery Jekabsone-Zogota PSA 9 Mint CT Sun",
+   "price": 97.99,
+   "folder": "photos/2010-Rittenhouse-WNBA/2010-Rittenhouse-WNBA-9_Renee-Montgomery_PSA-9_87377829"
+  },
+  {
+   "sku": "PSA-96873816",
+   "title": "2014 Rittenhouse WNBA #25 Renee Montgomery PSA 7 NM Connecticut Sun",
+   "price": 97.99,
+   "folder": "photos/2014-Rittenhouse-WNBA/2014-Rittenhouse-WNBA-25_Renee-Montgomery_PSA-7_96873816"
+  },
+  {
+   "sku": "CGC-6064050137",
+   "title": "2015 Rittenhouse WNBA Kaleena Mosqueda-Lewis Rookie Auto RC CGC 9 Auto 10 Storm",
+   "price": 129.99,
+   "folder": "photos/2015-Rittenhouse-WNBA-Autographs/2015-Rittenhouse-WNBA-Autographs-NNO_Kaleena-Mosqueda-Lewis_CGC-9_6064050137"
+  },
+  {
+   "sku": "PSA-125661918",
+   "title": "2015 Rittenhouse WNBA #18 Alyssa Thomas PSA 9 Mint Connecticut Sun",
+   "price": 247.99,
+   "folder": "photos/2015-Rittenhouse-WNBA/2015-Rittenhouse-WNBA-18_Alyssa-Thomas_PSA-9_125661918"
+  },
+  {
+   "sku": "CGC-1401013697020",
+   "title": "2015 Rittenhouse WNBA #54 Kiah Stokes RC CGC 8.5 NM/Mint+ New York Liberty",
+   "price": 225.99,
+   "folder": "photos/2015-Rittenhouse-WNBA/2015-Rittenhouse-WNBA-54_Kiah-Stokes_CGC-8.5_1401013697020"
+  },
+  {
+   "sku": "BGS-0017991414",
+   "title": "2015 Rittenhouse WNBA #68 Dearica Hamby Rookie RC BGS 8 NM-MT San Antonio Stars",
+   "price": 270.99,
+   "folder": "photos/2015-Rittenhouse-WNBA/2015-Rittenhouse-WNBA-68_Dearica-Hamby_BGS-8_0017991414"
+  },
+  {
+   "sku": "PSA-66846163",
+   "title": "2015 Rittenhouse WNBA #68 Dearica Hamby Rookie RC PSA 7 NM San Antonio Stars",
+   "price": 375.99,
+   "folder": "photos/2015-Rittenhouse-WNBA/2015-Rittenhouse-WNBA-68_Dearica-Hamby_PSA-7_66846163"
+  },
+  {
+   "sku": "PSA-96685598",
+   "title": "2015 Rittenhouse WNBA #72 Kayla McBride PSA 9 Mint San Antonio Stars",
+   "price": 187.99,
+   "folder": "photos/2015-Rittenhouse-WNBA/2015-Rittenhouse-WNBA-72_Kayla-McBride_PSA-9_96685598"
+  },
+  {
+   "sku": "CGC-1401013697019",
+   "title": "2015 Rittenhouse WNBA #80 Kaleena Mosqueda-Lewis RC CGC 9 Mint Seattle Storm",
+   "price": 150.99,
+   "folder": "photos/2015-Rittenhouse-WNBA/2015-Rittenhouse-WNBA-80_Kaleena-Mosqueda-Lewis_CGC-9_1401013697019"
+  },
+  {
+   "sku": "PSA-93061658",
+   "title": "2016 Rittenhouse WNBA #102 Bria Hartley PSA 8 NM-MT Washington Mystics",
+   "price": 60.99,
+   "folder": "photos/2016-Rittenhouse-WNBA/2016-Rittenhouse-WNBA-102_Bria-Hartley_PSA-8_93061658"
+  },
+  {
+   "sku": "PSA-126143610",
+   "title": "2016 Rittenhouse WNBA #105 Kahleah Copper RC PSA 9 Mint Washington Mystics",
+   "price": 498.99,
+   "folder": "photos/2016-Rittenhouse-WNBA/2016-Rittenhouse-WNBA-105_Kahleah-Copper_PSA-9_126143610"
+  },
+  {
+   "sku": "CGC-1401018471006",
+   "title": "2016 Rittenhouse WNBA #27 Morgan Tuck Rookie RC CGC 9.5 Mint+ Connecticut Sun",
+   "price": 97.99,
+   "folder": "photos/2016-Rittenhouse-WNBA/2016-Rittenhouse-WNBA-27_Morgan-Tuck_CGC-9.5_1401018471006"
+  },
+  {
+   "sku": "PSA-93061638",
+   "title": "2016 Rittenhouse WNBA #92 Moriah Jefferson RC PSA 9 Mint San Antonio Stars",
+   "price": 97.99,
+   "folder": "photos/2016-Rittenhouse-WNBA/2016-Rittenhouse-WNBA-92_Moriah-Jefferson_PSA-9_93061638"
+  },
+  {
+   "sku": "PSA-135769906",
+   "title": "2017 Rittenhouse WNBA #26 Allisha Gray Rookie RC PSA 9 Mint Dallas Wings",
+   "price": 450.99,
+   "folder": "photos/2017-Rittenhouse-WNBA/2017-Rittenhouse-WNBA-26_Allisha-Gray_PSA-9_135769906"
+  },
+  {
+   "sku": "PSA-138183026",
+   "title": "2017 Rittenhouse WNBA #2 Brittney Sykes Rookie RC PSA 9 Mint Atlanta Dream",
+   "price": 270.99,
+   "folder": "photos/2017-Rittenhouse-WNBA/2017-Rittenhouse-WNBA-2_Brittney-Sykes_PSA-9_138183026"
+  },
+  {
+   "sku": "PSA-87378606",
+   "title": "2017 Rittenhouse WNBA #66 Kiah Stokes PSA 9 Mint New York Liberty",
+   "price": 150.99,
+   "folder": "photos/2017-Rittenhouse-WNBA/2017-Rittenhouse-WNBA-66_Kiah-Stokes_PSA-9_87378606"
+  },
+  {
+   "sku": "PSA-96777921",
+   "title": "2017 Rittenhouse WNBA #82 Dearica Hamby PSA 9 Mint San Antonio Stars",
+   "price": 225.99,
+   "folder": "photos/2017-Rittenhouse-WNBA/2017-Rittenhouse-WNBA-82_Dearica-Hamby_PSA-9_96777921"
+  },
+  {
+   "sku": "PSA-96777919",
+   "title": "2017 Rittenhouse WNBA #86 Kayla McBride PSA 9 Mint San Antonio Stars",
+   "price": 120.99,
+   "folder": "photos/2017-Rittenhouse-WNBA/2017-Rittenhouse-WNBA-86_Kayla-McBride_PSA-9_96777919"
+  },
+  {
+   "sku": "PSA-96777918",
+   "title": "2017 Rittenhouse WNBA #88 Moriah Jefferson PSA 9 Mint San Antonio Stars",
+   "price": 97.99,
+   "folder": "photos/2017-Rittenhouse-WNBA/2017-Rittenhouse-WNBA-88_Moriah-Jefferson_PSA-9_96777918"
+  },
+  {
+   "sku": "SGC-0596109",
+   "title": "2018 Rittenhouse WNBA #14 Diamond DeShields RC SGC 10 Gem Mint Chicago Sky",
+   "price": 216.99,
+   "folder": "photos/2018-Rittenhouse-WNBA/2018-Rittenhouse-WNBA-14_Diamond-DeShields_SGC-10_0596109"
+  },
+  {
+   "sku": "PSA-87379256",
+   "title": "2018 Rittenhouse WNBA #35 Kayla Thornton PSA 9 Mint Dallas Wings",
+   "price": 97.99,
+   "folder": "photos/2018-Rittenhouse-WNBA/2018-Rittenhouse-WNBA-35_Kayla-Thornton_PSA-9_87379256"
+  },
+  {
+   "sku": "MNT-0000012022",
+   "title": "2018 Rittenhouse WNBA #78 Kia Nurse Rookie RC MNT 9 Mint New York Liberty",
+   "price": 135.99,
+   "folder": "photos/2018-Rittenhouse-WNBA/2018-Rittenhouse-WNBA-78_Kia-Nurse_MNT-9_0000012022"
+  }
+ ],
+ "shipping_profile": "(legacy columns)",
+ "schedule_gmt": null
+}

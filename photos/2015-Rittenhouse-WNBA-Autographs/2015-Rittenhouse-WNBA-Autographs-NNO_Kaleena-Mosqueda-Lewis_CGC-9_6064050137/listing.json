@@ -1,0 +1,101 @@
+{
+ "sku": "CGC-6064050137",
+ "template": "cards-261328",
+ "status": "exported",
+ "lot": "lot-2026-12-12-wnba-kml-auto",
+ "item": {
+  "series": "2015 Rittenhouse WNBA Autographs",
+  "issue": "NNO",
+  "player": "Kaleena Mosqueda-Lewis",
+  "sport": "Basketball",
+  "league": "WNBA",
+  "team": [
+   "Seattle Storm"
+  ],
+  "manufacturer": "Rittenhouse",
+  "season": "2015",
+  "year": "2015",
+  "grader": "CGC",
+  "grade": "9",
+  "cert": "6064050137",
+  "parallel": "[Base]",
+  "features": [
+   "Rookie",
+   "Autographed"
+  ],
+  "autographed": true,
+  "set": "2015 Rittenhouse WNBA",
+  "key_notes": [
+   "Rittenhouse certified rookie autograph, signed with #23",
+   "#3 overall pick, 2015 WNBA Draft (UConn)",
+   "Card graded CGC 9 Mint, autograph graded 10"
+  ]
+ },
+ "listing": {
+  "title": "2015 Rittenhouse WNBA Kaleena Mosqueda-Lewis Rookie Auto RC CGC 9 Auto 10 Storm"
+ },
+ "photos": [
+  "CGC-6064050137-1.jpg",
+  "CGC-6064050137-2.jpg"
+ ],
+ "pricing": {
+  "proposed": 129.99,
+  "confidence": "low",
+  "basis": "Seller rule 2026-12-12: list at cost x 1.5. Certified rookie autograph, card CGC 9 / auto 10.",
+  "proposed_at": "2026-12-13",
+  "final": 129.99,
+  "approved_at": "2026-12-13"
+ },
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-13",
+   "event": "ingested",
+   "lot": "lot-2026-12-12-wnba-kml-auto"
+  },
+  {
+   "date": "2026-12-13",
+   "event": "price_proposed",
+   "price": 129.99
+  },
+  {
+   "date": "2026-12-13",
+   "event": "price_approved",
+   "price": 129.99
+  },
+  {
+   "date": "2026-12-13",
+   "event": "exported",
+   "batch": "2026-12-12_cards-261328_23",
+   "action": "Add"
+  }
+ ],
+ "photo_checks": {
+  "CGC-6064050137-1.jpg": {
+   "fp": "41dfc26d44dd61f962bd61cd61bd603d783969696869348d3007381770076103",
+   "date": "2026-12-13",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2015 Rittenhouse WNBA Autographs Kaleena Mosqueda-Lewis",
+    "issue": "NNO",
+    "grade": "9",
+    "cert": "6064050137"
+   }
+  },
+  "CGC-6064050137-2.jpg": {
+   "fp": "400f438d4a6d4a6d439d431d432d495d4c4d4ccd6cc9623d30cd30c17047600f",
+   "date": "2026-12-13",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2015 Rittenhouse WNBA Autographs",
+    "issue": "NNO",
+    "grade": "9",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}
