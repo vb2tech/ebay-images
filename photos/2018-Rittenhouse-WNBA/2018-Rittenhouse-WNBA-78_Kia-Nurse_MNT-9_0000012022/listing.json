@@ -1,7 +1,7 @@
 {
  "sku": "MNT-0000012022",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-12-wnba-9",
  "item": {
   "sport": "Basketball",
@@ -37,7 +37,14 @@
   "MNT-0000012022-1.jpg",
   "MNT-0000012022-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 117.99,
+  "confidence": "low",
+  "basis": "cards-aggressive-v1, eBay sold/live in seller's Chrome 2026-12-12: no MNT data; PSA 10 sold $136.83 Oct 8. Seller-set price 2026-12-12.",
+  "proposed_at": "2026-12-13",
+  "final": 117.99,
+  "approved_at": "2026-12-13"
+ },
  "needs_review": [
   "cert read from the MNT back label (0000012022); the front label shows no number"
  ],
@@ -46,6 +53,16 @@
    "date": "2026-12-12",
    "event": "ingested",
    "lot": "lot-2026-12-12-wnba-9"
+  },
+  {
+   "date": "2026-12-13",
+   "event": "price_proposed",
+   "price": 117.99
+  },
+  {
+   "date": "2026-12-13",
+   "event": "price_approved",
+   "price": 117.99
   }
  ],
  "photo_checks": {

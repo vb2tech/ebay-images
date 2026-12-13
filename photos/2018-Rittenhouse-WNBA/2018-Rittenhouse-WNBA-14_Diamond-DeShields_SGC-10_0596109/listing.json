@@ -1,7 +1,7 @@
 {
  "sku": "SGC-0596109",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-12-wnba-9",
  "item": {
   "sport": "Basketball",
@@ -36,13 +36,30 @@
   "SGC-0596109-1.jpg",
   "SGC-0596109-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 284.99,
+  "confidence": "low",
+  "basis": "cards-aggressive-v1, eBay sold/live in seller's Chrome 2026-12-12: 95% of PSA 10 asks $299.99; no PSA 10 sale in 90 days (low confidence). Seller-set price 2026-12-12.",
+  "proposed_at": "2026-12-13",
+  "final": 284.99,
+  "approved_at": "2026-12-13"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-12",
    "event": "ingested",
    "lot": "lot-2026-12-12-wnba-9"
+  },
+  {
+   "date": "2026-12-13",
+   "event": "price_proposed",
+   "price": 284.99
+  },
+  {
+   "date": "2026-12-13",
+   "event": "price_approved",
+   "price": 284.99
   }
  ],
  "photo_checks": {

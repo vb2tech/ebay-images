@@ -1,7 +1,7 @@
 {
  "sku": "PSA-79914264",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-12-wnba-13",
  "item": {
   "sport": "Basketball",
@@ -38,13 +38,30 @@
   "PSA-79914264-1.jpg",
   "PSA-79914264-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 78.99,
+  "confidence": "low",
+  "basis": "cards-aggressive-v1, eBay sold/live in seller's Chrome 2026-12-12: no data. Seller-set price 2026-12-12.",
+  "proposed_at": "2026-12-13",
+  "final": 78.99,
+  "approved_at": "2026-12-13"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-12",
    "event": "ingested",
    "lot": "lot-2026-12-12-wnba-13"
+  },
+  {
+   "date": "2026-12-13",
+   "event": "price_proposed",
+   "price": 78.99
+  },
+  {
+   "date": "2026-12-13",
+   "event": "price_approved",
+   "price": 78.99
   }
  ],
  "photo_checks": {

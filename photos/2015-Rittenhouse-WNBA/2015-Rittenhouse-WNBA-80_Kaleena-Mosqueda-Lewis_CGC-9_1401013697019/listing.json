@@ -1,7 +1,7 @@
 {
  "sku": "CGC-1401013697019",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-12-wnba-9",
  "item": {
   "sport": "Basketball",
@@ -37,13 +37,30 @@
   "CGC-1401013697019-1.jpg",
   "CGC-1401013697019-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 130.99,
+  "confidence": "low",
+  "basis": "cards-aggressive-v1, eBay sold/live in seller's Chrome 2026-12-12: no CGC 9 sales or listings found. Seller-set price 2026-12-12.",
+  "proposed_at": "2026-12-13",
+  "final": 130.99,
+  "approved_at": "2026-12-13"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-12",
    "event": "ingested",
    "lot": "lot-2026-12-12-wnba-9"
+  },
+  {
+   "date": "2026-12-13",
+   "event": "price_proposed",
+   "price": 130.99
+  },
+  {
+   "date": "2026-12-13",
+   "event": "price_approved",
+   "price": 130.99
   }
  ],
  "photo_checks": {

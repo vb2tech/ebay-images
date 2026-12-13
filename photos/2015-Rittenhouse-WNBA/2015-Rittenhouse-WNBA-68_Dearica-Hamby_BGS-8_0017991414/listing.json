@@ -1,7 +1,7 @@
 {
  "sku": "BGS-0017991414",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-12-wnba-9",
  "item": {
   "sport": "Basketball",
@@ -37,13 +37,30 @@
   "BGS-0017991414-1.jpg",
   "BGS-0017991414-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 234.99,
+  "confidence": "low",
+  "basis": "cards-aggressive-v1, eBay sold/live in seller's Chrome 2026-12-12: no BGS 8 data; PSA 9 sold $142.39 (Oct 14), PSA 8 asks $89-175. Seller-set price 2026-12-12.",
+  "proposed_at": "2026-12-13",
+  "final": 234.99,
+  "approved_at": "2026-12-13"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-12",
    "event": "ingested",
    "lot": "lot-2026-12-12-wnba-9"
+  },
+  {
+   "date": "2026-12-13",
+   "event": "price_proposed",
+   "price": 234.99
+  },
+  {
+   "date": "2026-12-13",
+   "event": "price_approved",
+   "price": 234.99
   }
  ],
  "photo_checks": {

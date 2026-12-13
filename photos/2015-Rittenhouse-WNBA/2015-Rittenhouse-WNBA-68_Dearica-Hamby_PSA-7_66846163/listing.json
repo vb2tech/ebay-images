@@ -1,7 +1,7 @@
 {
  "sku": "PSA-66846163",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-12-wnba-13",
  "item": {
   "sport": "Basketball",
@@ -36,13 +36,30 @@
   "PSA-66846163-1.jpg",
   "PSA-66846163-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 325.99,
+  "confidence": "low",
+  "basis": "cards-aggressive-v1, eBay sold/live in seller's Chrome 2026-12-12: no PSA 7 data; PSA 9 sold $142.39 Oct 14. Seller-set price 2026-12-12.",
+  "proposed_at": "2026-12-13",
+  "final": 325.99,
+  "approved_at": "2026-12-13"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-12",
    "event": "ingested",
    "lot": "lot-2026-12-12-wnba-13"
+  },
+  {
+   "date": "2026-12-13",
+   "event": "price_proposed",
+   "price": 325.99
+  },
+  {
+   "date": "2026-12-13",
+   "event": "price_approved",
+   "price": 325.99
   }
  ],
  "photo_checks": {

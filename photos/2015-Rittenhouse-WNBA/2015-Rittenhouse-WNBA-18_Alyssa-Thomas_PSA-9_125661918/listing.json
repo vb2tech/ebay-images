@@ -1,7 +1,7 @@
 {
  "sku": "PSA-125661918",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-12-wnba-9",
  "item": {
   "sport": "Basketball",
@@ -34,13 +34,30 @@
   "PSA-125661918-1.jpg",
   "PSA-125661918-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 214.99,
+  "confidence": "low",
+  "basis": "cards-aggressive-v1, eBay sold/live in seller's Chrome 2026-12-12: PSA 9 live ask $77 (OBO); no 90-day sale. Seller-set price 2026-12-12.",
+  "proposed_at": "2026-12-13",
+  "final": 214.99,
+  "approved_at": "2026-12-13"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-12",
    "event": "ingested",
    "lot": "lot-2026-12-12-wnba-9"
+  },
+  {
+   "date": "2026-12-13",
+   "event": "price_proposed",
+   "price": 214.99
+  },
+  {
+   "date": "2026-12-13",
+   "event": "price_approved",
+   "price": 214.99
   }
  ],
  "photo_checks": {
