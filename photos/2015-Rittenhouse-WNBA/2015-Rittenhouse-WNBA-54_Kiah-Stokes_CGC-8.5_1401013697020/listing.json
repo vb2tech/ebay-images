@@ -1,7 +1,7 @@
 {
  "sku": "CGC-1401013697020",
  "template": "cards-261328",
- "status": "exported",
+ "status": "uploaded",
  "lot": "lot-2026-12-12-wnba-9",
  "item": {
   "sport": "Basketball",
@@ -78,6 +78,12 @@
    "event": "exported",
    "batch": "2026-12-12_cards-261328_23",
    "action": "Add"
+  },
+  {
+   "date": "2026-12-13",
+   "event": "uploaded",
+   "batch": "2026-12-12_cards-261328_23",
+   "note": "22 live per active listings report 2026-12-12"
   }
  ],
  "photo_checks": {
@@ -107,5 +113,6 @@
     "cert": "UNREADABLE"
    }
   }
- }
+ },
+ "ebay_item_id": "407430035545"
 }

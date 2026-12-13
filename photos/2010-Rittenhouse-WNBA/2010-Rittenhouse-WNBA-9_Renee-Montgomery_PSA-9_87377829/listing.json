@@ -23,14 +23,14 @@
   "features": [
    "Base Set"
   ],
-  "key_notes": [
+  "card_name": "Renee Montgomery",
+  "internal_notes": [
    "Two-player card: Renee Montgomery on the front, Anete Jekabsone-Zogota (Connecticut Sun) on the back",
    "PSA label: MNTGMRY/JKBSN-ZGTA"
-  ],
-  "card_name": "Renee Montgomery / Anete Jekabsone-Zogota"
+  ]
  },
  "listing": {
-  "title": "2010 Rittenhouse WNBA #9 Renee Montgomery Jekabsone-Zogota PSA 9 Mint CT Sun"
+  "title": "2010 Rittenhouse WNBA #9 Renee Montgomery PSA 9 Mint Connecticut Sun"
  },
  "photos": [
   "PSA-87377829-1.jpg",
@@ -76,6 +76,23 @@
    "date": "2026-12-13",
    "event": "exported",
    "batch": "2026-12-12_cards-261328_23",
+   "action": "Add"
+  },
+  {
+   "date": "2026-12-13",
+   "event": "upload_failed",
+   "batch": "2026-12-12_cards-261328_23",
+   "reason": "eBay rejected: flagged as more than one card (two player names in title / card name)"
+  },
+  {
+   "date": "2026-12-13",
+   "event": "revised",
+   "reason": "single player name only (Renee Montgomery) per seller; second name removed from title, card name and description"
+  },
+  {
+   "date": "2026-12-13",
+   "event": "exported",
+   "batch": "2026-12-12_cards-261328_1",
    "action": "Add"
   }
  ],

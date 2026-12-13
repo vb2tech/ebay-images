@@ -1,0 +1,19 @@
+{
+ "batch": "2026-12-12_cards-261328_1",
+ "group": "cards-261328",
+ "action": "Add",
+ "file": "uploads/2026-12-12_cards-261328_1/2026-12-12_cards-261328_1.xlsx",
+ "validated_xlsx": "uploads/2026-12-12_cards-261328_1/2026-12-12_cards-261328_1.xlsx",
+ "verdict": "PASS",
+ "plain_csv": "uploads/2026-12-12_cards-261328_1/2026-12-12_cards-261328_1.csv",
+ "items": [
+  {
+   "sku": "PSA-87377829",
+   "title": "2010 Rittenhouse WNBA #9 Renee Montgomery PSA 9 Mint Connecticut Sun",
+   "price": 97.99,
+   "folder": "photos/2010-Rittenhouse-WNBA/2010-Rittenhouse-WNBA-9_Renee-Montgomery_PSA-9_87377829"
+  }
+ ],
+ "shipping_profile": "(legacy columns)",
+ "schedule_gmt": null
+}

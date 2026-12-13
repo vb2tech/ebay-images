@@ -147,5 +147,34 @@
   }
  ],
  "shipping_profile": "(legacy columns)",
- "schedule_gmt": null
+ "schedule_gmt": null,
+ "uploaded": [
+  "PSA-79914264",
+  "PSA-96873816",
+  "CGC-6064050137",
+  "PSA-125661918",
+  "CGC-1401013697020",
+  "BGS-0017991414",
+  "PSA-66846163",
+  "PSA-96685598",
+  "CGC-1401013697019",
+  "PSA-93061658",
+  "PSA-126143610",
+  "CGC-1401018471006",
+  "PSA-93061638",
+  "PSA-135769906",
+  "PSA-138183026",
+  "PSA-87378606",
+  "PSA-96777921",
+  "PSA-96777919",
+  "PSA-96777918",
+  "SGC-0596109",
+  "PSA-87379256",
+  "MNT-0000012022"
+ ],
+ "failed": [
+  "PSA-87377829"
+ ],
+ "confirmed_at": "2026-12-13",
+ "upload_note": "22 live per active listings report 2026-12-12"
 }
