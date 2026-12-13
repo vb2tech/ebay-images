@@ -31,8 +31,8 @@
   "title": "2017 Rittenhouse WNBA #66 Kiah Stokes PSA 9 Mint New York Liberty"
  },
  "photos": [
-  "PSA-87378606-1.jpg",
-  "PSA-87378606-2.jpg"
+  "PSA-87378606-1-lt.jpg",
+  "PSA-87378606-2-lt.jpg"
  ],
  "pricing": {
   "proposed": 130.99,
@@ -81,6 +81,15 @@
    "event": "uploaded",
    "batch": "2026-12-12_cards-261328_23",
    "note": "22 live per active listings report 2026-12-12"
+  },
+  {
+   "date": "2026-12-12",
+   "event": "photos_lightened",
+   "photos": [
+    "PSA-87378606-1-lt.jpg",
+    "PSA-87378606-2-lt.jpg"
+   ],
+   "gamma": 0.62
   }
  ],
  "photo_checks": {
@@ -109,7 +118,37 @@
     "grade": "9",
     "cert": "87378606"
    }
+  },
+  "PSA-87378606-1-lt.jpg": {
+   "fp": "0007c0044b8d578f4b554aaf46874a2f4f2d4f0d430de50df00734c738033103",
+   "date": "2026-12-12",
+   "method": "derived-lighten",
+   "result": "match",
+   "reason": "lightened copy of PSA-87378606-1.jpg (tone curve only, fingerprint distance 5)",
+   "label": {
+    "title": "2017 Rittenhouse WNBA Kiah Stokes",
+    "issue": "66",
+    "grade": "9",
+    "cert": "87378606"
+   }
+  },
+  "PSA-87378606-2-lt.jpg": {
+   "fp": "8006400940c548c5495548b548dd4a9d48cd4ecd060d100d70d1100711332107",
+   "date": "2026-12-12",
+   "method": "derived-lighten",
+   "result": "match",
+   "reason": "lightened copy of PSA-87378606-2.jpg (tone curve only, fingerprint distance 6)",
+   "label": {
+    "title": "2017 Rittenhouse WNBA Kiah Stokes",
+    "issue": "66",
+    "grade": "9",
+    "cert": "87378606"
+   }
   }
  },
- "ebay_item_id": "407430035549"
+ "ebay_item_id": "407430035549",
+ "photos_original": [
+  "PSA-87378606-1.jpg",
+  "PSA-87378606-2.jpg"
+ ]
 }

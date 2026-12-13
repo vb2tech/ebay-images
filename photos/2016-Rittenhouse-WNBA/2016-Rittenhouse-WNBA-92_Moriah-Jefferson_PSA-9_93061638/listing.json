@@ -33,8 +33,8 @@
   "title": "2016 Rittenhouse WNBA #92 Moriah Jefferson RC PSA 9 Mint San Antonio Stars"
  },
  "photos": [
-  "PSA-93061638-1.jpg",
-  "PSA-93061638-2.jpg"
+  "PSA-93061638-1-lt.jpg",
+  "PSA-93061638-2-lt.jpg"
  ],
  "pricing": {
   "proposed": 84.99,
@@ -83,6 +83,15 @@
    "event": "uploaded",
    "batch": "2026-12-12_cards-261328_23",
    "note": "22 live per active listings report 2026-12-12"
+  },
+  {
+   "date": "2026-12-12",
+   "event": "photos_lightened",
+   "photos": [
+    "PSA-93061638-1-lt.jpg",
+    "PSA-93061638-2-lt.jpg"
+   ],
+   "gamma": 0.62
   }
  ],
  "photo_checks": {
@@ -111,7 +120,37 @@
     "grade": "9",
     "cert": "93061638"
    }
+  },
+  "PSA-93061638-1-lt.jpg": {
+   "fp": "80034914488449864cde4a4e48ce4cb74cb5438d019ca00cb483b4c7b8032483",
+   "date": "2026-12-12",
+   "method": "derived-lighten",
+   "result": "match",
+   "reason": "lightened copy of PSA-93061638-1.jpg (tone curve only, fingerprint distance 10)",
+   "label": {
+    "title": "2016 Rittenhouse WNBA Moriah Jefferson",
+    "issue": "92",
+    "grade": "9",
+    "cert": "93061638"
+   }
+  },
+  "PSA-93061638-2-lt.jpg": {
+   "fp": "8006490c495548354a96629d41ad418d439d338d218d300d7487100791232207",
+   "date": "2026-12-12",
+   "method": "derived-lighten",
+   "result": "match",
+   "reason": "lightened copy of PSA-93061638-2.jpg (tone curve only, fingerprint distance 7)",
+   "label": {
+    "title": "2016 Rittenhouse WNBA Moriah Jefferson",
+    "issue": "92",
+    "grade": "9",
+    "cert": "93061638"
+   }
   }
  },
- "ebay_item_id": "407430035563"
+ "ebay_item_id": "407430035563",
+ "photos_original": [
+  "PSA-93061638-1.jpg",
+  "PSA-93061638-2.jpg"
+ ]
 }

@@ -33,8 +33,8 @@
   "title": "2018 Rittenhouse WNBA #14 Diamond DeShields RC SGC 10 Gem Mint Chicago Sky"
  },
  "photos": [
-  "SGC-0596109-1.jpg",
-  "SGC-0596109-2.jpg"
+  "SGC-0596109-1-lt.jpg",
+  "SGC-0596109-2-lt.jpg"
  ],
  "pricing": {
   "proposed": 284.99,
@@ -83,6 +83,15 @@
    "event": "uploaded",
    "batch": "2026-12-12_cards-261328_23",
    "note": "22 live per active listings report 2026-12-12"
+  },
+  {
+   "date": "2026-12-12",
+   "event": "photos_lightened",
+   "photos": [
+    "SGC-0596109-1-lt.jpg",
+    "SGC-0596109-2-lt.jpg"
+   ],
+   "gamma": 0.62
   }
  ],
  "photo_checks": {
@@ -111,7 +120,37 @@
     "grade": "10",
     "cert": "UNREADABLE"
    }
+  },
+  "SGC-0596109-1-lt.jpg": {
+   "fp": "0107680d60f961e960d9625962096739260926c92049204b3003361330132803",
+   "date": "2026-12-12",
+   "method": "derived-lighten",
+   "result": "match",
+   "reason": "lightened copy of SGC-0596109-1.jpg (tone curve only, fingerprint distance 4)",
+   "label": {
+    "title": "2018 Rittenhouse WNBA #14 Diamond DeShields",
+    "issue": "14",
+    "grade": "10",
+    "cert": "0596109"
+   }
+  },
+  "SGC-0596109-2-lt.jpg": {
+   "fp": "0147000b6a59686968e960796339631927192719271925193803180318033803",
+   "date": "2026-12-12",
+   "method": "derived-lighten",
+   "result": "match-no-cert",
+   "reason": "lightened copy of SGC-0596109-2.jpg (tone curve only, fingerprint distance 4)",
+   "label": {
+    "title": "2018 Rittenhouse WNBA",
+    "issue": "14",
+    "grade": "10",
+    "cert": "UNREADABLE"
+   }
   }
  },
- "ebay_item_id": "407430035565"
+ "ebay_item_id": "407430035565",
+ "photos_original": [
+  "SGC-0596109-1.jpg",
+  "SGC-0596109-2.jpg"
+ ]
 }

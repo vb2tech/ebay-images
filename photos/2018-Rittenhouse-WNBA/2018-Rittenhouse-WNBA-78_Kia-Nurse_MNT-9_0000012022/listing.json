@@ -34,8 +34,8 @@
   "title": "2018 Rittenhouse WNBA #78 Kia Nurse Rookie RC MNT 9 Mint New York Liberty"
  },
  "photos": [
-  "MNT-0000012022-1.jpg",
-  "MNT-0000012022-2.jpg"
+  "MNT-0000012022-1-lt.jpg",
+  "MNT-0000012022-2-lt.jpg"
  ],
  "pricing": {
   "proposed": 117.99,
@@ -86,6 +86,15 @@
    "event": "uploaded",
    "batch": "2026-12-12_cards-261328_23",
    "note": "22 live per active listings report 2026-12-12"
+  },
+  {
+   "date": "2026-12-12",
+   "event": "photos_lightened",
+   "photos": [
+    "MNT-0000012022-1-lt.jpg",
+    "MNT-0000012022-2-lt.jpg"
+   ],
+   "gamma": 0.62
   }
  ],
  "photo_checks": {
@@ -114,7 +123,37 @@
     "grade": "9",
     "cert": "0000012022"
    }
+  },
+  "MNT-0000012022-1-lt.jpg": {
+   "fp": "20b5c21960e968f965b949ed48cd497d451d449d469d29dd3039b8b6383672c9",
+   "date": "2026-12-12",
+   "method": "derived-lighten",
+   "result": "match-no-cert",
+   "reason": "lightened copy of MNT-0000012022-1.jpg (tone curve only, fingerprint distance 10)",
+   "label": {
+    "title": "2018 Rittenhouse WNBA Rookie #78 Kia Nurse",
+    "issue": "78",
+    "grade": "9",
+    "cert": "UNREADABLE"
+   }
+  },
+  "MNT-0000012022-2-lt.jpg": {
+   "fp": "40e1800c512ec875c0757065649d669d66cd668d670da54de089901398136005",
+   "date": "2026-12-12",
+   "method": "derived-lighten",
+   "result": "match",
+   "reason": "lightened copy of MNT-0000012022-2.jpg (tone curve only, fingerprint distance 14)",
+   "label": {
+    "title": "2018 Rittenhouse WNBA",
+    "issue": "78",
+    "grade": "9",
+    "cert": "0000012022"
+   }
   }
  },
- "ebay_item_id": "407430035578"
+ "ebay_item_id": "407430035578",
+ "photos_original": [
+  "MNT-0000012022-1.jpg",
+  "MNT-0000012022-2.jpg"
+ ]
 }

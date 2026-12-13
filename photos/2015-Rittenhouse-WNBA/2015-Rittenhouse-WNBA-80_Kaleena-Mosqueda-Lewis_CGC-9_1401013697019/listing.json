@@ -34,8 +34,8 @@
   "title": "2015 Rittenhouse WNBA #80 Kaleena Mosqueda-Lewis RC CGC 9 Mint Seattle Storm"
  },
  "photos": [
-  "CGC-1401013697019-1.jpg",
-  "CGC-1401013697019-2.jpg"
+  "CGC-1401013697019-1-lt.jpg",
+  "CGC-1401013697019-2-lt.jpg"
  ],
  "pricing": {
   "proposed": 130.99,
@@ -84,6 +84,15 @@
    "event": "uploaded",
    "batch": "2026-12-12_cards-261328_23",
    "note": "22 live per active listings report 2026-12-12"
+  },
+  {
+   "date": "2026-12-12",
+   "event": "photos_lightened",
+   "photos": [
+    "CGC-1401013697019-1-lt.jpg",
+    "CGC-1401013697019-2-lt.jpg"
+   ],
+   "gamma": 0.62
   }
  ],
  "photo_checks": {
@@ -112,7 +121,37 @@
     "grade": "9",
     "cert": "UNREADABLE"
    }
+  },
+  "CGC-1401013697019-1-lt.jpg": {
+   "fp": "410d40fd0dc5443542ad4a6748ef448f485e4e1e4b2e6806340b340b300b300d",
+   "date": "2026-12-12",
+   "method": "derived-lighten",
+   "result": "match",
+   "reason": "lightened copy of CGC-1401013697019-1.jpg (tone curve only, fingerprint distance 5)",
+   "label": {
+    "title": "2015-16 Rittenhouse WNBA #80 Kaleena Mosqueda-Lewis",
+    "issue": "80",
+    "grade": "9",
+    "cert": "1401013697019"
+   }
+  },
+  "CGC-1401013697019-2-lt.jpg": {
+   "fp": "400f40344b554d394d5b4857696769706830687062406046302e706870602803",
+   "date": "2026-12-12",
+   "method": "derived-lighten",
+   "result": "match-no-cert",
+   "reason": "lightened copy of CGC-1401013697019-2.jpg (tone curve only, fingerprint distance 10)",
+   "label": {
+    "title": "2015 Rittenhouse WNBA",
+    "issue": "80",
+    "grade": "9",
+    "cert": "UNREADABLE"
+   }
   }
  },
- "ebay_item_id": "407430035562"
+ "ebay_item_id": "407430035562",
+ "photos_original": [
+  "CGC-1401013697019-1.jpg",
+  "CGC-1401013697019-2.jpg"
+ ]
 }

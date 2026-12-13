@@ -31,8 +31,8 @@
   "title": "2017 Rittenhouse WNBA #82 Dearica Hamby PSA 9 Mint San Antonio Stars"
  },
  "photos": [
-  "PSA-96777921-1.jpg",
-  "PSA-96777921-2.jpg"
+  "PSA-96777921-1-lt.jpg",
+  "PSA-96777921-2-lt.jpg"
  ],
  "pricing": {
   "proposed": 195.99,
@@ -81,6 +81,15 @@
    "event": "uploaded",
    "batch": "2026-12-12_cards-261328_23",
    "note": "22 live per active listings report 2026-12-12"
+  },
+  {
+   "date": "2026-12-12",
+   "event": "photos_lightened",
+   "photos": [
+    "PSA-96777921-1-lt.jpg",
+    "PSA-96777921-2-lt.jpg"
+   ],
+   "gamma": 0.62
   }
  ],
  "photo_checks": {
@@ -109,7 +118,37 @@
     "grade": "9",
     "cert": "96777921"
    }
+  },
+  "PSA-96777921-1-lt.jpg": {
+   "fp": "000740794cc55f8f498f498d4e2d4e2d4e3d4b3d4e1d5e1d1087148f3003b007",
+   "date": "2026-12-12",
+   "method": "derived-lighten",
+   "result": "match",
+   "reason": "lightened copy of PSA-96777921-1.jpg (tone curve only, fingerprint distance 7)",
+   "label": {
+    "title": "2017 Rittenhouse WNBA Dearica Hamby",
+    "issue": "82",
+    "grade": "9",
+    "cert": "96777921"
+   }
+  },
+  "PSA-96777921-2-lt.jpg": {
+   "fp": "0307830940e54ae55ad54a4f43c543274f2f4e0f430f448d6a45710711332007",
+   "date": "2026-12-12",
+   "method": "derived-lighten",
+   "result": "match",
+   "reason": "lightened copy of PSA-96777921-2.jpg (tone curve only, fingerprint distance 8)",
+   "label": {
+    "title": "2017 Rittenhouse WNBA Dearica Hamby",
+    "issue": "82",
+    "grade": "9",
+    "cert": "96777921"
+   }
   }
  },
- "ebay_item_id": "407430035551"
+ "ebay_item_id": "407430035551",
+ "photos_original": [
+  "PSA-96777921-1.jpg",
+  "PSA-96777921-2.jpg"
+ ]
 }

@@ -33,8 +33,8 @@
   "title": "2016 Rittenhouse WNBA #105 Kahleah Copper RC PSA 9 Mint Washington Mystics"
  },
  "photos": [
-  "PSA-126143610-1.jpg",
-  "PSA-126143610-2.jpg"
+  "PSA-126143610-1-lt.jpg",
+  "PSA-126143610-2-lt.jpg"
  ],
  "pricing": {
   "proposed": 431.99,
@@ -83,6 +83,15 @@
    "event": "uploaded",
    "batch": "2026-12-12_cards-261328_23",
    "note": "22 live per active listings report 2026-12-12"
+  },
+  {
+   "date": "2026-12-12",
+   "event": "photos_lightened",
+   "photos": [
+    "PSA-126143610-1-lt.jpg",
+    "PSA-126143610-2-lt.jpg"
+   ],
+   "gamma": 0.62
   }
  ],
  "photo_checks": {
@@ -111,7 +120,37 @@
     "grade": "9",
     "cert": "126143610"
    }
+  },
+  "PSA-126143610-1-lt.jpg": {
+   "fp": "400340244b44411e42664356431c432e433663266326600e6803364f78012001",
+   "date": "2026-12-12",
+   "method": "derived-lighten",
+   "result": "match",
+   "reason": "lightened copy of PSA-126143610-1.jpg (tone curve only, fingerprint distance 9)",
+   "label": {
+    "title": "2016 Rittenhouse WNBA Kahleah Copper",
+    "issue": "105",
+    "grade": "9",
+    "cert": "126143610"
+   }
+  },
+  "PSA-126143610-2-lt.jpg": {
+   "fp": "000380add654597752b7431d406d418d430d730d418d628c6c42300b3333620f",
+   "date": "2026-12-12",
+   "method": "derived-lighten",
+   "result": "match",
+   "reason": "lightened copy of PSA-126143610-2.jpg (tone curve only, fingerprint distance 9)",
+   "label": {
+    "title": "2016 Rittenhouse WNBA Kahleah Copper",
+    "issue": "105",
+    "grade": "9",
+    "cert": "126143610"
+   }
   }
  },
- "ebay_item_id": "407430035554"
+ "ebay_item_id": "407430035554",
+ "photos_original": [
+  "PSA-126143610-1.jpg",
+  "PSA-126143610-2.jpg"
+ ]
 }

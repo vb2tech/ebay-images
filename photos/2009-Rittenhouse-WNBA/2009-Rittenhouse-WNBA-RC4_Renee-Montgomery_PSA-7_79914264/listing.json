@@ -35,8 +35,8 @@
   "title": "2009 Rittenhouse WNBA Rookies #RC4 Renee Montgomery RC /499 PSA 7 NM Lynx"
  },
  "photos": [
-  "PSA-79914264-1.jpg",
-  "PSA-79914264-2.jpg"
+  "PSA-79914264-1-lt.jpg",
+  "PSA-79914264-2-lt.jpg"
  ],
  "pricing": {
   "proposed": 78.99,
@@ -85,6 +85,15 @@
    "event": "uploaded",
    "batch": "2026-12-12_cards-261328_23",
    "note": "22 live per active listings report 2026-12-12"
+  },
+  {
+   "date": "2026-12-12",
+   "event": "photos_lightened",
+   "photos": [
+    "PSA-79914264-1-lt.jpg",
+    "PSA-79914264-2-lt.jpg"
+   ],
+   "gamma": 0.62
   }
  ],
  "photo_checks": {
@@ -113,7 +122,37 @@
     "grade": "7",
     "cert": "79914264"
    }
+  },
+  "PSA-79914264-1-lt.jpg": {
+   "fp": "400d345330f33c932ddb2ddb2c93357711771967907790971007bcc738033803",
+   "date": "2026-12-12",
+   "method": "derived-lighten",
+   "result": "match",
+   "reason": "lightened copy of PSA-79914264-1.jpg (tone curve only, fingerprint distance 10)",
+   "label": {
+    "title": "2009 Rittenhouse WNBA Renee Montgomery Series 2 Rookies",
+    "issue": "RC4",
+    "grade": "7",
+    "cert": "79914264"
+   }
+  },
+  "PSA-79914264-2-lt.jpg": {
+   "fp": "004f101330f33173313330f310d310f710f7133710773017648d300733272007",
+   "date": "2026-12-12",
+   "method": "derived-lighten",
+   "result": "match",
+   "reason": "lightened copy of PSA-79914264-2.jpg (tone curve only, fingerprint distance 3)",
+   "label": {
+    "title": "2009 Rittenhouse WNBA Renee Montgomery Series 2 Rookies",
+    "issue": "RC4",
+    "grade": "7",
+    "cert": "79914264"
+   }
   }
  },
- "ebay_item_id": "407430035564"
+ "ebay_item_id": "407430035564",
+ "photos_original": [
+  "PSA-79914264-1.jpg",
+  "PSA-79914264-2.jpg"
+ ]
 }

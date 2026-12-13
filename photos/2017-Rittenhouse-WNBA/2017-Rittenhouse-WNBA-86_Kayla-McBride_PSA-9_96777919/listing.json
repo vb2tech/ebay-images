@@ -31,8 +31,8 @@
   "title": "2017 Rittenhouse WNBA #86 Kayla McBride PSA 9 Mint San Antonio Stars"
  },
  "photos": [
-  "PSA-96777919-1.jpg",
-  "PSA-96777919-2.jpg"
+  "PSA-96777919-1-lt.jpg",
+  "PSA-96777919-2-lt.jpg"
  ],
  "pricing": {
   "proposed": 104.99,
@@ -81,6 +81,15 @@
    "event": "uploaded",
    "batch": "2026-12-12_cards-261328_23",
    "note": "22 live per active listings report 2026-12-12"
+  },
+  {
+   "date": "2026-12-12",
+   "event": "photos_lightened",
+   "photos": [
+    "PSA-96777919-1-lt.jpg",
+    "PSA-96777919-2-lt.jpg"
+   ],
+   "gamma": 0.62
   }
  ],
  "photo_checks": {
@@ -109,7 +118,37 @@
     "grade": "9",
     "cert": "96777919"
    }
+  },
+  "PSA-96777919-1-lt.jpg": {
+   "fp": "0087820d08c59c8d933d99cd9b8d118d999d0f0d816da48db007b4cf38036003",
+   "date": "2026-12-12",
+   "method": "derived-lighten",
+   "result": "match",
+   "reason": "lightened copy of PSA-96777919-1.jpg (tone curve only, fingerprint distance 10)",
+   "label": {
+    "title": "2017 Rittenhouse WNBA Kayla McBride",
+    "issue": "86",
+    "grade": "9",
+    "cert": "96777919"
+   }
+  },
+  "PSA-96777919-2-lt.jpg": {
+   "fp": "8007410940c54a855a954a6d4a9d4b0d4b4d4f1d412d600d7cc1300711232007",
+   "date": "2026-12-12",
+   "method": "derived-lighten",
+   "result": "match",
+   "reason": "lightened copy of PSA-96777919-2.jpg (tone curve only, fingerprint distance 7)",
+   "label": {
+    "title": "2017 Rittenhouse WNBA Kayla McBride",
+    "issue": "86",
+    "grade": "9",
+    "cert": "96777919"
+   }
   }
  },
- "ebay_item_id": "407430035560"
+ "ebay_item_id": "407430035560",
+ "photos_original": [
+  "PSA-96777919-1.jpg",
+  "PSA-96777919-2.jpg"
+ ]
 }

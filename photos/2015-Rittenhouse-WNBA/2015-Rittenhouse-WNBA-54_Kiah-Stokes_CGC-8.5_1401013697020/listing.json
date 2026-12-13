@@ -34,8 +34,8 @@
   "title": "2015 Rittenhouse WNBA #54 Kiah Stokes RC CGC 8.5 NM/Mint+ New York Liberty"
  },
  "photos": [
-  "CGC-1401013697020-1.jpg",
-  "CGC-1401013697020-2.jpg"
+  "CGC-1401013697020-1-lt.jpg",
+  "CGC-1401013697020-2-lt.jpg"
  ],
  "pricing": {
   "proposed": 195.99,
@@ -84,6 +84,15 @@
    "event": "uploaded",
    "batch": "2026-12-12_cards-261328_23",
    "note": "22 live per active listings report 2026-12-12"
+  },
+  {
+   "date": "2026-12-12",
+   "event": "photos_lightened",
+   "photos": [
+    "CGC-1401013697020-1-lt.jpg",
+    "CGC-1401013697020-2-lt.jpg"
+   ],
+   "gamma": 0.62
   }
  ],
  "photo_checks": {
@@ -112,7 +121,37 @@
     "grade": "8.5",
     "cert": "UNREADABLE"
    }
+  },
+  "CGC-1401013697020-1-lt.jpg": {
+   "fp": "410fc03c96269a7f04e716e70c97183f5a665e26522642267006340270166013",
+   "date": "2026-12-12",
+   "method": "derived-lighten",
+   "result": "match",
+   "reason": "lightened copy of CGC-1401013697020-1.jpg (tone curve only, fingerprint distance 9)",
+   "label": {
+    "title": "2015-16 Rittenhouse WNBA #54 Kiah Stokes",
+    "issue": "54",
+    "grade": "8.5",
+    "cert": "1401013697020"
+   }
+  },
+  "CGC-1401013697020-2-lt.jpg": {
+   "fp": "400f08f597f3057304d712c71617160f530f536748874187600d60c960c16807",
+   "date": "2026-12-12",
+   "method": "derived-lighten",
+   "result": "match-no-cert",
+   "reason": "lightened copy of CGC-1401013697020-2.jpg (tone curve only, fingerprint distance 9)",
+   "label": {
+    "title": "2015 Rittenhouse WNBA",
+    "issue": "54",
+    "grade": "8.5",
+    "cert": "UNREADABLE"
+   }
   }
  },
- "ebay_item_id": "407430035545"
+ "ebay_item_id": "407430035545",
+ "photos_original": [
+  "CGC-1401013697020-1.jpg",
+  "CGC-1401013697020-2.jpg"
+ ]
 }

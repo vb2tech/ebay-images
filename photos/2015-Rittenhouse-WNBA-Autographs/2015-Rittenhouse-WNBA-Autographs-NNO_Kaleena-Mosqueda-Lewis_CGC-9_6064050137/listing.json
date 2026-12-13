@@ -35,8 +35,8 @@
   "title": "2015 Rittenhouse WNBA Kaleena Mosqueda-Lewis Rookie Auto RC CGC 9 Auto 10 Storm"
  },
  "photos": [
-  "CGC-6064050137-1.jpg",
-  "CGC-6064050137-2.jpg"
+  "CGC-6064050137-1-lt.jpg",
+  "CGC-6064050137-2-lt.jpg"
  ],
  "pricing": {
   "proposed": 129.99,
@@ -74,6 +74,15 @@
    "event": "uploaded",
    "batch": "2026-12-12_cards-261328_23",
    "note": "22 live per active listings report 2026-12-12"
+  },
+  {
+   "date": "2026-12-12",
+   "event": "photos_lightened",
+   "photos": [
+    "CGC-6064050137-1-lt.jpg",
+    "CGC-6064050137-2-lt.jpg"
+   ],
+   "gamma": 0.62
   }
  ],
  "photo_checks": {
@@ -102,7 +111,37 @@
     "grade": "9",
     "cert": "UNREADABLE"
    }
+  },
+  "CGC-6064050137-1-lt.jpg": {
+   "fp": "41dfd22d46dd61f962bd61cd613d603d683969696869348d3007381770072183",
+   "date": "2026-12-12",
+   "method": "derived-lighten",
+   "result": "match",
+   "reason": "lightened copy of CGC-6064050137-1.jpg (tone curve only, fingerprint distance 7)",
+   "label": {
+    "title": "2015 Rittenhouse WNBA Autographs Kaleena Mosqueda-Lewis",
+    "issue": "NNO",
+    "grade": "9",
+    "cert": "6064050137"
+   }
+  },
+  "CGC-6064050137-2-lt.jpg": {
+   "fp": "408d498d4a6d4a6d419d431d432d497d484d4ccd6cc9623d300d30c17047600b",
+   "date": "2026-12-12",
+   "method": "derived-lighten",
+   "result": "match-no-cert",
+   "reason": "lightened copy of CGC-6064050137-2.jpg (tone curve only, fingerprint distance 10)",
+   "label": {
+    "title": "2015 Rittenhouse WNBA Autographs",
+    "issue": "NNO",
+    "grade": "9",
+    "cert": "UNREADABLE"
+   }
   }
  },
- "ebay_item_id": "407430035550"
+ "ebay_item_id": "407430035550",
+ "photos_original": [
+  "CGC-6064050137-1.jpg",
+  "CGC-6064050137-2.jpg"
+ ]
 }

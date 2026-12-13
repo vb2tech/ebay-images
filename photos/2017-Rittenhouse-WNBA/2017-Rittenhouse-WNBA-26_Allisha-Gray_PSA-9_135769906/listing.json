@@ -33,8 +33,8 @@
   "title": "2017 Rittenhouse WNBA #26 Allisha Gray Rookie RC PSA 9 Mint Dallas Wings"
  },
  "photos": [
-  "PSA-135769906-1.jpg",
-  "PSA-135769906-2.jpg"
+  "PSA-135769906-1-lt.jpg",
+  "PSA-135769906-2-lt.jpg"
  ],
  "pricing": {
   "proposed": 390.99,
@@ -83,6 +83,15 @@
    "event": "uploaded",
    "batch": "2026-12-12_cards-261328_23",
    "note": "22 live per active listings report 2026-12-12"
+  },
+  {
+   "date": "2026-12-12",
+   "event": "photos_lightened",
+   "photos": [
+    "PSA-135769906-1-lt.jpg",
+    "PSA-135769906-2-lt.jpg"
+   ],
+   "gamma": 0.62
   }
  ],
  "photo_checks": {
@@ -111,7 +120,37 @@
     "grade": "9",
     "cert": "135769906"
    }
+  },
+  "PSA-135769906-1-lt.jpg": {
+   "fp": "4008421616ce14cf439e4316424e488e4d464f0641064506ca43f64f78116001",
+   "date": "2026-12-12",
+   "method": "derived-lighten",
+   "result": "match",
+   "reason": "lightened copy of PSA-135769906-1.jpg (tone curve only, fingerprint distance 12)",
+   "label": {
+    "title": "2017 Rittenhouse WNBA Allisha Gray",
+    "issue": "26",
+    "grade": "9",
+    "cert": "135769906"
+   }
+  },
+  "PSA-135769906-2-lt.jpg": {
+   "fp": "0007800d06c412b610b75137448f528f433f5f37450f45866a48b00fb3333307",
+   "date": "2026-12-12",
+   "method": "derived-lighten",
+   "result": "match",
+   "reason": "lightened copy of PSA-135769906-2.jpg (tone curve only, fingerprint distance 10)",
+   "label": {
+    "title": "2017 Rittenhouse WNBA Allisha Gray",
+    "issue": "26",
+    "grade": "9",
+    "cert": "135769906"
+   }
   }
  },
- "ebay_item_id": "407430035546"
+ "ebay_item_id": "407430035546",
+ "photos_original": [
+  "PSA-135769906-1.jpg",
+  "PSA-135769906-2.jpg"
+ ]
 }

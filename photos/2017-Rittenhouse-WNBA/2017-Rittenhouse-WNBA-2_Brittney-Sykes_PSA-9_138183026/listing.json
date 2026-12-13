@@ -33,8 +33,8 @@
   "title": "2017 Rittenhouse WNBA #2 Brittney Sykes Rookie RC PSA 9 Mint Atlanta Dream"
  },
  "photos": [
-  "PSA-138183026-1.jpg",
-  "PSA-138183026-2.jpg"
+  "PSA-138183026-1-lt.jpg",
+  "PSA-138183026-2-lt.jpg"
  ],
  "pricing": {
   "proposed": 249.99,
@@ -83,6 +83,15 @@
    "event": "uploaded",
    "batch": "2026-12-12_cards-261328_23",
    "note": "22 live per active listings report 2026-12-12"
+  },
+  {
+   "date": "2026-12-12",
+   "event": "photos_lightened",
+   "photos": [
+    "PSA-138183026-1-lt.jpg",
+    "PSA-138183026-2-lt.jpg"
+   ],
+   "gamma": 0.62
   }
  ],
  "photo_checks": {
@@ -111,7 +120,37 @@
     "grade": "9",
     "cert": "138183026"
    }
+  },
+  "PSA-138183026-1-lt.jpg": {
+   "fp": "400fc0f140bd5b97114706c74ec64b8e4f064f06412665263a43364f39013043",
+   "date": "2026-12-12",
+   "method": "derived-lighten",
+   "result": "match",
+   "reason": "lightened copy of PSA-138183026-1.jpg (tone curve only, fingerprint distance 14)",
+   "label": {
+    "title": "2017 Rittenhouse WNBA Brittney Sykes",
+    "issue": "2",
+    "grade": "9",
+    "cert": "138183026"
+   }
+  },
+  "PSA-138183026-2-lt.jpg": {
+   "fp": "000300190ee511e710b75137501f411f4d174907071605067c843007b1332307",
+   "date": "2026-12-13",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "",
+    "issue": "",
+    "grade": "",
+    "cert": "138183026"
+   }
   }
  },
- "ebay_item_id": "407430035557"
+ "ebay_item_id": "407430035557",
+ "photos_original": [
+  "PSA-138183026-1.jpg",
+  "PSA-138183026-2.jpg"
+ ]
 }

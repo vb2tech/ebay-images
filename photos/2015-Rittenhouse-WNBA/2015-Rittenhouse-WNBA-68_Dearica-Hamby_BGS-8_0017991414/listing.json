@@ -34,8 +34,8 @@
   "title": "2015 Rittenhouse WNBA #68 Dearica Hamby Rookie RC BGS 8 NM-MT San Antonio Stars"
  },
  "photos": [
-  "BGS-0017991414-1.jpg",
-  "BGS-0017991414-2.jpg"
+  "BGS-0017991414-1-lt.jpg",
+  "BGS-0017991414-2-lt.jpg"
  ],
  "pricing": {
   "proposed": 234.99,
@@ -84,6 +84,15 @@
    "event": "uploaded",
    "batch": "2026-12-12_cards-261328_23",
    "note": "22 live per active listings report 2026-12-12"
+  },
+  {
+   "date": "2026-12-12",
+   "event": "photos_lightened",
+   "photos": [
+    "BGS-0017991414-1-lt.jpg",
+    "BGS-0017991414-2-lt.jpg"
+   ],
+   "gamma": 0.62
   }
  ],
  "photo_checks": {
@@ -112,7 +121,37 @@
     "grade": "8",
     "cert": "UNREADABLE"
    }
+  },
+  "BGS-0017991414-1-lt.jpg": {
+   "fp": "c000818f859f9f97c12fc31fc31f811fc91d1a2d1c4d182d3011b81c6813603b",
+   "date": "2026-12-12",
+   "method": "derived-lighten",
+   "result": "match",
+   "reason": "lightened copy of BGS-0017991414-1.jpg (tone curve only, fingerprint distance 6)",
+   "label": {
+    "title": "2015 WNBA #68 Dearica Hamby",
+    "issue": "68",
+    "grade": "8",
+    "cert": "0017991414"
+   }
+  },
+  "BGS-0017991414-2-lt.jpg": {
+   "fp": "800b102d97c79f578d37875fc37f6069606968e164c170cde105e00f780f7007",
+   "date": "2026-12-12",
+   "method": "derived-lighten",
+   "result": "match-no-cert",
+   "reason": "lightened copy of BGS-0017991414-2.jpg (tone curve only, fingerprint distance 6)",
+   "label": {
+    "title": "2015 Rittenhouse WNBA",
+    "issue": "68",
+    "grade": "8",
+    "cert": "UNREADABLE"
+   }
   }
  },
- "ebay_item_id": "407430035561"
+ "ebay_item_id": "407430035561",
+ "photos_original": [
+  "BGS-0017991414-1.jpg",
+  "BGS-0017991414-2.jpg"
+ ]
 }

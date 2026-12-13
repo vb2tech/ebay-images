@@ -31,8 +31,8 @@
   "title": "2015 Rittenhouse WNBA #18 Alyssa Thomas PSA 9 Mint Connecticut Sun"
  },
  "photos": [
-  "PSA-125661918-1.jpg",
-  "PSA-125661918-2.jpg"
+  "PSA-125661918-1-lt.jpg",
+  "PSA-125661918-2-lt.jpg"
  ],
  "pricing": {
   "proposed": 214.99,
@@ -81,6 +81,15 @@
    "event": "uploaded",
    "batch": "2026-12-12_cards-261328_23",
    "note": "22 live per active listings report 2026-12-12"
+  },
+  {
+   "date": "2026-12-12",
+   "event": "photos_lightened",
+   "photos": [
+    "PSA-125661918-1-lt.jpg",
+    "PSA-125661918-2-lt.jpg"
+   ],
+   "gamma": 0.62
   }
  ],
  "photo_checks": {
@@ -109,7 +118,37 @@
     "grade": "9",
     "cert": "125661918"
    }
+  },
+  "PSA-125661918-1-lt.jpg": {
+   "fp": "2087441d0077064708761066104711cf0f871c8798079c0799079ccf38093003",
+   "date": "2026-12-12",
+   "method": "derived-lighten",
+   "result": "match",
+   "reason": "lightened copy of PSA-125661918-1.jpg (tone curve only, fingerprint distance 6)",
+   "label": {
+    "title": "2015 Rittenhouse WNBA Alyssa Thomas",
+    "issue": "18",
+    "grade": "9",
+    "cert": "125661918"
+   }
+  },
+  "PSA-125661918-2-lt.jpg": {
+   "fp": "4403001f01be21362d4220a61986194e1d4e16c613061106744e300333336307",
+   "date": "2026-12-12",
+   "method": "derived-lighten",
+   "result": "match",
+   "reason": "lightened copy of PSA-125661918-2.jpg (tone curve only, fingerprint distance 6)",
+   "label": {
+    "title": "2015 Rittenhouse WNBA Alyssa Thomas",
+    "issue": "18",
+    "grade": "9",
+    "cert": "125661918"
+   }
   }
  },
- "ebay_item_id": "407430035558"
+ "ebay_item_id": "407430035558",
+ "photos_original": [
+  "PSA-125661918-1.jpg",
+  "PSA-125661918-2.jpg"
+ ]
 }

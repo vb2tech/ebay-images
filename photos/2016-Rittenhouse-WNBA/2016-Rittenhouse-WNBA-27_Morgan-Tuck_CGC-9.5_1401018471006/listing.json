@@ -34,8 +34,8 @@
   "title": "2016 Rittenhouse WNBA #27 Morgan Tuck Rookie RC CGC 9.5 Mint+ Connecticut Sun"
  },
  "photos": [
-  "CGC-1401018471006-1.jpg",
-  "CGC-1401018471006-2.jpg"
+  "CGC-1401018471006-1-lt.jpg",
+  "CGC-1401018471006-2-lt.jpg"
  ],
  "pricing": {
   "proposed": 84.99,
@@ -84,6 +84,15 @@
    "event": "uploaded",
    "batch": "2026-12-12_cards-261328_23",
    "note": "22 live per active listings report 2026-12-12"
+  },
+  {
+   "date": "2026-12-12",
+   "event": "photos_lightened",
+   "photos": [
+    "CGC-1401018471006-1-lt.jpg",
+    "CGC-1401018471006-2-lt.jpg"
+   ],
+   "gamma": 0.62
   }
  ],
  "photo_checks": {
@@ -112,7 +121,37 @@
     "grade": "9.5",
     "cert": "UNREADABLE"
    }
+  },
+  "CGC-1401018471006-1-lt.jpg": {
+   "fp": "001fc08d461d42cd43cd432d4bcd4b4d484d470d672d604d3007341770076803",
+   "date": "2026-12-12",
+   "method": "derived-lighten",
+   "result": "match",
+   "reason": "lightened copy of CGC-1401018471006-1.jpg (tone curve only, fingerprint distance 6)",
+   "label": {
+    "title": "2016-17 Rittenhouse WNBA Morgan Tuck",
+    "issue": "27",
+    "grade": "9.5",
+    "cert": "1401018471006"
+   }
+  },
+  "CGC-1401018471006-2-lt.jpg": {
+   "fp": "2007680d203529b52015213d202d206d2375318d30cd300d100f18693061b447",
+   "date": "2026-12-12",
+   "method": "derived-lighten",
+   "result": "match-no-cert",
+   "reason": "lightened copy of CGC-1401018471006-2.jpg (tone curve only, fingerprint distance 6)",
+   "label": {
+    "title": "2016 Rittenhouse WNBA",
+    "issue": "27",
+    "grade": "9.5",
+    "cert": "UNREADABLE"
+   }
   }
  },
- "ebay_item_id": "407430035548"
+ "ebay_item_id": "407430035548",
+ "photos_original": [
+  "CGC-1401018471006-1.jpg",
+  "CGC-1401018471006-2.jpg"
+ ]
 }

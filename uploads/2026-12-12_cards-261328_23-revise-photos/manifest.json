@@ -1,0 +1,97 @@
+{
+ "batch": "2026-12-12_cards-261328_23-revise-photos",
+ "action": "Revise",
+ "purpose": "replace photos with lightened -lt.jpg copies",
+ "file": "uploads/2026-12-12_cards-261328_23-revise-photos/revise-photos.csv",
+ "items": [
+  {
+   "sku": "PSA-79914264",
+   "ebay_item_id": "407430035564"
+  },
+  {
+   "sku": "PSA-96873816",
+   "ebay_item_id": "407430035547"
+  },
+  {
+   "sku": "CGC-6064050137",
+   "ebay_item_id": "407430035550"
+  },
+  {
+   "sku": "PSA-125661918",
+   "ebay_item_id": "407430035558"
+  },
+  {
+   "sku": "CGC-1401013697020",
+   "ebay_item_id": "407430035545"
+  },
+  {
+   "sku": "BGS-0017991414",
+   "ebay_item_id": "407430035561"
+  },
+  {
+   "sku": "PSA-66846163",
+   "ebay_item_id": "407430035553"
+  },
+  {
+   "sku": "PSA-96685598",
+   "ebay_item_id": "407430035559"
+  },
+  {
+   "sku": "CGC-1401013697019",
+   "ebay_item_id": "407430035562"
+  },
+  {
+   "sku": "PSA-93061658",
+   "ebay_item_id": "407430035556"
+  },
+  {
+   "sku": "PSA-126143610",
+   "ebay_item_id": "407430035554"
+  },
+  {
+   "sku": "CGC-1401018471006",
+   "ebay_item_id": "407430035548"
+  },
+  {
+   "sku": "PSA-93061638",
+   "ebay_item_id": "407430035563"
+  },
+  {
+   "sku": "PSA-135769906",
+   "ebay_item_id": "407430035546"
+  },
+  {
+   "sku": "PSA-138183026",
+   "ebay_item_id": "407430035557"
+  },
+  {
+   "sku": "PSA-87378606",
+   "ebay_item_id": "407430035549"
+  },
+  {
+   "sku": "PSA-96777921",
+   "ebay_item_id": "407430035551"
+  },
+  {
+   "sku": "PSA-96777919",
+   "ebay_item_id": "407430035560"
+  },
+  {
+   "sku": "PSA-96777918",
+   "ebay_item_id": "407430035566"
+  },
+  {
+   "sku": "SGC-0596109",
+   "ebay_item_id": "407430035565"
+  },
+  {
+   "sku": "PSA-87379256",
+   "ebay_item_id": "407430035555"
+  },
+  {
+   "sku": "MNT-0000012022",
+   "ebay_item_id": "407430035578"
+  }
+ ],
+ "proven": false
+}

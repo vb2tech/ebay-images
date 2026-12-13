@@ -31,8 +31,8 @@
   "title": "2018 Rittenhouse WNBA #35 Kayla Thornton PSA 9 Mint Dallas Wings"
  },
  "photos": [
-  "PSA-87379256-1.jpg",
-  "PSA-87379256-2.jpg"
+  "PSA-87379256-1-lt.jpg",
+  "PSA-87379256-2-lt.jpg"
  ],
  "pricing": {
   "proposed": 84.99,
@@ -81,6 +81,15 @@
    "event": "uploaded",
    "batch": "2026-12-12_cards-261328_23",
    "note": "22 live per active listings report 2026-12-12"
+  },
+  {
+   "date": "2026-12-12",
+   "event": "photos_lightened",
+   "photos": [
+    "PSA-87379256-1-lt.jpg",
+    "PSA-87379256-2-lt.jpg"
+   ],
+   "gamma": 0.62
   }
  ],
  "photo_checks": {
@@ -109,7 +118,37 @@
     "grade": "9",
     "cert": "87379256"
    }
+  },
+  "PSA-87379256-1-lt.jpg": {
+   "fp": "c007400161b965d966a962ed648d606d676d66cd628d622d490366cf78032003",
+   "date": "2026-12-12",
+   "method": "derived-lighten",
+   "result": "match",
+   "reason": "lightened copy of PSA-87379256-1.jpg (tone curve only, fingerprint distance 6)",
+   "label": {
+    "title": "2018 Rittenhouse WNBA Kayla Thornton",
+    "issue": "35",
+    "grade": "9",
+    "cert": "87379256"
+   }
+  },
+  "PSA-87379256-2-lt.jpg": {
+   "fp": "0007409d613d641964d931a920b9207b255b221b211b251b6c8f50071126300f",
+   "date": "2026-12-12",
+   "method": "derived-lighten",
+   "result": "match",
+   "reason": "lightened copy of PSA-87379256-2.jpg (tone curve only, fingerprint distance 7)",
+   "label": {
+    "title": "2018 Rittenhouse WNBA Kayla Thornton",
+    "issue": "35",
+    "grade": "9",
+    "cert": "87379256"
+   }
   }
  },
- "ebay_item_id": "407430035555"
+ "ebay_item_id": "407430035555",
+ "photos_original": [
+  "PSA-87379256-1.jpg",
+  "PSA-87379256-2.jpg"
+ ]
 }
