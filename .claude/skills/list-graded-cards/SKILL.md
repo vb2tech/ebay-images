@@ -20,6 +20,7 @@ Pipeline: **ingest → trim photos → price → build → validate → hand ove
 Follow `.claude/skills/upload-lot-photos/SKILL.md`. For cards:
 - One item = one slab; front first, back second. Rotate sideways photos upright and show the seller before saving.
 - Read every label: year, set, card number, player, grader, grade (and auto grade), cert. Research team, league, season, rookie status. Folder: `photos/<Set>/<Set>-<num>_<Player>_<Grader>-<grade>_<cert>/`, SKU `<Grader>-<cert>`.
+- **One player name only.** eBay rejects a listing that looks like more than one card. 2010 Rittenhouse WNBA cards show two players (e.g. PSA label `MNTGMRY/JKBSN-ZGTA`), and PSA-87377829 was rejected on 2026-12-12 for that reason. For any card from that set, or any other card that names two players, **ask the seller which name to use**. Put only that name in the title, Player/Athlete and Card Name. Keep the second name out of the description too: store it under `item.internal_notes`, not `key_notes`, and never use "A / B" in any field.
 - `required_item` in `listing_defaults.json` lists the fields every card needs (series, issue, player, sport, league, team, manufacturer, season, grader, grade, cert).
 - Record a label read for every photo (`photo_check.py record`); no photo goes into an upload without one.
 
