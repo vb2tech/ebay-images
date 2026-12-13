@@ -42,7 +42,7 @@
   "confidence": "low",
   "basis": "cards-aggressive-v1, eBay sold/live in seller's Chrome 2026-12-12: no MNT data; PSA 10 sold $136.83 Oct 8. Seller-set price 2026-12-12.",
   "proposed_at": "2026-12-13",
-  "final": 117.99,
+  "final": 135.99,
   "approved_at": "2026-12-13"
  },
  "needs_review": [
@@ -63,6 +63,11 @@
    "date": "2026-12-13",
    "event": "price_approved",
    "price": 117.99
+  },
+  {
+   "date": "2026-12-13",
+   "event": "price_approved",
+   "price": 135.99
   }
  ],
  "photo_checks": {

@@ -43,7 +43,7 @@
   "confidence": "low",
   "basis": "cards-aggressive-v1, eBay sold/live in seller's Chrome 2026-12-12: no data. Seller-set price 2026-12-12.",
   "proposed_at": "2026-12-13",
-  "final": 78.99,
+  "final": 90.99,
   "approved_at": "2026-12-13"
  },
  "needs_review": [],
@@ -62,6 +62,11 @@
    "date": "2026-12-13",
    "event": "price_approved",
    "price": 78.99
+  },
+  {
+   "date": "2026-12-13",
+   "event": "price_approved",
+   "price": 90.99
   }
  ],
  "photo_checks": {

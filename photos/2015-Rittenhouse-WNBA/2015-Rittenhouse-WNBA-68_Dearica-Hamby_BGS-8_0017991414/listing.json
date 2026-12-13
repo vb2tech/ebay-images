@@ -42,7 +42,7 @@
   "confidence": "low",
   "basis": "cards-aggressive-v1, eBay sold/live in seller's Chrome 2026-12-12: no BGS 8 data; PSA 9 sold $142.39 (Oct 14), PSA 8 asks $89-175. Seller-set price 2026-12-12.",
   "proposed_at": "2026-12-13",
-  "final": 234.99,
+  "final": 270.99,
   "approved_at": "2026-12-13"
  },
  "needs_review": [],
@@ -61,6 +61,11 @@
    "date": "2026-12-13",
    "event": "price_approved",
    "price": 234.99
+  },
+  {
+   "date": "2026-12-13",
+   "event": "price_approved",
+   "price": 270.99
   }
  ],
  "photo_checks": {

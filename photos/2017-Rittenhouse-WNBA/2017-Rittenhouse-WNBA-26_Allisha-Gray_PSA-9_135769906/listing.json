@@ -41,7 +41,7 @@
   "confidence": "low",
   "basis": "cards-aggressive-v1, eBay sold/live in seller's Chrome 2026-12-12: PSA 9 COMC ask $207.99; PSA 10 ask $1,299.99. Seller-set price 2026-12-12.",
   "proposed_at": "2026-12-13",
-  "final": 390.99,
+  "final": 450.99,
   "approved_at": "2026-12-13"
  },
  "needs_review": [],
@@ -60,6 +60,11 @@
    "date": "2026-12-13",
    "event": "price_approved",
    "price": 390.99
+  },
+  {
+   "date": "2026-12-13",
+   "event": "price_approved",
+   "price": 450.99
   }
  ],
  "photo_checks": {

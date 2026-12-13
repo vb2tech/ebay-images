@@ -39,7 +39,7 @@
   "confidence": "low",
   "basis": "cards-aggressive-v1, eBay sold/live in seller's Chrome 2026-12-12: PSA 9 live ask $89.99. Seller-set price 2026-12-12.",
   "proposed_at": "2026-12-13",
-  "final": 162.99,
+  "final": 187.99,
   "approved_at": "2026-12-13"
  },
  "needs_review": [],
@@ -58,6 +58,11 @@
    "date": "2026-12-13",
    "event": "price_approved",
    "price": 162.99
+  },
+  {
+   "date": "2026-12-13",
+   "event": "price_approved",
+   "price": 187.99
   }
  ],
  "photo_checks": {
