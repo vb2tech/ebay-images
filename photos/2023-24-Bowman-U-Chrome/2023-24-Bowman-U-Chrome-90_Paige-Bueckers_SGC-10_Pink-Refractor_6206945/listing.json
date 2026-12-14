@@ -1,7 +1,7 @@
 {
  "sku": "SGC-6206945",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-13-bueckers-10b",
  "item": {
   "sport": "Basketball",
@@ -43,7 +43,9 @@
   "proposed": 71.99,
   "confidence": "medium",
   "basis": "PSA 10 Pink Refractor sold $63 (2026-12-07), $60 BO (2026-12-08) x1.2 -> SGC 10 95%. Same-grade SGC 10 Pink sold $100.83 (2026-10-28)",
-  "proposed_at": "2026-12-14"
+  "proposed_at": "2026-12-14",
+  "final": 89.99,
+  "approved_at": "2026-12-14"
  },
  "needs_review": [],
  "history": [
@@ -56,6 +58,11 @@
    "date": "2026-12-14",
    "event": "price_proposed",
    "price": 71.99
+  },
+  {
+   "date": "2026-12-14",
+   "event": "price_approved",
+   "price": 89.99
   }
  ],
  "photo_checks": {

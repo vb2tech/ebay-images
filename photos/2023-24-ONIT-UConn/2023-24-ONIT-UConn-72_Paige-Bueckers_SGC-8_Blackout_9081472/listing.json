@@ -1,7 +1,7 @@
 {
  "sku": "SGC-9081472",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-13-bueckers-10",
  "item": {
   "sport": "Basketball",
@@ -41,7 +41,9 @@
   "proposed": 39.99,
   "confidence": "low",
   "basis": "PSA 8 #72 sold $27.27 (2026-10-04); PSA 9 $50 (2026-08); live PSA 8 ask $49.95",
-  "proposed_at": "2026-12-14"
+  "proposed_at": "2026-12-14",
+  "final": 39.99,
+  "approved_at": "2026-12-14"
  },
  "needs_review": [],
  "history": [
@@ -53,6 +55,11 @@
   {
    "date": "2026-12-14",
    "event": "price_proposed",
+   "price": 39.99
+  },
+  {
+   "date": "2026-12-14",
+   "event": "price_approved",
    "price": 39.99
   }
  ],

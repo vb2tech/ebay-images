@@ -1,7 +1,7 @@
 {
  "sku": "SGC-8092015",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-13-bueckers-10",
  "item": {
   "sport": "Basketball",
@@ -42,7 +42,9 @@
   "proposed": 24.99,
   "confidence": "low",
   "basis": "PSA 9 #42 sold $16.50 (2026-10-04); raw Silver asks $30-33",
-  "proposed_at": "2026-12-14"
+  "proposed_at": "2026-12-14",
+  "final": 24.99,
+  "approved_at": "2026-12-14"
  },
  "needs_review": [],
  "history": [
@@ -54,6 +56,11 @@
   {
    "date": "2026-12-14",
    "event": "price_proposed",
+   "price": 24.99
+  },
+  {
+   "date": "2026-12-14",
+   "event": "price_approved",
    "price": 24.99
   }
  ],

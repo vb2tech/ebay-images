@@ -1,7 +1,7 @@
 {
  "sku": "SGC-1624873",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-13-bueckers-3c",
  "item": {
   "sport": "Basketball",
@@ -41,7 +41,9 @@
   "proposed": 34.99,
   "confidence": "low",
   "basis": "No graded 90-day sale; PSA 10 White Jersey sold $55 (2026-02); raw $3",
-  "proposed_at": "2026-12-14"
+  "proposed_at": "2026-12-14",
+  "final": 39.99,
+  "approved_at": "2026-12-14"
  },
  "needs_review": [],
  "history": [
@@ -54,6 +56,11 @@
    "date": "2026-12-14",
    "event": "price_proposed",
    "price": 34.99
+  },
+  {
+   "date": "2026-12-14",
+   "event": "price_approved",
+   "price": 39.99
   }
  ],
  "photo_checks": {

@@ -1,7 +1,7 @@
 {
  "sku": "SGC-0920806",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-13-bueckers-10",
  "item": {
   "sport": "Basketball",
@@ -43,7 +43,9 @@
   "proposed": 49.99,
   "confidence": "low",
   "basis": "130point 2026-12-13: no SGC 9 sale; PSA 9 #69 Sticker Holo sold $38 (BO, 2026-10-24); live PSA 9 ask $59.99",
-  "proposed_at": "2026-12-14"
+  "proposed_at": "2026-12-14",
+  "final": 49.99,
+  "approved_at": "2026-12-14"
  },
  "needs_review": [],
  "history": [
@@ -55,6 +57,11 @@
   {
    "date": "2026-12-14",
    "event": "price_proposed",
+   "price": 49.99
+  },
+  {
+   "date": "2026-12-14",
+   "event": "price_approved",
    "price": 49.99
   }
  ],

@@ -1,7 +1,7 @@
 {
  "sku": "PSA-110439281",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-13-bueckers-10b",
  "item": {
   "sport": "Basketball",
@@ -41,7 +41,9 @@
   "proposed": 29.99,
   "confidence": "low",
   "basis": "No 90-day sale; last PSA 10 $15 BO (2026-01), $28-35 (2025)",
-  "proposed_at": "2026-12-14"
+  "proposed_at": "2026-12-14",
+  "final": 49.99,
+  "approved_at": "2026-12-14"
  },
  "needs_review": [],
  "history": [
@@ -54,6 +56,11 @@
    "date": "2026-12-14",
    "event": "price_proposed",
    "price": 29.99
+  },
+  {
+   "date": "2026-12-14",
+   "event": "price_approved",
+   "price": 49.99
   }
  ],
  "photo_checks": {

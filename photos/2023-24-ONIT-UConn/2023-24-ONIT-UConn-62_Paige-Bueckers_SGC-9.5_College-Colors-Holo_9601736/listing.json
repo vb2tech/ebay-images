@@ -1,7 +1,7 @@
 {
  "sku": "SGC-9601736",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-13-bueckers-10",
  "item": {
   "sport": "Basketball",
@@ -42,7 +42,9 @@
   "proposed": 59.99,
   "confidence": "low",
   "basis": "PSA 10 #62 sold $62.99 (2026-11-17), $150 (2026-06); live SGC 9 ask $50",
-  "proposed_at": "2026-12-14"
+  "proposed_at": "2026-12-14",
+  "final": 59.99,
+  "approved_at": "2026-12-14"
  },
  "needs_review": [],
  "history": [
@@ -54,6 +56,11 @@
   {
    "date": "2026-12-14",
    "event": "price_proposed",
+   "price": 59.99
+  },
+  {
+   "date": "2026-12-14",
+   "event": "price_approved",
    "price": 59.99
   }
  ],

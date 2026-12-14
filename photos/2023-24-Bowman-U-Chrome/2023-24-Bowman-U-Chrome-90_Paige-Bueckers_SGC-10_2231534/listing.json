@@ -1,7 +1,7 @@
 {
  "sku": "SGC-2231534",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-13-bueckers-10b",
  "item": {
   "sport": "Basketball",
@@ -41,7 +41,9 @@
   "proposed": 58.99,
   "confidence": "medium",
   "basis": "PSA 10 #90 sold up to $51 (2026-11-14), $50 BO (2026-12-02) x1.2 = $61 -> SGC 10 95%; last SGC 10 sale $34 (2026-05)",
-  "proposed_at": "2026-12-14"
+  "proposed_at": "2026-12-14",
+  "final": 79.99,
+  "approved_at": "2026-12-14"
  },
  "needs_review": [],
  "history": [
@@ -54,6 +56,11 @@
    "date": "2026-12-14",
    "event": "price_proposed",
    "price": 58.99
+  },
+  {
+   "date": "2026-12-14",
+   "event": "price_approved",
+   "price": 79.99
   }
  ],
  "photo_checks": {
