@@ -1,0 +1,77 @@
+{
+ "sku": "SGC-3499850",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-13-bueckers-10b",
+ "item": {
+  "sport": "Basketball",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "player": "Paige Bueckers",
+  "team": [
+   "UConn Huskies"
+  ],
+  "autographed": false,
+  "manufacturer": "Bowman",
+  "series": "2023-24 Bowman U Chrome",
+  "set": "2023-24 Bowman University Chrome",
+  "season": "2023-24",
+  "year": "2024",
+  "issue": "90",
+  "grader": "SGC",
+  "grade": "10",
+  "cert": "3499850",
+  "parallel": "[Base]",
+  "features": [
+   "Rookie",
+   "Base Set"
+  ],
+  "key_notes": [
+   "1st Bowman",
+   "College card from her UConn Huskies career; 2025 WNBA No. 1 overall pick, Dallas Wings"
+  ]
+ },
+ "listing": {
+  "title": "2023-24 Bowman U Chrome #90 Paige Bueckers 1st Bowman SGC 10 Gem Dallas Wings"
+ },
+ "photos": [
+  "SGC-3499850-1.jpg",
+  "SGC-3499850-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-14",
+   "event": "ingested",
+   "lot": "lot-2026-12-13-bueckers-10b"
+  }
+ ],
+ "photo_checks": {
+  "SGC-3499850-1.jpg": {
+   "fp": "0037980e9836103459b65cb45e04ff08fd08fc08fe18fe18e818e035d009c001",
+   "date": "2026-12-14",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2023-24 Bowman U Chrome Paige Bueckers",
+    "issue": "90",
+    "grade": "10",
+    "cert": "3499850"
+   }
+  },
+  "SGC-3499850-2.jpg": {
+   "fp": "3025200520052025b611b603b643b6c7f7c6fb46fb46f826f006b006d80ec012",
+   "date": "2026-12-14",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2023-24 Bowman U Chrome Paige Bueckers",
+    "issue": "90",
+    "grade": "10",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

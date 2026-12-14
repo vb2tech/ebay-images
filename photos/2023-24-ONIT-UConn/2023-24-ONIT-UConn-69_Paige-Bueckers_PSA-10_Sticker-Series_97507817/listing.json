@@ -1,0 +1,79 @@
+{
+ "sku": "PSA-97507817",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-13-bueckers-10b",
+ "item": {
+  "sport": "Basketball",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "player": "Paige Bueckers",
+  "team": [
+   "UConn Huskies"
+  ],
+  "autographed": false,
+  "manufacturer": "ONIT Athlete",
+  "series": "2023-24 ONIT UConn",
+  "set": "2023-24 ONIT UConn Women's Basketball",
+  "season": "2023-24",
+  "year": "2024",
+  "issue": "69",
+  "parallel": "Holo",
+  "features": [
+   "Insert",
+   "Sticker",
+   "Hologram"
+  ],
+  "grader": "PSA",
+  "grade": "10",
+  "cert": "97507817",
+  "variant_tag": "Sticker-Series",
+  "key_notes": [
+   "Sticker Series (holo)",
+   "College card from her UConn Huskies career; 2025 WNBA No. 1 overall pick, Dallas Wings"
+  ]
+ },
+ "listing": {
+  "title": "2023-24 ONIT UConn #69 Paige Bueckers Sticker Series PSA 10 Gem MT Dallas Wings"
+ },
+ "photos": [
+  "PSA-97507817-1.jpg",
+  "PSA-97507817-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-14",
+   "event": "ingested",
+   "lot": "lot-2026-12-13-bueckers-10b"
+  }
+ ],
+ "photo_checks": {
+  "PSA-97507817-1.jpg": {
+   "fp": "b007f81aa0fab026b166b567f586f4a6f826f826580c584d580d5034401cc00c",
+   "date": "2026-12-14",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2023-24 ONIT UConn Paige Bueckers",
+    "issue": "69",
+    "grade": "10",
+    "cert": "97507817"
+   }
+  },
+  "PSA-97507817-2.jpg": {
+   "fp": "3026701280f6b076b067b066b626f626fd26f0ac784c784d580d5014403cc004",
+   "date": "2026-12-14",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2023-24 ONIT UConn Paige Bueckers",
+    "issue": "69",
+    "grade": "10",
+    "cert": "97507817"
+   }
+  }
+ }
+}

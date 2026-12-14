@@ -1,0 +1,77 @@
+{
+ "sku": "PSA-110439281",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-13-bueckers-10b",
+ "item": {
+  "sport": "Basketball",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "player": "Paige Bueckers",
+  "team": [
+   "UConn Huskies"
+  ],
+  "autographed": false,
+  "manufacturer": "Panini",
+  "series": "2024 Prizm Draft Picks",
+  "set": "2024 Panini Prizm Draft Picks",
+  "season": "2024",
+  "year": "2024",
+  "issue": "2",
+  "parallel": "[Base]",
+  "features": [
+   "Base Set"
+  ],
+  "grader": "PSA",
+  "grade": "10",
+  "cert": "110439281",
+  "variant_tag": "Rated-Prospect",
+  "key_notes": [
+   "Rated Prospect design",
+   "College card from her UConn Huskies career; 2025 WNBA No. 1 overall pick, Dallas Wings"
+  ]
+ },
+ "listing": {
+  "title": "2024 Panini Prizm Draft Picks #2 Paige Bueckers Rated Prospect PSA 10 Gem MT"
+ },
+ "photos": [
+  "PSA-110439281-1.jpg",
+  "PSA-110439281-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-14",
+   "event": "ingested",
+   "lot": "lot-2026-12-13-bueckers-10b"
+  }
+ ],
+ "photo_checks": {
+  "PSA-110439281-1.jpg": {
+   "fp": "b837b036a01ab026b036b836b8f7bc87fc87faa7f826fa26f826f806d006d80e",
+   "date": "2026-12-14",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2024 Prizm Draft Picks Paige Bueckers Rated Prospect",
+    "issue": "2",
+    "grade": "10",
+    "cert": "110439281"
+   }
+  },
+  "PSA-110439281-2.jpg": {
+   "fp": "18735872565a58325c22592259725973599379a3f9237c237c237d036817600f",
+   "date": "2026-12-14",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2024 Prizm Draft Picks Paige Bueckers Rated Prospect",
+    "issue": "2",
+    "grade": "10",
+    "cert": "110439281"
+   }
+  }
+ }
+}
