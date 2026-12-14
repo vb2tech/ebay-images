@@ -17,7 +17,7 @@ photos/<Series>/<Series>-<issue>_<Grader>-<grade>[_<Variant>]_<cert>/<SKU>-<n>.j
 This repo also holds the tools that turn these photos into eBay bulk uploads: see [CLAUDE.md](CLAUDE.md).
 Each book folder gets a `listing.json` (item details, price, upload status). Field requirements per eBay template: [docs/templates/](docs/templates/).
 
-## Books (158)
+## Books (161)
 
 | Series | Issue | Grade | Cert | Status | Folder |
 |---|---|---|---|---|---|
@@ -75,7 +75,10 @@ Each book folder gets a `listing.json` (item details, price, upload status). Fie
 | 2023-24 ONIT UConn | 69 | SGC 9 | 0920806 | new | [2023-24-ONIT-UConn-69_Paige-Bueckers_SGC-9_Holo-Sticker_0920806](photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-69_Paige-Bueckers_SGC-9_Holo-Sticker_0920806/) |
 | 2023-24 ONIT UConn | 69 | SGC 9.5 | 1449072 | new | [2023-24-ONIT-UConn-69_Paige-Bueckers_SGC-9.5_Holo-Sticker_1449072](photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-69_Paige-Bueckers_SGC-9.5_Holo-Sticker_1449072/) |
 | 2023-24 ONIT UConn | 72 | SGC 8 | 9081472 | new | [2023-24-ONIT-UConn-72_Paige-Bueckers_SGC-8_Blackout_9081472](photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-72_Paige-Bueckers_SGC-8_Blackout_9081472/) |
+| 2024 Panini NIL UConn | NNO | SGC 7 | 3962636 | new | [2024-Panini-NIL-UConn-NNO_Paige-Bueckers_SGC-7_Blue-Jersey_3962636](photos/2024-Panini-NIL-UConn/2024-Panini-NIL-UConn-NNO_Paige-Bueckers_SGC-7_Blue-Jersey_3962636/) |
+| 2024 Panini NIL UConn | NNO | SGC 9 | 7399620 | new | [2024-Panini-NIL-UConn-NNO_Paige-Bueckers_SGC-9_Blue-Jersey_7399620](photos/2024-Panini-NIL-UConn/2024-Panini-NIL-UConn-NNO_Paige-Bueckers_SGC-9_Blue-Jersey_7399620/) |
 | 2024 Panini NIL UConn | NNO | SGC 9.5 | 0950973 | new | [2024-Panini-NIL-UConn-NNO_Paige-Bueckers_SGC-9.5_White-Jersey_0950973](photos/2024-Panini-NIL-UConn/2024-Panini-NIL-UConn-NNO_Paige-Bueckers_SGC-9.5_White-Jersey_0950973/) |
+| 2024 Panini NIL UConn | NNO | SGC 9.5 | 1624873 | new | [2024-Panini-NIL-UConn-NNO_Paige-Bueckers_SGC-9.5_White-Jersey_1624873](photos/2024-Panini-NIL-UConn/2024-Panini-NIL-UConn-NNO_Paige-Bueckers_SGC-9.5_White-Jersey_1624873/) |
 | 2024 Prizm Draft Picks | 2 | PSA 10 | 110439281 | new | [2024-Prizm-Draft-Picks-2_Paige-Bueckers_PSA-10_Rated-Prospect_110439281](photos/2024-Prizm-Draft-Picks/2024-Prizm-Draft-Picks-2_Paige-Bueckers_PSA-10_Rated-Prospect_110439281/) |
 | Action Comics | 684 | CGC 8.5 | 4402566012 | uploaded | [Action-Comics-684_CGC-8.5_4402566012](photos/Action-Comics/Action-Comics-684_CGC-8.5_4402566012/) |
 | Alpha Flight | 11 | CGC 8.5 | 4395366015 | uploaded | [Alpha-Flight-11_CGC-8.5_4395366015](photos/Alpha-Flight/Alpha-Flight-11_CGC-8.5_4395366015/) |
