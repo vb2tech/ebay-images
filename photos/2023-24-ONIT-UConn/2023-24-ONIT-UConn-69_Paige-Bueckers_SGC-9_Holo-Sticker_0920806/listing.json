@@ -1,0 +1,79 @@
+{
+ "sku": "SGC-0920806",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-13-bueckers-10",
+ "item": {
+  "sport": "Basketball",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "manufacturer": "ONIT Athlete",
+  "series": "2023-24 ONIT UConn",
+  "set": "2023-24 ONIT UConn Women's Basketball",
+  "player": "Paige Bueckers",
+  "team": [
+   "UConn Huskies"
+  ],
+  "season": "2023-24",
+  "grader": "SGC",
+  "autographed": false,
+  "issue": "69",
+  "parallel": "Holo",
+  "features": [
+   "Insert",
+   "Sticker",
+   "Hologram"
+  ],
+  "grade": "9",
+  "cert": "0920806",
+  "year": "2024",
+  "key_notes": [
+   "Holo Sticker Series",
+   "College (NIL) card from her UConn Huskies career; 2025 WNBA No. 1 overall pick, Dallas Wings"
+  ],
+  "variant_tag": "Holo-Sticker"
+ },
+ "listing": {
+  "title": "2023-24 ONIT UConn #69 Paige Bueckers Holo Sticker Series SGC 9 MT Dallas Wings"
+ },
+ "photos": [
+  "SGC-0920806-1.jpg",
+  "SGC-0920806-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-14",
+   "event": "ingested",
+   "lot": "lot-2026-12-13-bueckers-10"
+  }
+ ],
+ "photo_checks": {
+  "SGC-0920806-1.jpg": {
+   "fp": "186398658015b0a5b355bd45f9c5fc86fc26fc04f8247e047804500d480dc016",
+   "date": "2026-12-14",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2023-24 ONIT UConn Paige Bueckers",
+    "issue": "69",
+    "grade": "9",
+    "cert": "0920806"
+   }
+  },
+  "SGC-0920806-2.jpg": {
+   "fp": "5833434b58325052594a5c727c92fe86fcc6fe06f806f806f806a40ee00ad003",
+   "date": "2026-12-14",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2023-24 ONIT UConn Paige Bueckers",
+    "issue": "69",
+    "grade": "9",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

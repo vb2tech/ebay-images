@@ -1,0 +1,78 @@
+{
+ "sku": "SGC-9306178",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-13-bueckers-10",
+ "item": {
+  "sport": "Basketball",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "manufacturer": "ONIT Athlete",
+  "series": "2023-24 ONIT UConn",
+  "set": "2023-24 ONIT UConn Women's Basketball",
+  "player": "Paige Bueckers",
+  "team": [
+   "UConn Huskies"
+  ],
+  "season": "2023-24",
+  "grader": "SGC",
+  "autographed": false,
+  "issue": "52",
+  "parallel": "Holo Pink",
+  "features": [
+   "Parallel/Variety",
+   "Hologram"
+  ],
+  "grade": "9",
+  "cert": "9306178",
+  "year": "2024",
+  "key_notes": [
+   "Holo Pink parallel",
+   "College (NIL) card from her UConn Huskies career; 2025 WNBA No. 1 overall pick, Dallas Wings"
+  ],
+  "variant_tag": "Holo-Pink"
+ },
+ "listing": {
+  "title": "2023-24 ONIT UConn #52 Paige Bueckers Holo Pink SGC 9 MT Dallas Wings"
+ },
+ "photos": [
+  "SGC-9306178-1.jpg",
+  "SGC-9306178-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-14",
+   "event": "ingested",
+   "lot": "lot-2026-12-13-bueckers-10"
+  }
+ ],
+ "photo_checks": {
+  "SGC-9306178-1.jpg": {
+   "fp": "b8a3b8278117b065b995b915ba75fa467a067a06f8267e0478045824480ce016",
+   "date": "2026-12-14",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2023-24 ONIT UConn Paige Bueckers",
+    "issue": "52",
+    "grade": "9",
+    "cert": "9306178"
+   }
+  },
+  "SGC-9306178-2.jpg": {
+   "fp": "0093586750cf522734277c97790579c57c85fa85f80df80df80dd80d601dc00e",
+   "date": "2026-12-14",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2023-24 ONIT UConn Paige Bueckers",
+    "issue": "52",
+    "grade": "9",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

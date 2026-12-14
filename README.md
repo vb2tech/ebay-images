@@ -17,7 +17,7 @@ photos/<Series>/<Series>-<issue>_<Grader>-<grade>[_<Variant>]_<cert>/<SKU>-<n>.j
 This repo also holds the tools that turn these photos into eBay bulk uploads: see [CLAUDE.md](CLAUDE.md).
 Each book folder gets a `listing.json` (item details, price, upload status). Field requirements per eBay template: [docs/templates/](docs/templates/).
 
-## Books (138)
+## Books (148)
 
 | Series | Issue | Grade | Cert | Status | Folder |
 |---|---|---|---|---|---|
@@ -57,6 +57,16 @@ Each book folder gets a `listing.json` (item details, price, upload status). Fie
 | 2018 Rittenhouse WNBA | 78 | PSA 10 | 83935705 | uploaded | [2018-Rittenhouse-WNBA-78_Kia-Nurse_PSA-10_83935705](photos/2018-Rittenhouse-WNBA/2018-Rittenhouse-WNBA-78_Kia-Nurse_PSA-10_83935705/) |
 | 2018 Rittenhouse WNBA | 78 | MNT 9 | 0000012022 | uploaded | [2018-Rittenhouse-WNBA-78_Kia-Nurse_MNT-9_0000012022](photos/2018-Rittenhouse-WNBA/2018-Rittenhouse-WNBA-78_Kia-Nurse_MNT-9_0000012022/) |
 | 2018 Rittenhouse WNBA | 96 | PSA 10 | 88464797 | uploaded | [2018-Rittenhouse-WNBA-96_Jordin-Canada_PSA-10_88464797](photos/2018-Rittenhouse-WNBA/2018-Rittenhouse-WNBA-96_Jordin-Canada_PSA-10_88464797/) |
+| 2023-24 ONIT UConn | 42 | SGC 8.5 | 8092015 | new | [2023-24-ONIT-UConn-42_Paige-Bueckers_SGC-8.5_Holo-Silver_8092015](photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-42_Paige-Bueckers_SGC-8.5_Holo-Silver_8092015/) |
+| 2023-24 ONIT UConn | 42 | SGC 9 | 1090421 | new | [2023-24-ONIT-UConn-42_Paige-Bueckers_SGC-9_Holo-Silver_1090421](photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-42_Paige-Bueckers_SGC-9_Holo-Silver_1090421/) |
+| 2023-24 ONIT UConn | 47 | SGC 9.5 | 3899608 | new | [2023-24-ONIT-UConn-47_Paige-Bueckers_SGC-9.5_Holo-Gold_3899608](photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-47_Paige-Bueckers_SGC-9.5_Holo-Gold_3899608/) |
+| 2023-24 ONIT UConn | 52 | SGC 9 | 5800358 | new | [2023-24-ONIT-UConn-52_Paige-Bueckers_SGC-9_Holo-Pink_5800358](photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-52_Paige-Bueckers_SGC-9_Holo-Pink_5800358/) |
+| 2023-24 ONIT UConn | 52 | SGC 9 | 9306178 | new | [2023-24-ONIT-UConn-52_Paige-Bueckers_SGC-9_Holo-Pink_9306178](photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-52_Paige-Bueckers_SGC-9_Holo-Pink_9306178/) |
+| 2023-24 ONIT UConn | 62 | SGC 9.5 | 9601736 | new | [2023-24-ONIT-UConn-62_Paige-Bueckers_SGC-9.5_College-Colors-Holo_9601736](photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-62_Paige-Bueckers_SGC-9.5_College-Colors-Holo_9601736/) |
+| 2023-24 ONIT UConn | 69 | SGC 9 | 0920806 | new | [2023-24-ONIT-UConn-69_Paige-Bueckers_SGC-9_Holo-Sticker_0920806](photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-69_Paige-Bueckers_SGC-9_Holo-Sticker_0920806/) |
+| 2023-24 ONIT UConn | 69 | SGC 9.5 | 1449072 | new | [2023-24-ONIT-UConn-69_Paige-Bueckers_SGC-9.5_Holo-Sticker_1449072](photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-69_Paige-Bueckers_SGC-9.5_Holo-Sticker_1449072/) |
+| 2023-24 ONIT UConn | 72 | SGC 8 | 9081472 | new | [2023-24-ONIT-UConn-72_Paige-Bueckers_SGC-8_Blackout_9081472](photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-72_Paige-Bueckers_SGC-8_Blackout_9081472/) |
+| 2024 Panini NIL UConn | NNO | SGC 9.5 | 0950973 | new | [2024-Panini-NIL-UConn-NNO_Paige-Bueckers_SGC-9.5_White-Jersey_0950973](photos/2024-Panini-NIL-UConn/2024-Panini-NIL-UConn-NNO_Paige-Bueckers_SGC-9.5_White-Jersey_0950973/) |
 | Action Comics | 684 | CGC 8.5 | 4402566012 | uploaded | [Action-Comics-684_CGC-8.5_4402566012](photos/Action-Comics/Action-Comics-684_CGC-8.5_4402566012/) |
 | Alpha Flight | 11 | CGC 8.5 | 4395366015 | uploaded | [Alpha-Flight-11_CGC-8.5_4395366015](photos/Alpha-Flight/Alpha-Flight-11_CGC-8.5_4395366015/) |
 | Avengers | 221 | CGC 4.0 | (unreadable) | hold | [Avengers-221_CGC-4.0_Newsstand_AVENGERS221-4.0](photos/Avengers/Avengers-221_CGC-4.0_Newsstand_AVENGERS221-4.0/) |

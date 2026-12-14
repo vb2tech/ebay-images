@@ -1,0 +1,77 @@
+{
+ "sku": "SGC-0950973",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-13-bueckers-10",
+ "item": {
+  "sport": "Basketball",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "manufacturer": "Panini",
+  "series": "2024 Panini NIL UConn",
+  "set": "2024 Panini NIL University of Connecticut",
+  "player": "Paige Bueckers",
+  "team": [
+   "UConn Huskies"
+  ],
+  "season": "2024",
+  "year": "2024",
+  "grader": "SGC",
+  "grade": "9.5",
+  "cert": "0950973",
+  "issue": "NNO",
+  "parallel": "[Base]",
+  "features": [
+   "Base Set"
+  ],
+  "autographed": false,
+  "variant_tag": "White-Jersey",
+  "key_notes": [
+   "White Jersey variation; card is unnumbered (NNO)",
+   "College (NIL) card from her UConn Huskies career; 2025 WNBA No. 1 overall pick, Dallas Wings"
+  ]
+ },
+ "listing": {
+  "title": "2024 Panini NIL UConn Paige Bueckers White Jersey SGC 9.5 MT+ Dallas Wings"
+ },
+ "photos": [
+  "SGC-0950973-1.jpg",
+  "SGC-0950973-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-14",
+   "event": "ingested",
+   "lot": "lot-2026-12-13-bueckers-10"
+  }
+ ],
+ "photo_checks": {
+  "SGC-0950973-1.jpg": {
+   "fp": "700f600f612f718f740b7a4fb64ff64df64df38df80dfa0df00dda0cc034900e",
+   "date": "2026-12-14",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2024 Panini NIL UConn Paige Bueckers White Jersey",
+    "issue": "NNO",
+    "grade": "9.5",
+    "cert": "0950973"
+   }
+  },
+  "SGC-0950973-2.jpg": {
+   "fp": "306bb067829fa065b985b94dbda5bc26f266fa46f846f826f824d824580e4012",
+   "date": "2026-12-14",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2024 Panini NIL UConn Paige Bueckers White Jersey",
+    "issue": "NNO",
+    "grade": "9.5",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}
