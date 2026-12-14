@@ -66,26 +66,26 @@
  ],
  "photo_checks": {
   "SGC-5800358-1.jpg": {
-   "fp": "00f3d8275827116f3027791778677a457a0dfa0df84dfe0d780df80d480ce014",
+   "fp": "8006899aec07e1a2e5bae23ea71ae612e622e6c2e112e848d086fc12f414c00c",
    "date": "2026-12-14",
    "method": "label-read",
    "result": "match",
    "reason": "",
    "label": {
-    "title": "2023-24 ONIT UConn Paige Bueckers",
+    "title": "2023-24 ONIT UConn",
     "issue": "52",
     "grade": "9",
     "cert": "5800358"
    }
   },
   "SGC-5800358-2.jpg": {
-   "fp": "58335827415e507670375c877d467946fd46fc46fc86f826f806e826e00e600a",
+   "fp": "841a021a784278c266b0e292a4f2a7b2e436a4f6a4f2f0028104c004c000c310",
    "date": "2026-12-14",
    "method": "label-read",
    "result": "match-no-cert",
    "reason": "cert unreadable; series, issue and grade match",
    "label": {
-    "title": "2023-24 ONIT UConn Paige Bueckers",
+    "title": "2023-24 ONIT UConn",
     "issue": "52",
     "grade": "9",
     "cert": "UNREADABLE"

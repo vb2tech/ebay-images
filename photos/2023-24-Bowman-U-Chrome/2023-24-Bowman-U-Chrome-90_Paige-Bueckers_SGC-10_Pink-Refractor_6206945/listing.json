@@ -67,26 +67,26 @@
  ],
  "photo_checks": {
   "SGC-6206945-1.jpg": {
-   "fp": "706771660096609671d779077a277a06fe06fc06f846f026be06b006b026900e",
+   "fp": "8862a46af08bb98abb08bb18b302af02a44ab68ab092e002c006f610f010c104",
    "date": "2026-12-14",
    "method": "label-read",
    "result": "match",
    "reason": "",
    "label": {
-    "title": "2023-24 Bowman U Chrome Paige Bueckers",
+    "title": "2023-24 Bowman U Chrome",
     "issue": "90",
     "grade": "10",
     "cert": "6206945"
    }
   },
   "SGC-6206945-2.jpg": {
-   "fp": "b067b865a215a0e5b615b305b645f646f706fb04fb0cf02df00df00dd00dc034",
+   "fp": "8808893ae687e782e792e6b2e6b2e6b2edb2ef32f112f390c004c004c004c02c",
    "date": "2026-12-14",
    "method": "label-read",
    "result": "match-no-cert",
    "reason": "cert unreadable; series, issue and grade match",
    "label": {
-    "title": "2023-24 Bowman U Chrome Paige Bueckers",
+    "title": "2023-24 Bowman U Chrome",
     "issue": "90",
     "grade": "10",
     "cert": "UNREADABLE"

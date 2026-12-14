@@ -65,26 +65,26 @@
  ],
  "photo_checks": {
   "PSA-110439281-1.jpg": {
-   "fp": "b837b036a01ab026b036b836b8f7bc87fc87faa7f826fa26f826f806d006d80e",
+   "fp": "c00c9b14c81ec21ec27ee354f8c4f0c4f4e4ecc8e808e004c604ec98e810c000",
    "date": "2026-12-14",
    "method": "label-read",
    "result": "match",
    "reason": "",
    "label": {
-    "title": "2024 Prizm Draft Picks Paige Bueckers Rated Prospect",
+    "title": "2024 Prizm Draft Picks",
     "issue": "2",
     "grade": "10",
     "cert": "110439281"
    }
   },
   "PSA-110439281-2.jpg": {
-   "fp": "18735872565a58325c22592259725973599379a3f9237c237c237d036817600f",
+   "fp": "c11cb110e6e8c30ceb3ee4bee136e696e5cce448e708e238c48cf330f320c004",
    "date": "2026-12-14",
    "method": "label-read",
    "result": "match",
    "reason": "",
    "label": {
-    "title": "2024 Prizm Draft Picks Paige Bueckers Rated Prospect",
+    "title": "2024 Prizm Draft Picks",
     "issue": "2",
     "grade": "10",
     "cert": "110439281"

@@ -66,26 +66,26 @@
  ],
  "photo_checks": {
   "SGC-6730999-1.jpg": {
-   "fp": "b013b01a80fab052b972b8e3f883fe07ff06fd06f84678067a065806480e401e",
+   "fp": "a412a01ee128a078f1c8e688bec2fe02ff02f102f100f020e004f200f204c00c",
    "date": "2026-12-14",
    "method": "label-read",
    "result": "match",
    "reason": "",
    "label": {
-    "title": "2023-24 ONIT UConn Azzi Fudd Icon Series",
+    "title": "2023-24 ONIT UConn",
     "issue": "58",
     "grade": "9.5",
     "cert": "6730999"
    }
   },
   "SGC-6730999-2.jpg": {
-   "fp": "b067b065a0d5a175b945b8c7b8c7fac6fac6fac6fa46f006f024f004d00cc016",
+   "fp": "829aa09ae031e928f170f030b332b3b2b232f332f332f032c006e004e004e014",
    "date": "2026-12-14",
    "method": "label-read",
    "result": "match-no-cert",
    "reason": "cert unreadable; series, issue and grade match",
    "label": {
-    "title": "2023-24 ONIT UConn Azzi Fudd Icon Series",
+    "title": "2023-24 ONIT UConn",
     "issue": "58",
     "grade": "9.5",
     "cert": "UNREADABLE"

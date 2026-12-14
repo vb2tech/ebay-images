@@ -65,26 +65,26 @@
  ],
  "photo_checks": {
   "SGC-0950973-1.jpg": {
-   "fp": "700f600f612f718f740b7a4fb64ff64df64df38df80dfa0df00dda0cc034900e",
+   "fp": "e0a2b072e829ea69f929ed29eb08e308ef08e708e328f028f412fb12f800f004",
    "date": "2026-12-14",
    "method": "label-read",
    "result": "match",
    "reason": "",
    "label": {
-    "title": "2024 Panini NIL UConn Paige Bueckers White Jersey",
+    "title": "2024 Panini NIL UConn",
     "issue": "NNO",
     "grade": "9.5",
     "cert": "0950973"
    }
   },
   "SGC-0950973-2.jpg": {
-   "fp": "306bb067829fa065b985b94dbda5bc26f266fa46f846f826f824d824580e4012",
+   "fp": "903ea41ae8e9e8c8e868ececac08a508a708a708e538f448e002e002e002e002",
    "date": "2026-12-14",
    "method": "label-read",
    "result": "match-no-cert",
    "reason": "cert unreadable; series, issue and grade match",
    "label": {
-    "title": "2024 Panini NIL UConn Paige Bueckers White Jersey",
+    "title": "2024 Panini NIL UConn",
     "issue": "NNO",
     "grade": "9.5",
     "cert": "UNREADABLE"

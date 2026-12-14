@@ -65,26 +65,26 @@
  ],
  "photo_checks": {
   "SGC-1624873-1.jpg": {
-   "fp": "20132003205b32233300bd24b322b223f623f203f8c3fa17ba07b807b006900e",
+   "fp": "841220126e295a6859285508c20ac60a4e0a4e1a624a605068046624e024c014",
    "date": "2026-12-14",
    "method": "label-read",
    "result": "match",
    "reason": "",
    "label": {
-    "title": "2024 Panini NIL UConn Paige Bueckers",
+    "title": "2024 Panini NIL UConn",
     "issue": "NNO",
     "grade": "9.5",
     "cert": "1624873"
    }
   },
   "SGC-1624873-2.jpg": {
-   "fp": "2005600963297cc574d574d174d17531773157315161d823d81bf803a423a003",
+   "fp": "8002871268eb68eae82ad9e8e948e95a6f0a6f1a6b2a28b2a004e004e004d814",
    "date": "2026-12-14",
    "method": "label-read",
    "result": "match-no-cert",
    "reason": "cert unreadable; series, issue and grade match",
    "label": {
-    "title": "2024 Panini NIL UConn Paige Bueckers",
+    "title": "2024 Panini NIL UConn",
     "issue": "NNO",
     "grade": "9.5",
     "cert": "UNREADABLE"
