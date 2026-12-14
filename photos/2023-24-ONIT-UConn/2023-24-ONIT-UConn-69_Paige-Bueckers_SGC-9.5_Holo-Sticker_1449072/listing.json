@@ -39,13 +39,23 @@
   "SGC-1449072-1.jpg",
   "SGC-1449072-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 75.99,
+  "confidence": "low",
+  "basis": "No 90-day sale; live SGC 9.5 same card ask $75; PSA 10 sold $135 (2026-05)",
+  "proposed_at": "2026-12-14"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-14",
    "event": "ingested",
    "lot": "lot-2026-12-13-bueckers-10"
+  },
+  {
+   "date": "2026-12-14",
+   "event": "price_proposed",
+   "price": 75.99
   }
  ],
  "photo_checks": {

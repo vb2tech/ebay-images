@@ -37,13 +37,23 @@
   "SGC-7399620-1.jpg",
   "SGC-7399620-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 29.99,
+  "confidence": "low",
+  "basis": "No graded 90-day sale; PSA 10 Navy Jersey sold $45 (2026-04); raw $3.50",
+  "proposed_at": "2026-12-14"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-14",
    "event": "ingested",
    "lot": "lot-2026-12-13-bueckers-3c"
+  },
+  {
+   "date": "2026-12-14",
+   "event": "price_proposed",
+   "price": 29.99
   }
  ],
  "photo_checks": {

@@ -38,13 +38,23 @@
   "SGC-6730999-1.jpg",
   "SGC-6730999-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 24.99,
+  "confidence": "low",
+  "basis": "No graded comps; Fudd Icon Holo raw sold $5-11 (2026-06)",
+  "proposed_at": "2026-12-14"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-14",
    "event": "ingested",
    "lot": "lot-2026-12-13-bueckers-10b"
+  },
+  {
+   "date": "2026-12-14",
+   "event": "price_proposed",
+   "price": 24.99
   }
  ],
  "photo_checks": {

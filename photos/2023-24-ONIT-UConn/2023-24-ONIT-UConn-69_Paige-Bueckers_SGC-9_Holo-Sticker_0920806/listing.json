@@ -39,13 +39,23 @@
   "SGC-0920806-1.jpg",
   "SGC-0920806-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 49.99,
+  "confidence": "low",
+  "basis": "130point 2026-12-13: no SGC 9 sale; PSA 9 #69 Sticker Holo sold $38 (BO, 2026-10-24); live PSA 9 ask $59.99",
+  "proposed_at": "2026-12-14"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-14",
    "event": "ingested",
    "lot": "lot-2026-12-13-bueckers-10"
+  },
+  {
+   "date": "2026-12-14",
+   "event": "price_proposed",
+   "price": 49.99
   }
  ],
  "photo_checks": {

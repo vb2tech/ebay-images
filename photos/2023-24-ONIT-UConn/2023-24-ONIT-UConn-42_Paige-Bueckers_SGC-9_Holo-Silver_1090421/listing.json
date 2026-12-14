@@ -38,13 +38,23 @@
   "SGC-1090421-1.jpg",
   "SGC-1090421-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 29.99,
+  "confidence": "low",
+  "basis": "PSA 9 #42 sold $16.50 (2026-10-04); raw Silver asks $30-33",
+  "proposed_at": "2026-12-14"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-14",
    "event": "ingested",
    "lot": "lot-2026-12-13-bueckers-10"
+  },
+  {
+   "date": "2026-12-14",
+   "event": "price_proposed",
+   "price": 29.99
   }
  ],
  "photo_checks": {

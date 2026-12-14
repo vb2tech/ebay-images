@@ -39,13 +39,23 @@
   "PSA-97507816-1.jpg",
   "PSA-97507816-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 159.99,
+  "confidence": "low",
+  "basis": "No 90-day sale (last PSA 10 $135, 2026-05); live PSA 10 ask $159.99",
+  "proposed_at": "2026-12-14"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-14",
    "event": "ingested",
    "lot": "lot-2026-12-13-bueckers-10b"
+  },
+  {
+   "date": "2026-12-14",
+   "event": "price_proposed",
+   "price": 159.99
   }
  ],
  "photo_checks": {

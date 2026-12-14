@@ -38,13 +38,23 @@
   "SGC-9306178-1.jpg",
   "SGC-9306178-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 44.99,
+  "confidence": "low",
+  "basis": "No graded 90-day sale; live PSA 9 #52 ask $49.95; raw sold $49.99 (2026-04)",
+  "proposed_at": "2026-12-14"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-14",
    "event": "ingested",
    "lot": "lot-2026-12-13-bueckers-10"
+  },
+  {
+   "date": "2026-12-14",
+   "event": "price_proposed",
+   "price": 44.99
   }
  ],
  "photo_checks": {
