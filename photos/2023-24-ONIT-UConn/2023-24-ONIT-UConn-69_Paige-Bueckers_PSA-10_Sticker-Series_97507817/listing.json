@@ -1,7 +1,7 @@
 {
  "sku": "PSA-97507817",
  "template": "cards-261328",
- "status": "priced",
+ "status": "exported",
  "lot": "lot-2026-12-13-bueckers-10b",
  "item": {
   "sport": "Basketball",
@@ -63,6 +63,12 @@
    "date": "2026-12-14",
    "event": "price_approved",
    "price": 199.99
+  },
+  {
+   "date": "2026-12-14",
+   "event": "exported",
+   "batch": "2026-12-13_cards-261328_bueckers23",
+   "action": "Add"
   }
  ],
  "photo_checks": {

@@ -1,0 +1,151 @@
+{
+ "batch": "2026-12-13_cards-261328_bueckers23",
+ "group": "cards-261328",
+ "action": "Add",
+ "file": "uploads/2026-12-13_cards-261328_bueckers23/2026-12-13_cards-261328_bueckers23.xlsx",
+ "validated_xlsx": "uploads/2026-12-13_cards-261328_bueckers23/2026-12-13_cards-261328_bueckers23.xlsx",
+ "verdict": "PASS WITH WARNINGS",
+ "plain_csv": "uploads/2026-12-13_cards-261328_bueckers23/2026-12-13_cards-261328_bueckers23.csv",
+ "items": [
+  {
+   "sku": "SGC-2231534",
+   "title": "2023-24 Bowman U Chrome #90 Paige Bueckers 1st Bowman SGC 10 Gem Dallas Wings",
+   "price": 79.99,
+   "folder": "photos/2023-24-Bowman-U-Chrome/2023-24-Bowman-U-Chrome-90_Paige-Bueckers_SGC-10_2231534"
+  },
+  {
+   "sku": "SGC-3499850",
+   "title": "2023-24 Bowman U Chrome #90 Paige Bueckers 1st Bowman SGC 10 Gem Dallas Wings",
+   "price": 79.99,
+   "folder": "photos/2023-24-Bowman-U-Chrome/2023-24-Bowman-U-Chrome-90_Paige-Bueckers_SGC-10_3499850"
+  },
+  {
+   "sku": "SGC-6206945",
+   "title": "2023-24 Bowman U Chrome #90 Paige Bueckers Pink Refractor 1st Bowman SGC 10 Gem",
+   "price": 89.99,
+   "folder": "photos/2023-24-Bowman-U-Chrome/2023-24-Bowman-U-Chrome-90_Paige-Bueckers_SGC-10_Pink-Refractor_6206945"
+  },
+  {
+   "sku": "PSA-97507822",
+   "title": "2023-24 ONIT UConn #25 Paige Bueckers Icon Series PSA 10 Gem Mint Dallas Wings",
+   "price": 159.99,
+   "folder": "photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-25_Paige-Bueckers_PSA-10_Icon-Series_97507822"
+  },
+  {
+   "sku": "SGC-8092015",
+   "title": "2023-24 ONIT UConn #42 Paige Bueckers Holo Silver SGC 8.5 NM-MT+ Dallas Wings",
+   "price": 24.99,
+   "folder": "photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-42_Paige-Bueckers_SGC-8.5_Holo-Silver_8092015"
+  },
+  {
+   "sku": "SGC-1090421",
+   "title": "2023-24 ONIT UConn #42 Paige Bueckers Holo Silver SGC 9 MT Dallas Wings",
+   "price": 29.99,
+   "folder": "photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-42_Paige-Bueckers_SGC-9_Holo-Silver_1090421"
+  },
+  {
+   "sku": "SGC-3899608",
+   "title": "2023-24 ONIT UConn #47 Paige Bueckers Holo Gold SGC 9.5 MT+ Dallas Wings",
+   "price": 199.99,
+   "folder": "photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-47_Paige-Bueckers_SGC-9.5_Holo-Gold_3899608"
+  },
+  {
+   "sku": "SGC-5800358",
+   "title": "2023-24 ONIT UConn #52 Paige Bueckers Holo Pink SGC 9 MT Dallas Wings",
+   "price": 59.99,
+   "folder": "photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-52_Paige-Bueckers_SGC-9_Holo-Pink_5800358"
+  },
+  {
+   "sku": "SGC-9306178",
+   "title": "2023-24 ONIT UConn #52 Paige Bueckers Holo Pink SGC 9 MT Dallas Wings",
+   "price": 44.99,
+   "folder": "photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-52_Paige-Bueckers_SGC-9_Holo-Pink_9306178"
+  },
+  {
+   "sku": "SGC-2346748",
+   "title": "2023-24 ONIT UConn #55 Paige Bueckers Icon Series Holo SGC 10 Gem Dallas Wings",
+   "price": 179.99,
+   "folder": "photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-55_Paige-Bueckers_SGC-10_Icon-Series-Holo_2346748"
+  },
+  {
+   "sku": "SGC-6730999",
+   "title": "2023-24 ONIT UConn #58 Azzi Fudd Icon Series Holo SGC 9.5 MT+ Dallas Wings",
+   "price": 39.99,
+   "folder": "photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-58_Azzi-Fudd_SGC-9.5_Icon-Series-Holo_6730999"
+  },
+  {
+   "sku": "SGC-9601736",
+   "title": "2023-24 ONIT UConn #62 Paige Bueckers College Colors Holo SGC 9.5 MT+ Wings",
+   "price": 59.99,
+   "folder": "photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-62_Paige-Bueckers_SGC-9.5_College-Colors-Holo_9601736"
+  },
+  {
+   "sku": "PSA-97507816",
+   "title": "2023-24 ONIT UConn #69 Paige Bueckers Sticker Series PSA 10 Gem MT Dallas Wings",
+   "price": 179.99,
+   "folder": "photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-69_Paige-Bueckers_PSA-10_Sticker-Series_97507816"
+  },
+  {
+   "sku": "PSA-97507817",
+   "title": "2023-24 ONIT UConn #69 Paige Bueckers Sticker Series PSA 10 Gem MT Dallas Wings",
+   "price": 199.99,
+   "folder": "photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-69_Paige-Bueckers_PSA-10_Sticker-Series_97507817"
+  },
+  {
+   "sku": "SGC-1449072",
+   "title": "2023-24 ONIT UConn #69 Paige Bueckers Holo Sticker Series SGC 9.5 MT+ Wings",
+   "price": 99.99,
+   "folder": "photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-69_Paige-Bueckers_SGC-9.5_Holo-Sticker_1449072"
+  },
+  {
+   "sku": "SGC-0920806",
+   "title": "2023-24 ONIT UConn #69 Paige Bueckers Holo Sticker Series SGC 9 MT Dallas Wings",
+   "price": 49.99,
+   "folder": "photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-69_Paige-Bueckers_SGC-9_Holo-Sticker_0920806"
+  },
+  {
+   "sku": "SGC-9081472",
+   "title": "2023-24 ONIT UConn #72 Paige Bueckers Blackout SGC 8 NM-MT Dallas Wings",
+   "price": 39.99,
+   "folder": "photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-72_Paige-Bueckers_SGC-8_Blackout_9081472"
+  },
+  {
+   "sku": "SGC-5870147",
+   "title": "2023 Leaf Special Release #RS-67 Paige Bueckers Rookie Silver SGC 10 Gem UConn",
+   "price": 59.99,
+   "folder": "photos/2023-Leaf-Special-Release/2023-Leaf-Special-Release-RS-67_Paige-Bueckers_SGC-10_Rookie-Silver_5870147"
+  },
+  {
+   "sku": "SGC-3962636",
+   "title": "2024 Panini NIL UConn Paige Bueckers Blue Jersey SGC 7 NM Dallas Wings",
+   "price": 19.99,
+   "folder": "photos/2024-Panini-NIL-UConn/2024-Panini-NIL-UConn-NNO_Paige-Bueckers_SGC-7_Blue-Jersey_3962636"
+  },
+  {
+   "sku": "SGC-0950973",
+   "title": "2024 Panini NIL UConn Paige Bueckers White Jersey SGC 9.5 MT+ Dallas Wings",
+   "price": 39.99,
+   "folder": "photos/2024-Panini-NIL-UConn/2024-Panini-NIL-UConn-NNO_Paige-Bueckers_SGC-9.5_White-Jersey_0950973"
+  },
+  {
+   "sku": "SGC-1624873",
+   "title": "2024 Panini NIL UConn Paige Bueckers White Jersey SGC 9.5 MT+ Dallas Wings",
+   "price": 39.99,
+   "folder": "photos/2024-Panini-NIL-UConn/2024-Panini-NIL-UConn-NNO_Paige-Bueckers_SGC-9.5_White-Jersey_1624873"
+  },
+  {
+   "sku": "SGC-7399620",
+   "title": "2024 Panini NIL UConn Paige Bueckers Blue Jersey SGC 9 MT Dallas Wings",
+   "price": 29.99,
+   "folder": "photos/2024-Panini-NIL-UConn/2024-Panini-NIL-UConn-NNO_Paige-Bueckers_SGC-9_Blue-Jersey_7399620"
+  },
+  {
+   "sku": "PSA-110439281",
+   "title": "2024 Panini Prizm Draft Picks #2 Paige Bueckers Rated Prospect PSA 10 Gem MT",
+   "price": 49.99,
+   "folder": "photos/2024-Prizm-Draft-Picks/2024-Prizm-Draft-Picks-2_Paige-Bueckers_PSA-10_Rated-Prospect_110439281"
+  }
+ ],
+ "shipping_profile": "(legacy columns)",
+ "schedule_gmt": null
+}
