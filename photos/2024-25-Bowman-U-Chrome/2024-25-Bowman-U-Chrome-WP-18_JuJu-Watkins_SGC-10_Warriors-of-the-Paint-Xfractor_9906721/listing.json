@@ -1,0 +1,81 @@
+{
+ "sku": "SGC-9906721",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-16-wnba-19",
+ "item": {
+  "sport": "Basketball",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "player": "JuJu Watkins",
+  "team": [
+   "USC Trojans"
+  ],
+  "autographed": false,
+  "manufacturer": "Bowman",
+  "series": "2024-25 Bowman U Chrome",
+  "set": "2024-25 Bowman University Chrome",
+  "season": "2024-25",
+  "year": "2025",
+  "issue": "WP-18",
+  "parallel": "Xfractor",
+  "features": [
+   "Insert",
+   "Parallel/Variety",
+   "Refractor"
+  ],
+  "grader": "SGC",
+  "grade": "10",
+  "cert": "9906721",
+  "variant_tag": "Warriors-of-the-Paint-Xfractor",
+  "key_notes": [
+   "Warriors of the Paint insert, Xfractor parallel",
+   "College card from her USC Trojans career"
+  ]
+ },
+ "listing": {
+  "title": "2024-25 Bowman U Chrome WP-18 JuJu Watkins Warriors of the Paint Xfractor SGC 10"
+ },
+ "photos": [
+  "SGC-9906721-1.jpg",
+  "SGC-9906721-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [
+  "back photo: SGC backs carry no cert; paired by card"
+ ],
+ "history": [
+  {
+   "date": "2026-12-17",
+   "event": "ingested",
+   "lot": "lot-2026-12-16-wnba-19"
+  }
+ ],
+ "photo_checks": {
+  "SGC-9906721-1.jpg": {
+   "fp": "0866498b65c968d939196b996b03eeb16ea86b8825782d783bfc365036f03ffc",
+   "date": "2026-12-17",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2024-25 Bowman U Chrome",
+    "issue": "WP-18",
+    "grade": "10",
+    "cert": "9906721"
+   }
+  },
+  "SGC-9906721-2.jpg": {
+   "fp": "8c6aac6afe33e61ab602bcc2b912ba12bd82b8f2b452b452b004b024b0047004",
+   "date": "2026-12-17",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2024-25 Bowman U Chrome",
+    "issue": "WP-18",
+    "grade": "10",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

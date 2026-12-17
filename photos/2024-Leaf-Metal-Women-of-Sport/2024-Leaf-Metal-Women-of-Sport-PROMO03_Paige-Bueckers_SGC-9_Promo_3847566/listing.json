@@ -1,0 +1,79 @@
+{
+ "sku": "SGC-3847566",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-16-wnba-19",
+ "item": {
+  "sport": "Basketball",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "player": "Paige Bueckers",
+  "team": [
+   "UConn Huskies"
+  ],
+  "autographed": false,
+  "manufacturer": "Leaf",
+  "series": "2024 Leaf Metal Women of Sport",
+  "set": "2024 Leaf Metal Women of Sport",
+  "season": "2024",
+  "year": "2024",
+  "issue": "PROMO03",
+  "parallel": "[Base]",
+  "features": [
+   "Promo"
+  ],
+  "grader": "SGC",
+  "grade": "9",
+  "cert": "3847566",
+  "variant_tag": "Promo",
+  "key_notes": [
+   "Promo card (PROMO03)",
+   "College card from her UConn Huskies career; 2025 WNBA No. 1 overall pick, Dallas Wings"
+  ]
+ },
+ "listing": {
+  "title": "2024 Leaf Metal Women of Sport PROMO03 Paige Bueckers Promo SGC 9 MT UConn"
+ },
+ "photos": [
+  "SGC-3847566-1.jpg",
+  "SGC-3847566-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [
+  "back photo: SGC backs carry no cert; paired with this front by photo order"
+ ],
+ "history": [
+  {
+   "date": "2026-12-17",
+   "event": "ingested",
+   "lot": "lot-2026-12-16-wnba-19"
+  }
+ ],
+ "photo_checks": {
+  "SGC-3847566-1.jpg": {
+   "fp": "8022a80b6219b2b9ee1bef43ab02a722a332b532bcc2b8c0b204b404b414ea04",
+   "date": "2026-12-17",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2024 Leaf Metal Women of Sport",
+    "issue": "PROMO03",
+    "grade": "9",
+    "cert": "3847566"
+   }
+  },
+  "SGC-3847566-2.jpg": {
+   "fp": "b91aa80be231f873b233bab3b132b062be82bc42bd4a990898009820b0007004",
+   "date": "2026-12-17",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2024 Leaf Metal Women of Sport",
+    "issue": "PROMO03",
+    "grade": "9",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

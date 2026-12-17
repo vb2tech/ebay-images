@@ -1,0 +1,77 @@
+{
+ "sku": "SGC-9535681",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-16-wnba-19",
+ "item": {
+  "sport": "Basketball",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "player": "Paige Bueckers",
+  "team": [
+   "UConn Huskies"
+  ],
+  "autographed": false,
+  "manufacturer": "Bowman",
+  "series": "2023-24 Bowman U Chrome",
+  "set": "2023-24 Bowman University Chrome",
+  "season": "2023-24",
+  "year": "2024",
+  "issue": "BK-16",
+  "parallel": "[Base]",
+  "features": [
+   "Insert"
+  ],
+  "grader": "SGC",
+  "grade": "9",
+  "cert": "9535681",
+  "variant_tag": "The-Big-Kahuna",
+  "key_notes": [
+   "The Big Kahuna insert",
+   "College card from her UConn Huskies career; 2025 WNBA No. 1 overall pick, Dallas Wings"
+  ]
+ },
+ "listing": {
+  "title": "2023-24 Bowman U Chrome BK-16 Paige Bueckers The Big Kahuna SGC 9 MT UConn"
+ },
+ "photos": [
+  "SGC-9535681-1.jpg",
+  "SGC-9535681-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-17",
+   "event": "ingested",
+   "lot": "lot-2026-12-16-wnba-19"
+  }
+ ],
+ "photo_checks": {
+  "SGC-9535681-1.jpg": {
+   "fp": "80d2a253ea09ee79e03be96aa96aa8cabdcab50abccab41ab0069410f410e004",
+   "date": "2026-12-17",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2023-24 Bowman U Chrome",
+    "issue": "BK-16",
+    "grade": "9",
+    "cert": "9535681"
+   }
+  },
+  "SGC-9535681-2.jpg": {
+   "fp": "943e94b2ece9e0d9b299b549b018b098b298b078b078b048f002f03070006004",
+   "date": "2026-12-17",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2023-24 Bowman U Chrome",
+    "issue": "BK-16",
+    "grade": "9",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

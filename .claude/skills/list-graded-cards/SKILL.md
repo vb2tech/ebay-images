@@ -33,6 +33,8 @@ The seller wants every card photo cut just outside the slab's plastic edge: almo
 5. `slab_crop.py labels <photos...> --out <scratch>` → re-read every label from the cropped photos and `photo_check.py record` them (the crop changes the picture fingerprint). `photo_check.py audit --sku ...` must end `0 problem(s)`.
 6. Make a before/after sheet for the seller, commit the photos and push. Save `edges.json` under `docs/photo-crops/<date>_<lot>_edges.json` (2026-12-12 example: `docs/photo-crops/2026-12-12_wnba-cards_edges.json`).
 - Lessons: eyeball readings ran 10–20 px tight (worst at bottoms and tilted corners). A 12 px margin clipped rims; 30 px plus 15–40 px at the bottom cleared every edge and left about 20–60 px of background.
+- **Lighten and even shadows** (seller asked 2026-12-16): after trimming, run
+  `python3 -I tools/slab_enhance.py --backup <scratch>/pre_enhance <photos...>` (shadow evening on lightness only, strength 0.8, then the centre-white-point brighten). Re-running starts from the backup, so it never compounds. Then re-read labels (step 5); the picture fingerprint changes.
 - Wait about 5 minutes after pushing photos before the seller uploads (GitHub's raw-file cache).
 - eBay keeps its own copy of a live listing's photos: re-cropping doesn't change listings already up (revise them in Seller Hub).
 

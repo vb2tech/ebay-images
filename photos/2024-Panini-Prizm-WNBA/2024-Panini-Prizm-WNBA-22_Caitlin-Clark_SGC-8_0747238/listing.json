@@ -1,0 +1,78 @@
+{
+ "sku": "SGC-0747238",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-16-wnba-19",
+ "item": {
+  "sport": "Basketball",
+  "league": "WNBA",
+  "player": "Caitlin Clark",
+  "team": [
+   "Indiana Fever"
+  ],
+  "autographed": false,
+  "manufacturer": "Panini",
+  "series": "2024 Panini Prizm WNBA",
+  "set": "2024 Panini Prizm WNBA",
+  "season": "2024",
+  "year": "2024",
+  "issue": "22",
+  "parallel": "[Base]",
+  "features": [
+   "Rookie",
+   "Base Set"
+  ],
+  "grader": "SGC",
+  "grade": "8",
+  "cert": "0747238",
+  "variant_tag": null,
+  "key_notes": [
+   "2024 Rookie card",
+   "2024 WNBA No. 1 overall pick, Indiana Fever"
+  ]
+ },
+ "listing": {
+  "title": "2024 Panini Prizm WNBA #22 Caitlin Clark Rookie RC SGC 8 NM-MT Indiana Fever"
+ },
+ "photos": [
+  "SGC-0747238-1.jpg",
+  "SGC-0747238-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-17",
+   "event": "ingested",
+   "lot": "lot-2026-12-16-wnba-19"
+  }
+ ],
+ "photo_checks": {
+  "SGC-0747238-1.jpg": {
+   "fp": "8d0eb803ec23ec29e44fe183a108a5d8bc7aba5abad2985a98029c129c10710c",
+   "date": "2026-12-17",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2024 Panini Prizm WNBA",
+    "issue": "22",
+    "grade": "8",
+    "cert": "0747238"
+   }
+  },
+  "SGC-0747238-2.jpg": {
+   "fp": "824e88c3f609a01be053a103f312f992b898b70ab51ab130f000f020e0006004",
+   "date": "2026-12-17",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2024 Panini Prizm WNBA",
+    "issue": "22",
+    "grade": "8",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

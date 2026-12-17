@@ -1,0 +1,80 @@
+{
+ "sku": "SGC-5966969",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-16-wnba-19",
+ "item": {
+  "sport": "Basketball",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "player": "JuJu Watkins",
+  "team": [
+   "USC Trojans"
+  ],
+  "autographed": false,
+  "manufacturer": "Bowman",
+  "series": "2024-25 Bowman U Chrome",
+  "set": "2024-25 Bowman University Chrome",
+  "season": "2024-25",
+  "year": "2025",
+  "issue": "37",
+  "parallel": "Green Shimmer Refractor",
+  "features": [
+   "Parallel/Variety",
+   "Refractor"
+  ],
+  "grader": "SGC",
+  "grade": "10",
+  "cert": "5966969",
+  "variant_tag": "Green-Shimmer-Refractor",
+  "key_notes": [
+   "Green Shimmer Refractor parallel",
+   "College card from her USC Trojans career"
+  ]
+ },
+ "listing": {
+  "title": "2024-25 Bowman U Chrome #37 JuJu Watkins Green Shimmer Refractor SGC 10 Gem USC"
+ },
+ "photos": [
+  "SGC-5966969-1.jpg",
+  "SGC-5966969-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [
+  "back photo: SGC backs carry no cert; paired by card"
+ ],
+ "history": [
+  {
+   "date": "2026-12-17",
+   "event": "ingested",
+   "lot": "lot-2026-12-16-wnba-19"
+  }
+ ],
+ "photo_checks": {
+  "SGC-5966969-1.jpg": {
+   "fp": "b30e0c6e69a861896cb168a169db794b791b7d2c7f786ff8bffcac30bff0fffc",
+   "date": "2026-12-17",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2024-25 Bowman U Chrome",
+    "issue": "37",
+    "grade": "10",
+    "cert": "5966969"
+   }
+  },
+  "SGC-5966969-2.jpg": {
+   "fp": "8026a266fd39f509f521f4a3b4a2acb2beb2ffb2e792f612c004e020e000d004",
+   "date": "2026-12-17",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2024-25 Bowman U Chrome",
+    "issue": "37",
+    "grade": "10",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

@@ -1,0 +1,80 @@
+{
+ "sku": "SGC-4423935",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-16-wnba-19",
+ "item": {
+  "sport": "Basketball",
+  "league": "WNBA",
+  "player": "Nika Muhl",
+  "team": [
+   "Seattle Storm"
+  ],
+  "autographed": false,
+  "manufacturer": "Panini",
+  "series": "2024 Panini Prizm WNBA",
+  "set": "2024 Panini Prizm WNBA",
+  "season": "2024",
+  "year": "2024",
+  "issue": "146",
+  "parallel": "[Base]",
+  "features": [
+   "Rookie",
+   "Base Set"
+  ],
+  "grader": "SGC",
+  "grade": "8.5",
+  "cert": "4423935",
+  "variant_tag": null,
+  "key_notes": [
+   "2024 Rookie card",
+   "2024 WNBA No. 14 pick, Seattle Storm; UConn Huskies alum"
+  ]
+ },
+ "listing": {
+  "title": "2024 Panini Prizm WNBA #146 Nika Muhl Rookie RC SGC 8.5 NM-MT+ Seattle Storm"
+ },
+ "photos": [
+  "SGC-4423935-1.jpg",
+  "SGC-4423935-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [
+  "back photo: SGC backs carry no cert; paired by card (#146 Muhl)"
+ ],
+ "history": [
+  {
+   "date": "2026-12-17",
+   "event": "ingested",
+   "lot": "lot-2026-12-16-wnba-19"
+  }
+ ],
+ "photo_checks": {
+  "SGC-4423935-1.jpg": {
+   "fp": "ad4e30a6744d648c66ad690f698b498b589958db7cf83ad82ffc7e103ef8fffe",
+   "date": "2026-12-17",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2024 Panini Prizm WNBA",
+    "issue": "146",
+    "grade": "8.5",
+    "cert": "4423935"
+   }
+  },
+  "SGC-4423935-2.jpg": {
+   "fp": "81c0804eae0ba702a292a112a942a272ac32a75aa39af030c054f064dc04dc04",
+   "date": "2026-12-17",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2024 Panini Prizm WNBA",
+    "issue": "146",
+    "grade": "8.5",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

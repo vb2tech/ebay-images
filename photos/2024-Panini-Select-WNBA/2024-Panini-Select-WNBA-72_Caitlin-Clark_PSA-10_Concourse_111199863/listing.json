@@ -1,0 +1,79 @@
+{
+ "sku": "PSA-111199863",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-16-wnba-19",
+ "item": {
+  "sport": "Basketball",
+  "league": "WNBA",
+  "player": "Caitlin Clark",
+  "team": [
+   "Indiana Fever"
+  ],
+  "autographed": false,
+  "manufacturer": "Panini",
+  "series": "2024 Panini Select WNBA",
+  "set": "2024 Panini Select WNBA",
+  "season": "2024",
+  "year": "2024",
+  "issue": "72",
+  "parallel": "[Base]",
+  "features": [
+   "Rookie",
+   "Base Set"
+  ],
+  "grader": "PSA",
+  "grade": "10",
+  "cert": "111199863",
+  "variant_tag": "Concourse",
+  "key_notes": [
+   "2024 Rookie card",
+   "Concourse tier",
+   "2024 WNBA No. 1 overall pick, Indiana Fever"
+  ]
+ },
+ "listing": {
+  "title": "2024 Panini Select WNBA #72 Caitlin Clark Concourse RC PSA 10 Gem Mint Fever"
+ },
+ "photos": [
+  "PSA-111199863-1.jpg",
+  "PSA-111199863-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-17",
+   "event": "ingested",
+   "lot": "lot-2026-12-16-wnba-19"
+  }
+ ],
+ "photo_checks": {
+  "PSA-111199863-1.jpg": {
+   "fp": "8204ac12ec86c896e4d2e446f968b696f968e2b0e2b8e9d8c454ec8cec08c004",
+   "date": "2026-12-17",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2024 Panini Select WNBA",
+    "issue": "72",
+    "grade": "10",
+    "cert": "111199863"
+   }
+  },
+  "PSA-111199863-2.jpg": {
+   "fp": "809ea32cf9b0e920b336e11ce60ad41ece0cea84c00ce468f014e00cf124c00c",
+   "date": "2026-12-17",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2024 Panini Select WNBA",
+    "issue": "72",
+    "grade": "10",
+    "cert": "111199863"
+   }
+  }
+ }
+}

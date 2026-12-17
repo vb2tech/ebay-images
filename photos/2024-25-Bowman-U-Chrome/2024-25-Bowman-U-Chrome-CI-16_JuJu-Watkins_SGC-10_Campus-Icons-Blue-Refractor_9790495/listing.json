@@ -1,0 +1,85 @@
+{
+ "sku": "SGC-9790495",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-16-wnba-19",
+ "item": {
+  "sport": "Basketball",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "player": "JuJu Watkins",
+  "team": [
+   "USC Trojans"
+  ],
+  "autographed": false,
+  "manufacturer": "Bowman",
+  "series": "2024-25 Bowman U Chrome",
+  "set": "2024-25 Bowman University Chrome",
+  "season": "2024-25",
+  "year": "2025",
+  "issue": "CI-16",
+  "parallel": "Blue Refractor",
+  "features": [
+   "Insert",
+   "Parallel/Variety",
+   "Refractor",
+   "Serial Numbered"
+  ],
+  "grader": "SGC",
+  "grade": "10",
+  "cert": "9790495",
+  "variant_tag": "Campus-Icons-Blue-Refractor",
+  "key_notes": [
+   "Campus Icons insert, Blue Refractor",
+   "Serial numbered 108/150",
+   "College card from her USC Trojans career"
+  ],
+  "print_run": "150",
+  "serial": "108/150"
+ },
+ "listing": {
+  "title": "2024-25 Bowman U Chrome CI-16 JuJu Watkins Campus Icons Blue /150 SGC 10 Gem"
+ },
+ "photos": [
+  "SGC-9790495-1.jpg",
+  "SGC-9790495-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [
+  "back photo: SGC backs carry no cert; paired by card"
+ ],
+ "history": [
+  {
+   "date": "2026-12-17",
+   "event": "ingested",
+   "lot": "lot-2026-12-16-wnba-19"
+  }
+ ],
+ "photo_checks": {
+  "SGC-9790495-1.jpg": {
+   "fp": "890e1b2678e54d0d668973c37b29f829b84cad5cbcd0baf83ffc363036f87f7c",
+   "date": "2026-12-17",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2024-25 Bowman U Chrome",
+    "issue": "CI-16",
+    "grade": "10",
+    "cert": "9790495"
+   }
+  },
+  "SGC-9790495-2.jpg": {
+   "fp": "91229826e4a9e699e43be632eb52e312e0d2e072e632e4b0e004e040e001d019",
+   "date": "2026-12-17",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2024-25 Bowman U Chrome",
+    "issue": "CI-16",
+    "grade": "10",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

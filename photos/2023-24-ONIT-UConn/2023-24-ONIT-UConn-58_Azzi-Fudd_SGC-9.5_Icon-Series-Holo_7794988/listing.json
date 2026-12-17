@@ -1,0 +1,78 @@
+{
+ "sku": "SGC-7794988",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-16-wnba-19",
+ "item": {
+  "sport": "Basketball",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "player": "Azzi Fudd",
+  "team": [
+   "UConn Huskies"
+  ],
+  "autographed": false,
+  "manufacturer": "ONIT Athlete",
+  "series": "2023-24 ONIT UConn",
+  "set": "2023-24 ONIT UConn Women's Basketball",
+  "season": "2023-24",
+  "year": "2024",
+  "issue": "58",
+  "parallel": "Holo",
+  "features": [
+   "Insert",
+   "Hologram"
+  ],
+  "grader": "SGC",
+  "grade": "9.5",
+  "cert": "7794988",
+  "variant_tag": "Icon-Series-Holo",
+  "key_notes": [
+   "Icon Series holo insert",
+   "College card from her UConn Huskies career; 2026 WNBA No. 1 overall pick, Dallas Wings"
+  ]
+ },
+ "listing": {
+  "title": "2023-24 ONIT UConn #58 Azzi Fudd Icon Series Holo SGC 9.5 MT+ Dallas Wings"
+ },
+ "photos": [
+  "SGC-7794988-1.jpg",
+  "SGC-7794988-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-17",
+   "event": "ingested",
+   "lot": "lot-2026-12-16-wnba-19"
+  }
+ ],
+ "photo_checks": {
+  "SGC-7794988-1.jpg": {
+   "fp": "8900a822a243e203a043a6a2b6c2ba02bb00bd00b900b020f004f604f204f004",
+   "date": "2026-12-17",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2023-24 ONIT UConn",
+    "issue": "58",
+    "grade": "9.5",
+    "cert": "7794988"
+   }
+  },
+  "SGC-7794988-2.jpg": {
+   "fp": "aa26ae03ea69ea29f359b319b318b398b358b318b3989818da02583058007002",
+   "date": "2026-12-17",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2023-24 ONIT UConn",
+    "issue": "58",
+    "grade": "9.5",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}
