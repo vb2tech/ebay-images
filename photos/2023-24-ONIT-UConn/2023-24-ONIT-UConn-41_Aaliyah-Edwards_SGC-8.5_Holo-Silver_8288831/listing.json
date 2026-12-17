@@ -39,11 +39,11 @@
   "SGC-8288831-2.jpg"
  ],
  "pricing": {
-  "proposed": 14.99,
+  "proposed": 45.99,
   "low": 5,
-  "high": 25,
+  "high": 45.99,
   "confidence": "low",
-  "basis": "No comps found (eBay rate-limited the last searches). Sister card Bueckers #42 Holo Silver SGC 8.5 is listed at $24.99; Edwards cards trade lower.",
+  "basis": "Raised to the seller's minimum from the market price of $14.99; may sell slowly at this price. Market: No comps found (eBay rate-limited the last searches). Sister card Bueckers #42 Holo Silver SGC 8.5 is listed at $24.99; Edwards cards trade lower.",
   "comps": [
    {
     "source": "comparison",
@@ -66,6 +66,11 @@
    "date": "2026-12-17",
    "event": "price_proposed",
    "price": 14.99
+  },
+  {
+   "date": "2026-12-17",
+   "event": "price_proposed",
+   "price": 45.99
   }
  ],
  "photo_checks": {

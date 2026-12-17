@@ -39,11 +39,11 @@
   "SGC-5209245-2.jpg"
  ],
  "pricing": {
-  "proposed": 44.99,
+  "proposed": 71.99,
   "low": 30,
-  "high": 60,
+  "high": 71.99,
   "confidence": "low",
-  "basis": "No SGC 8.5 sale; set a step below the SGC 9 copy. PSA 10 #55 sold $35.46 (2026-12-10).",
+  "basis": "Raised to the seller's minimum from the market price of $44.99; may sell slowly at this price. Market: No SGC 8.5 sale; set a step below the SGC 9 copy. PSA 10 #55 sold $35.46 (2026-12-10).",
   "comps": [
    {
     "source": "eBay sold",
@@ -66,6 +66,11 @@
    "date": "2026-12-17",
    "event": "price_proposed",
    "price": 44.99
+  },
+  {
+   "date": "2026-12-17",
+   "event": "price_proposed",
+   "price": 71.99
   }
  ],
  "photo_checks": {

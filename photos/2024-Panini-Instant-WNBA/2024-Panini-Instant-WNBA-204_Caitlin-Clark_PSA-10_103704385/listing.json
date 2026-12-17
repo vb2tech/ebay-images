@@ -80,6 +80,11 @@
    "date": "2026-12-17",
    "event": "price_proposed",
    "price": 129.99
+  },
+  {
+   "date": "2026-12-17",
+   "event": "price_proposed",
+   "price": 129.99
   }
  ],
  "photo_checks": {

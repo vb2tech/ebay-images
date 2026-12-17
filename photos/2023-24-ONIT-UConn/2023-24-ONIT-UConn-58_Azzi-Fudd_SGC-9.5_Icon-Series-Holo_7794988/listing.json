@@ -39,11 +39,11 @@
   "SGC-7794988-2.jpg"
  ],
  "pricing": {
-  "proposed": 39.99,
+  "proposed": 70.99,
   "low": 20,
-  "high": 40,
-  "confidence": "medium",
-  "basis": "Same card and grade you approved at $39.99 on 2026-12-14 (SGC-6730999, listed). Raw holo ask $19.99; no graded sales.",
+  "high": 70.99,
+  "confidence": "low",
+  "basis": "Raised to the seller's minimum from the market price of $39.99; may sell slowly at this price. Market: Same card and grade you approved at $39.99 on 2026-12-14 (SGC-6730999, listed). Raw holo ask $19.99; no graded sales.",
   "comps": [
    {
     "source": "eBay live ask",
@@ -66,6 +66,11 @@
    "date": "2026-12-17",
    "event": "price_proposed",
    "price": 39.99
+  },
+  {
+   "date": "2026-12-17",
+   "event": "price_proposed",
+   "price": 70.99
   }
  ],
  "photo_checks": {

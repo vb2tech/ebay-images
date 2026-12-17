@@ -38,11 +38,11 @@
   "SGC-9535681-2.jpg"
  ],
  "pricing": {
-  "proposed": 159.99,
+  "proposed": 253.99,
   "low": 73,
-  "high": 134,
+  "high": 253.99,
   "confidence": "low",
-  "basis": "No SGC 9 sale. Base BK-16 sold $133.50 (2026-09-26, grade not stated), $94, $73; PSA 7 $80 (2026-10-25). Live PSA 9 ask $375, PSA 10 $399.99. Top sale x1.2.",
+  "basis": "Raised to the seller's minimum from the market price of $159.99; may sell slowly at this price. Market: No SGC 9 sale. Base BK-16 sold $133.50 (2026-09-26, grade not stated), $94, $73; PSA 7 $80 (2026-10-25). Live PSA 9 ask $375, PSA 10 $399.99. Top sale x1.2.",
   "comps": [
    {
     "source": "eBay sold",
@@ -72,6 +72,11 @@
    "date": "2026-12-17",
    "event": "price_proposed",
    "price": 159.99
+  },
+  {
+   "date": "2026-12-17",
+   "event": "price_proposed",
+   "price": 253.99
   }
  ],
  "photo_checks": {

@@ -40,11 +40,11 @@
   "SGC-9906721-2.jpg"
  ],
  "pricing": {
-  "proposed": 34.99,
+  "proposed": 44.99,
   "low": 5,
-  "high": 11,
+  "high": 44.99,
   "confidence": "low",
-  "basis": "No graded Xfractor sale. Raw WP-18 Xfractor asks $5-11, sold $5.06 (2026-11-09). One graded Warriors of the Paint ask $249.95 (parallel unknown).",
+  "basis": "Raised to the seller's minimum from the market price of $34.99; may sell slowly at this price. Market: No graded Xfractor sale. Raw WP-18 Xfractor asks $5-11, sold $5.06 (2026-11-09). One graded Warriors of the Paint ask $249.95 (parallel unknown).",
   "comps": [
    {
     "source": "eBay sold",
@@ -69,6 +69,11 @@
    "date": "2026-12-17",
    "event": "price_proposed",
    "price": 34.99
+  },
+  {
+   "date": "2026-12-17",
+   "event": "price_proposed",
+   "price": 44.99
   }
  ],
  "photo_checks": {

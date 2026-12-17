@@ -38,11 +38,11 @@
   "SGC-3847566-2.jpg"
  ],
  "pricing": {
-  "proposed": 49.99,
+  "proposed": 57.99,
   "low": 12,
   "high": 60,
   "confidence": "low",
-  "basis": "No graded sale. Raw sold $20.95 (2026-10-05), $12. Live: PSA 9 $60.05, SGC 10 $59.99-79.99, PSA 10 $193.16.",
+  "basis": "Raised to the seller's minimum from the market price of $49.99; may sell slowly at this price. Market: No graded sale. Raw sold $20.95 (2026-10-05), $12. Live: PSA 9 $60.05, SGC 10 $59.99-79.99, PSA 10 $193.16.",
   "comps": [
    {
     "source": "eBay sold",
@@ -74,6 +74,11 @@
    "date": "2026-12-17",
    "event": "price_proposed",
    "price": 49.99
+  },
+  {
+   "date": "2026-12-17",
+   "event": "price_proposed",
+   "price": 57.99
   }
  ],
  "photo_checks": {

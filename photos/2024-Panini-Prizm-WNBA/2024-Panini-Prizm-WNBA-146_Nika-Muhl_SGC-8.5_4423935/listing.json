@@ -39,11 +39,11 @@
   "SGC-4423935-2.jpg"
  ],
  "pricing": {
-  "proposed": 14.99,
+  "proposed": 38.99,
   "low": 1,
-  "high": 15,
+  "high": 38.99,
   "confidence": "low",
-  "basis": "No graded base #146 sale found; raw base sells about $1. Only parallels (Snakeskin PSA 10 $89.82) trade graded.",
+  "basis": "Raised to the seller's minimum from the market price of $14.99; may sell slowly at this price. Market: No graded base #146 sale found; raw base sells about $1. Only parallels (Snakeskin PSA 10 $89.82) trade graded.",
   "comps": [
    {
     "source": "eBay sold",
@@ -68,6 +68,11 @@
    "date": "2026-12-17",
    "event": "price_proposed",
    "price": 14.99
+  },
+  {
+   "date": "2026-12-17",
+   "event": "price_proposed",
+   "price": 38.99
   }
  ],
  "photo_checks": {

@@ -39,11 +39,11 @@
   "SGC-6433934-2.jpg"
  ],
  "pricing": {
-  "proposed": 44.99,
+  "proposed": 66.99,
   "low": 15,
-  "high": 50,
-  "confidence": "medium",
-  "basis": "No SGC 8.5 sale. SGC 9 sold $50 (2026-11-04) and $31 (2026-11-24), SGC 8 $15 BO (2026-11-06), PSA 8 up to $35.20 (2026-12-15): about $37 interpolated, x1.2.",
+  "high": 66.99,
+  "confidence": "low",
+  "basis": "Raised to the seller's minimum from the market price of $44.99; may sell slowly at this price. Market: No SGC 8.5 sale. SGC 9 sold $50 (2026-11-04) and $31 (2026-11-24), SGC 8 $15 BO (2026-11-06), PSA 8 up to $35.20 (2026-12-15): about $37 interpolated, x1.2.",
   "comps": [
    {
     "source": "eBay sold",
@@ -73,6 +73,11 @@
    "date": "2026-12-17",
    "event": "price_proposed",
    "price": 44.99
+  },
+  {
+   "date": "2026-12-17",
+   "event": "price_proposed",
+   "price": 66.99
   }
  ],
  "photo_checks": {

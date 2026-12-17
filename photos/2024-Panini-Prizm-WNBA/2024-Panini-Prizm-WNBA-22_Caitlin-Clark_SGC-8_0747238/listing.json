@@ -39,11 +39,11 @@
   "SGC-0747238-2.jpg"
  ],
  "pricing": {
-  "proposed": 53.99,
+  "proposed": 68.99,
   "low": 22,
-  "high": 45,
-  "confidence": "medium",
-  "basis": "No SGC 8 sale. Base #22 PSA 8 top 90-day $44.99 (2026-12-09) x1.2; other PSA 8 $22.50-39.99. Live PSA 8 asks $550 and $371.95 look stale and were not used (the rule would make it $549.99).",
+  "high": 68.99,
+  "confidence": "low",
+  "basis": "Raised to the seller's minimum from the market price of $53.99; may sell slowly at this price. Market: No SGC 8 sale. Base #22 PSA 8 top 90-day $44.99 (2026-12-09) x1.2; other PSA 8 $22.50-39.99. Live PSA 8 asks $550 and $371.95 look stale and were not used (the rule would make it $549.99).",
   "comps": [
    {
     "source": "eBay sold",
@@ -73,6 +73,11 @@
    "date": "2026-12-17",
    "event": "price_proposed",
    "price": 53.99
+  },
+  {
+   "date": "2026-12-17",
+   "event": "price_proposed",
+   "price": 68.99
   }
  ],
  "photo_checks": {

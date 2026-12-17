@@ -39,11 +39,11 @@
   "SGC-2277390-2.jpg"
  ],
  "pricing": {
-  "proposed": 59.99,
+  "proposed": 71.99,
   "low": 35,
-  "high": 60,
+  "high": 71.99,
   "confidence": "low",
-  "basis": "No SGC 9 sale. PSA 10 #55 sold $35.46 (2026-12-10), $50 (2026-08), $160 (2026-06); live PSA 10 ask $159.99. Matches your earlier SGC 9 ONIT holo prices.",
+  "basis": "Raised to the seller's minimum from the market price of $59.99; may sell slowly at this price. Market: No SGC 9 sale. PSA 10 #55 sold $35.46 (2026-12-10), $50 (2026-08), $160 (2026-06); live PSA 10 ask $159.99. Matches your earlier SGC 9 ONIT holo prices.",
   "comps": [
    {
     "source": "eBay sold",
@@ -73,6 +73,11 @@
    "date": "2026-12-17",
    "event": "price_proposed",
    "price": 59.99
+  },
+  {
+   "date": "2026-12-17",
+   "event": "price_proposed",
+   "price": 71.99
   }
  ],
  "photo_checks": {
