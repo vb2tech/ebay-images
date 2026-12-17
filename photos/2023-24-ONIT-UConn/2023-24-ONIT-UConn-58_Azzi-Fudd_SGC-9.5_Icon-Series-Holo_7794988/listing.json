@@ -1,7 +1,7 @@
 {
  "sku": "SGC-7794988",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-16-wnba-19",
  "item": {
   "sport": "Basketball",
@@ -53,7 +53,9 @@
     "url": "https://www.ebay.com/sch/i.html?_nkw=azzi+fudd+onit+58+icon+holo"
    }
   ],
-  "proposed_at": "2026-12-17"
+  "proposed_at": "2026-12-17",
+  "final": 39.99,
+  "approved_at": "2026-12-17"
  },
  "needs_review": [],
  "history": [
@@ -71,6 +73,11 @@
    "date": "2026-12-17",
    "event": "price_proposed",
    "price": 70.99
+  },
+  {
+   "date": "2026-12-17",
+   "event": "price_approved",
+   "price": 39.99
   }
  ],
  "photo_checks": {
