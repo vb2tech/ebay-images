@@ -38,7 +38,23 @@
   "SGC-4423935-1.jpg",
   "SGC-4423935-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 14.99,
+  "low": 1,
+  "high": 15,
+  "confidence": "low",
+  "basis": "No graded base #146 sale found; raw base sells about $1. Only parallels (Snakeskin PSA 10 $89.82) trade graded.",
+  "comps": [
+   {
+    "source": "eBay sold",
+    "grade": "raw",
+    "price": 0.99,
+    "date": "2026-12-04",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=nika+muhl+prizm+146&LH_Sold=1&LH_Complete=1"
+   }
+  ],
+  "proposed_at": "2026-12-17"
+ },
  "needs_review": [
   "back photo: SGC backs carry no cert; paired by card (#146 Muhl)"
  ],
@@ -47,6 +63,11 @@
    "date": "2026-12-17",
    "event": "ingested",
    "lot": "lot-2026-12-16-wnba-19"
+  },
+  {
+   "date": "2026-12-17",
+   "event": "price_proposed",
+   "price": 14.99
   }
  ],
  "photo_checks": {

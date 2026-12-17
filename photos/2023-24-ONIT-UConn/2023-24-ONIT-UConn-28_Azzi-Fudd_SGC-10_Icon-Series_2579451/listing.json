@@ -37,13 +37,34 @@
   "SGC-2579451-1.jpg",
   "SGC-2579451-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 39.99,
+  "low": 7,
+  "high": 40,
+  "confidence": "low",
+  "basis": "No graded sale. Live #28 Icon graded 10 ask $39.99; raw #28 Icon SP $6.99-10.",
+  "comps": [
+   {
+    "source": "eBay live ask",
+    "grade": "10",
+    "price": 39.99,
+    "date": "2026-12-16",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=azzi+fudd+onit+28+icon"
+   }
+  ],
+  "proposed_at": "2026-12-17"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-17",
    "event": "ingested",
    "lot": "lot-2026-12-16-wnba-19"
+  },
+  {
+   "date": "2026-12-17",
+   "event": "price_proposed",
+   "price": 39.99
   }
  ],
  "photo_checks": {

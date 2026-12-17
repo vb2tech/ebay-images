@@ -38,13 +38,34 @@
   "SGC-5209245-1.jpg",
   "SGC-5209245-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 44.99,
+  "low": 30,
+  "high": 60,
+  "confidence": "low",
+  "basis": "No SGC 8.5 sale; set a step below the SGC 9 copy. PSA 10 #55 sold $35.46 (2026-12-10).",
+  "comps": [
+   {
+    "source": "eBay sold",
+    "grade": "PSA 10",
+    "price": 35.46,
+    "date": "2026-12-10",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=paige+bueckers+onit+icon+holo+55&LH_Sold=1&LH_Complete=1"
+   }
+  ],
+  "proposed_at": "2026-12-17"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-17",
    "event": "ingested",
    "lot": "lot-2026-12-16-wnba-19"
+  },
+  {
+   "date": "2026-12-17",
+   "event": "price_proposed",
+   "price": 44.99
   }
  ],
  "photo_checks": {

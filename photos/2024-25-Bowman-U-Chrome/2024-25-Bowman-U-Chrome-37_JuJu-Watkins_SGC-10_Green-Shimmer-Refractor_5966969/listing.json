@@ -38,7 +38,30 @@
   "SGC-5966969-1.jpg",
   "SGC-5966969-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 69.99,
+  "low": 74,
+  "high": 140,
+  "confidence": "medium",
+  "basis": "PSA 10 Green Shimmer sold $77 (2026-11-26), $75 BO (2026-11-04), $74.99 (2026-11-11); live PSA 10 asks $74.25-140. SGC 10 = 95% of PSA 10, capped at 95% of the lowest live PSA 10 ask ($74.25) = $70.54.",
+  "comps": [
+   {
+    "source": "eBay sold",
+    "grade": "PSA 10",
+    "price": 77,
+    "date": "2026-11-26",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=juju+watkins+bowman+chrome+37+green+shimmer+psa+10&LH_Sold=1&LH_Complete=1"
+   },
+   {
+    "source": "eBay live ask",
+    "grade": "PSA 10",
+    "price": 74.25,
+    "date": "2026-12-16",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=juju+watkins+bowman+chrome+37+green+shimmer+psa+10"
+   }
+  ],
+  "proposed_at": "2026-12-17"
+ },
  "needs_review": [
   "back photo: SGC backs carry no cert; paired by card"
  ],
@@ -47,6 +70,11 @@
    "date": "2026-12-17",
    "event": "ingested",
    "lot": "lot-2026-12-16-wnba-19"
+  },
+  {
+   "date": "2026-12-17",
+   "event": "price_proposed",
+   "price": 69.99
   }
  ],
  "photo_checks": {

@@ -37,13 +37,34 @@
   "SGC-4745787-1.jpg",
   "SGC-4745787-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 24.99,
+  "low": 15,
+  "high": 40,
+  "confidence": "low",
+  "basis": "No SGC 8 sale. Below SGC 9.5 ($39.99 sold 2026-11-10) and PSA 9 asks ($49.95-59.99).",
+  "comps": [
+   {
+    "source": "eBay sold",
+    "grade": "SGC 9.5",
+    "price": 39.99,
+    "date": "2026-11-10",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=paige+bueckers+onit+icon+series+25&LH_Sold=1&LH_Complete=1"
+   }
+  ],
+  "proposed_at": "2026-12-17"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-17",
    "event": "ingested",
    "lot": "lot-2026-12-16-wnba-19"
+  },
+  {
+   "date": "2026-12-17",
+   "event": "price_proposed",
+   "price": 24.99
   }
  ],
  "photo_checks": {

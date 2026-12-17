@@ -43,7 +43,30 @@
   "SGC-9790495-1.jpg",
   "SGC-9790495-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 184.99,
+  "low": 7,
+  "high": 25,
+  "confidence": "low",
+  "basis": "Seller rule: only live PSA 10 Blue /150 ask is $195 -> SGC 10 at 95% = $184.99. Real sales are far lower: PSA 9 $25 BO (2026-12-14), raw /150 $7.50-19.95. Consider much less.",
+  "comps": [
+   {
+    "source": "eBay sold",
+    "grade": "PSA 9",
+    "price": 25,
+    "date": "2026-12-14",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=juju+watkins+campus+icons+blue+150&LH_Sold=1&LH_Complete=1"
+   },
+   {
+    "source": "eBay live ask",
+    "grade": "PSA 10",
+    "price": 195,
+    "date": "2026-12-16",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=juju+watkins+campus+icons+blue+150"
+   }
+  ],
+  "proposed_at": "2026-12-17"
+ },
  "needs_review": [
   "back photo: SGC backs carry no cert; paired by card"
  ],
@@ -52,6 +75,11 @@
    "date": "2026-12-17",
    "event": "ingested",
    "lot": "lot-2026-12-16-wnba-19"
+  },
+  {
+   "date": "2026-12-17",
+   "event": "price_proposed",
+   "price": 184.99
   }
  ],
  "photo_checks": {

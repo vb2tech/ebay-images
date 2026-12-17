@@ -38,13 +38,48 @@
   "PSA-103704385-1.jpg",
   "PSA-103704385-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 129.99,
+  "low": 53,
+  "high": 130,
+  "confidence": "medium",
+  "basis": "Seller rule: highest live PSA 10 ask $129.99 beats top 90-day sale $70.80 x1.2. Sold: $70.80 (2026-10-08), $53.24 auction (2026-11-17). Other asks $80-99.",
+  "comps": [
+   {
+    "source": "eBay sold",
+    "grade": "PSA 10",
+    "price": 70.8,
+    "date": "2026-10-08",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=caitlin+clark+instant+204+psa+10&LH_Sold=1&LH_Complete=1"
+   },
+   {
+    "source": "eBay sold",
+    "grade": "PSA 10",
+    "price": 53.24,
+    "date": "2026-11-17",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=caitlin+clark+instant+204+psa+10&LH_Sold=1&LH_Complete=1"
+   },
+   {
+    "source": "eBay live ask",
+    "grade": "PSA 10",
+    "price": 129.99,
+    "date": "2026-12-16",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=caitlin+clark+instant+204+psa+10"
+   }
+  ],
+  "proposed_at": "2026-12-17"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-17",
    "event": "ingested",
    "lot": "lot-2026-12-16-wnba-19"
+  },
+  {
+   "date": "2026-12-17",
+   "event": "price_proposed",
+   "price": 129.99
   }
  ],
  "photo_checks": {

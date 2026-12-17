@@ -37,13 +37,41 @@
   "SGC-7292978-1.jpg",
   "SGC-7292978-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 47.99,
+  "low": 40,
+  "high": 60,
+  "confidence": "medium",
+  "basis": "SGC 9.5 Icon Series sold $39.99 (2026-11-10) x1.2. Live PSA 9 asks $49.95-59.99, PSA 10 $119.95-149.95.",
+  "comps": [
+   {
+    "source": "eBay sold",
+    "grade": "SGC 9.5",
+    "price": 39.99,
+    "date": "2026-11-10",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=paige+bueckers+onit+icon+series+25&LH_Sold=1&LH_Complete=1"
+   },
+   {
+    "source": "eBay live ask",
+    "grade": "PSA 9",
+    "price": 59.99,
+    "date": "2026-12-16",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=paige+bueckers+onit+icon+series+25"
+   }
+  ],
+  "proposed_at": "2026-12-17"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-17",
    "event": "ingested",
    "lot": "lot-2026-12-16-wnba-19"
+  },
+  {
+   "date": "2026-12-17",
+   "event": "price_proposed",
+   "price": 47.99
   }
  ],
  "photo_checks": {

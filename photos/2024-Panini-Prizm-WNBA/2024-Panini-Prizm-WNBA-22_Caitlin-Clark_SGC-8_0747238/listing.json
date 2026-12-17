@@ -38,13 +38,41 @@
   "SGC-0747238-1.jpg",
   "SGC-0747238-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 53.99,
+  "low": 22,
+  "high": 45,
+  "confidence": "medium",
+  "basis": "No SGC 8 sale. Base #22 PSA 8 top 90-day $44.99 (2026-12-09) x1.2; other PSA 8 $22.50-39.99. Live PSA 8 asks $550 and $371.95 look stale and were not used (the rule would make it $549.99).",
+  "comps": [
+   {
+    "source": "eBay sold",
+    "grade": "PSA 8",
+    "price": 44.99,
+    "date": "2026-12-09",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=caitlin+clark+prizm+22+psa+8&LH_Sold=1&LH_Complete=1"
+   },
+   {
+    "source": "eBay live ask",
+    "grade": "PSA 8",
+    "price": 550,
+    "date": "2026-12-16",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=caitlin+clark+prizm+22+psa+8"
+   }
+  ],
+  "proposed_at": "2026-12-17"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-17",
    "event": "ingested",
    "lot": "lot-2026-12-16-wnba-19"
+  },
+  {
+   "date": "2026-12-17",
+   "event": "price_proposed",
+   "price": 53.99
   }
  ],
  "photo_checks": {

@@ -38,13 +38,34 @@
   "SGC-8288831-1.jpg",
   "SGC-8288831-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 14.99,
+  "low": 5,
+  "high": 25,
+  "confidence": "low",
+  "basis": "No comps found (eBay rate-limited the last searches). Sister card Bueckers #42 Holo Silver SGC 8.5 is listed at $24.99; Edwards cards trade lower.",
+  "comps": [
+   {
+    "source": "comparison",
+    "grade": "SGC 8.5",
+    "price": 24.99,
+    "date": "2026-12-14",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=aaliyah+edwards+onit+41+holo+silver"
+   }
+  ],
+  "proposed_at": "2026-12-17"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-17",
    "event": "ingested",
    "lot": "lot-2026-12-16-wnba-19"
+  },
+  {
+   "date": "2026-12-17",
+   "event": "price_proposed",
+   "price": 14.99
   }
  ],
  "photo_checks": {

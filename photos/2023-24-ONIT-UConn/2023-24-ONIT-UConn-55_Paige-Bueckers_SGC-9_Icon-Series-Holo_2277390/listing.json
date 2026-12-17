@@ -38,13 +38,41 @@
   "SGC-2277390-1.jpg",
   "SGC-2277390-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 59.99,
+  "low": 35,
+  "high": 60,
+  "confidence": "low",
+  "basis": "No SGC 9 sale. PSA 10 #55 sold $35.46 (2026-12-10), $50 (2026-08), $160 (2026-06); live PSA 10 ask $159.99. Matches your earlier SGC 9 ONIT holo prices.",
+  "comps": [
+   {
+    "source": "eBay sold",
+    "grade": "PSA 10",
+    "price": 35.46,
+    "date": "2026-12-10",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=paige+bueckers+onit+icon+holo+55&LH_Sold=1&LH_Complete=1"
+   },
+   {
+    "source": "eBay live ask",
+    "grade": "PSA 10",
+    "price": 159.99,
+    "date": "2026-12-16",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=paige+bueckers+onit+icon+holo+55"
+   }
+  ],
+  "proposed_at": "2026-12-17"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-17",
    "event": "ingested",
    "lot": "lot-2026-12-16-wnba-19"
+  },
+  {
+   "date": "2026-12-17",
+   "event": "price_proposed",
+   "price": 59.99
   }
  ],
  "photo_checks": {

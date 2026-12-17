@@ -37,13 +37,41 @@
   "SGC-9535681-1.jpg",
   "SGC-9535681-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 159.99,
+  "low": 73,
+  "high": 134,
+  "confidence": "low",
+  "basis": "No SGC 9 sale. Base BK-16 sold $133.50 (2026-09-26, grade not stated), $94, $73; PSA 7 $80 (2026-10-25). Live PSA 9 ask $375, PSA 10 $399.99. Top sale x1.2.",
+  "comps": [
+   {
+    "source": "eBay sold",
+    "grade": "?",
+    "price": 133.5,
+    "date": "2026-09-26",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=paige+bueckers+big+kahuna+bk-16&LH_Sold=1&LH_Complete=1"
+   },
+   {
+    "source": "eBay live ask",
+    "grade": "PSA 9",
+    "price": 375,
+    "date": "2026-12-16",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=paige+bueckers+big+kahuna+bk-16"
+   }
+  ],
+  "proposed_at": "2026-12-17"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-17",
    "event": "ingested",
    "lot": "lot-2026-12-16-wnba-19"
+  },
+  {
+   "date": "2026-12-17",
+   "event": "price_proposed",
+   "price": 159.99
   }
  ],
  "photo_checks": {

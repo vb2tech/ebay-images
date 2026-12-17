@@ -38,13 +38,41 @@
   "SGC-6433934-1.jpg",
   "SGC-6433934-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 44.99,
+  "low": 15,
+  "high": 50,
+  "confidence": "medium",
+  "basis": "No SGC 8.5 sale. SGC 9 sold $50 (2026-11-04) and $31 (2026-11-24), SGC 8 $15 BO (2026-11-06), PSA 8 up to $35.20 (2026-12-15): about $37 interpolated, x1.2.",
+  "comps": [
+   {
+    "source": "eBay sold",
+    "grade": "SGC 9",
+    "price": 50,
+    "date": "2026-11-04",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=caitlin+clark+prizm+145+sgc&LH_Sold=1&LH_Complete=1"
+   },
+   {
+    "source": "eBay sold",
+    "grade": "PSA 8",
+    "price": 35.2,
+    "date": "2026-12-15",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=caitlin+clark+prizm+145+psa+8&LH_Sold=1&LH_Complete=1"
+   }
+  ],
+  "proposed_at": "2026-12-17"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-17",
    "event": "ingested",
    "lot": "lot-2026-12-16-wnba-19"
+  },
+  {
+   "date": "2026-12-17",
+   "event": "price_proposed",
+   "price": 44.99
   }
  ],
  "photo_checks": {

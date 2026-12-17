@@ -39,13 +39,41 @@
   "PSA-111199862-1.jpg",
   "PSA-111199862-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 151.99,
+  "low": 72,
+  "high": 127,
+  "confidence": "medium",
+  "basis": "Top 90-day base PSA 10 sale $126.53 auction (2026-09-24) x1.2. 48 sales in 90 days; recent ones lower: $72-95 (2026-12-12), $115 BO list (2026-12-01). Live base asks couldn't be confirmed (eBay rate-limited).",
+  "comps": [
+   {
+    "source": "eBay sold",
+    "grade": "PSA 10",
+    "price": 126.53,
+    "date": "2026-09-24",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=caitlin+clark+select+72+concourse+psa+10&LH_Sold=1&LH_Complete=1"
+   },
+   {
+    "source": "eBay sold",
+    "grade": "PSA 10",
+    "price": 72.0,
+    "date": "2026-12-12",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=caitlin+clark+select+72+concourse+psa+10&LH_Sold=1&LH_Complete=1"
+   }
+  ],
+  "proposed_at": "2026-12-17"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-17",
    "event": "ingested",
    "lot": "lot-2026-12-16-wnba-19"
+  },
+  {
+   "date": "2026-12-17",
+   "event": "price_proposed",
+   "price": 151.99
   }
  ],
  "photo_checks": {

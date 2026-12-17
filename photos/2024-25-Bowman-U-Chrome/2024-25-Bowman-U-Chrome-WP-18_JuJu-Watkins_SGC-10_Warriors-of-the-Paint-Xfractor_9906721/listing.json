@@ -39,7 +39,23 @@
   "SGC-9906721-1.jpg",
   "SGC-9906721-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 34.99,
+  "low": 5,
+  "high": 11,
+  "confidence": "low",
+  "basis": "No graded Xfractor sale. Raw WP-18 Xfractor asks $5-11, sold $5.06 (2026-11-09). One graded Warriors of the Paint ask $249.95 (parallel unknown).",
+  "comps": [
+   {
+    "source": "eBay sold",
+    "grade": "raw",
+    "price": 5.06,
+    "date": "2026-11-09",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=juju+watkins+warriors+of+the+paint+xfractor&LH_Sold=1&LH_Complete=1"
+   }
+  ],
+  "proposed_at": "2026-12-17"
+ },
  "needs_review": [
   "back photo: SGC backs carry no cert; paired by card"
  ],
@@ -48,6 +64,11 @@
    "date": "2026-12-17",
    "event": "ingested",
    "lot": "lot-2026-12-16-wnba-19"
+  },
+  {
+   "date": "2026-12-17",
+   "event": "price_proposed",
+   "price": 34.99
   }
  ],
  "photo_checks": {

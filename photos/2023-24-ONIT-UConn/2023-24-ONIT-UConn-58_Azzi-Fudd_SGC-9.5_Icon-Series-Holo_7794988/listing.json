@@ -38,13 +38,34 @@
   "SGC-7794988-1.jpg",
   "SGC-7794988-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 39.99,
+  "low": 20,
+  "high": 40,
+  "confidence": "medium",
+  "basis": "Same card and grade you approved at $39.99 on 2026-12-14 (SGC-6730999, listed). Raw holo ask $19.99; no graded sales.",
+  "comps": [
+   {
+    "source": "eBay live ask",
+    "grade": "SGC 9.5",
+    "price": 39.99,
+    "date": "2026-12-16",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=azzi+fudd+onit+58+icon+holo"
+   }
+  ],
+  "proposed_at": "2026-12-17"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-17",
    "event": "ingested",
    "lot": "lot-2026-12-16-wnba-19"
+  },
+  {
+   "date": "2026-12-17",
+   "event": "price_proposed",
+   "price": 39.99
   }
  ],
  "photo_checks": {

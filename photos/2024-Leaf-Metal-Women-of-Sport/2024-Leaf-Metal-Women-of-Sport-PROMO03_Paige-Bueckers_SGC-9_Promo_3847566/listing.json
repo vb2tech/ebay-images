@@ -37,7 +37,30 @@
   "SGC-3847566-1.jpg",
   "SGC-3847566-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 49.99,
+  "low": 12,
+  "high": 60,
+  "confidence": "low",
+  "basis": "No graded sale. Raw sold $20.95 (2026-10-05), $12. Live: PSA 9 $60.05, SGC 10 $59.99-79.99, PSA 10 $193.16.",
+  "comps": [
+   {
+    "source": "eBay sold",
+    "grade": "raw",
+    "price": 20.95,
+    "date": "2026-10-05",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=paige+bueckers+leaf+metal+promo3&LH_Sold=1&LH_Complete=1"
+   },
+   {
+    "source": "eBay live ask",
+    "grade": "PSA 9",
+    "price": 60.05,
+    "date": "2026-12-16",
+    "url": "https://www.ebay.com/sch/i.html?_nkw=paige+bueckers+leaf+metal+promo3"
+   }
+  ],
+  "proposed_at": "2026-12-17"
+ },
  "needs_review": [
   "back photo: SGC backs carry no cert; paired with this front by photo order"
  ],
@@ -46,6 +69,11 @@
    "date": "2026-12-17",
    "event": "ingested",
    "lot": "lot-2026-12-16-wnba-19"
+  },
+  {
+   "date": "2026-12-17",
+   "event": "price_proposed",
+   "price": 49.99
   }
  ],
  "photo_checks": {
