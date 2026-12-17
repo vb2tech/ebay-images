@@ -1,7 +1,7 @@
 {
  "sku": "SGC-2579451",
  "template": "cards-261328",
- "status": "priced",
+ "status": "exported",
  "lot": "lot-2026-12-16-wnba-19",
  "item": {
   "sport": "Basketball",
@@ -77,6 +77,12 @@
    "date": "2026-12-17",
    "event": "price_approved",
    "price": 45.99
+  },
+  {
+   "date": "2026-12-17",
+   "event": "exported",
+   "batch": "2026-12-16_cards-261328_19",
+   "action": "Add"
   }
  ],
  "photo_checks": {

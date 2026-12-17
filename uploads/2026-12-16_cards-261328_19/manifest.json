@@ -1,0 +1,127 @@
+{
+ "batch": "2026-12-16_cards-261328_19",
+ "group": "cards-261328",
+ "action": "Add",
+ "file": "uploads/2026-12-16_cards-261328_19/2026-12-16_cards-261328_19.xlsx",
+ "validated_xlsx": "uploads/2026-12-16_cards-261328_19/2026-12-16_cards-261328_19.xlsx",
+ "verdict": "PASS WITH WARNINGS",
+ "plain_csv": "uploads/2026-12-16_cards-261328_19/2026-12-16_cards-261328_19.csv",
+ "items": [
+  {
+   "sku": "SGC-9535681",
+   "title": "2023-24 Bowman U Chrome BK-16 Paige Bueckers The Big Kahuna SGC 9 MT UConn",
+   "price": 253.99,
+   "folder": "photos/2023-24-Bowman-U-Chrome/2023-24-Bowman-U-Chrome-BK-16_Paige-Bueckers_SGC-9_The-Big-Kahuna_9535681"
+  },
+  {
+   "sku": "SGC-4745787",
+   "title": "2023-24 ONIT UConn #25 Paige Bueckers Icon Series SGC 8 NM-MT Dallas Wings",
+   "price": 65.99,
+   "folder": "photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-25_Paige-Bueckers_SGC-8_Icon-Series_4745787"
+  },
+  {
+   "sku": "SGC-7292978",
+   "title": "2023-24 ONIT UConn #25 Paige Bueckers Icon Series SGC 9.5 MT+ Dallas Wings",
+   "price": 65.99,
+   "folder": "photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-25_Paige-Bueckers_SGC-9.5_Icon-Series_7292978"
+  },
+  {
+   "sku": "SGC-2579451",
+   "title": "2023-24 ONIT UConn #28 Azzi Fudd Icon Series SGC 10 Gem Mint Dallas Wings",
+   "price": 45.99,
+   "folder": "photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-28_Azzi-Fudd_SGC-10_Icon-Series_2579451"
+  },
+  {
+   "sku": "SGC-8288831",
+   "title": "2023-24 ONIT UConn #41 Aaliyah Edwards Holo Silver SGC 8.5 Connecticut Sun",
+   "price": 19.99,
+   "folder": "photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-41_Aaliyah-Edwards_SGC-8.5_Holo-Silver_8288831"
+  },
+  {
+   "sku": "SGC-5209245",
+   "title": "2023-24 ONIT UConn #55 Paige Bueckers Icon Series Holo SGC 8.5 NM-MT+ Wings",
+   "price": 71.99,
+   "folder": "photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-55_Paige-Bueckers_SGC-8.5_Icon-Series-Holo_5209245"
+  },
+  {
+   "sku": "SGC-2277390",
+   "title": "2023-24 ONIT UConn #55 Paige Bueckers Icon Series Holo SGC 9 MT Dallas Wings",
+   "price": 71.99,
+   "folder": "photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-55_Paige-Bueckers_SGC-9_Icon-Series-Holo_2277390"
+  },
+  {
+   "sku": "SGC-7794988",
+   "title": "2023-24 ONIT UConn #58 Azzi Fudd Icon Series Holo SGC 9.5 MT+ Dallas Wings",
+   "price": 39.99,
+   "folder": "photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-58_Azzi-Fudd_SGC-9.5_Icon-Series-Holo_7794988"
+  },
+  {
+   "sku": "SGC-5966969",
+   "title": "2024-25 Bowman U Chrome #37 JuJu Watkins Green Shimmer Refractor SGC 10 Gem USC",
+   "price": 69.99,
+   "folder": "photos/2024-25-Bowman-U-Chrome/2024-25-Bowman-U-Chrome-37_JuJu-Watkins_SGC-10_Green-Shimmer-Refractor_5966969"
+  },
+  {
+   "sku": "SGC-9790495",
+   "title": "2024-25 Bowman U Chrome CI-16 JuJu Watkins Campus Icons Blue /150 SGC 10 Gem",
+   "price": 184.99,
+   "folder": "photos/2024-25-Bowman-U-Chrome/2024-25-Bowman-U-Chrome-CI-16_JuJu-Watkins_SGC-10_Campus-Icons-Blue-Refractor_9790495"
+  },
+  {
+   "sku": "SGC-9906721",
+   "title": "2024-25 Bowman U Chrome WP-18 JuJu Watkins Warriors of the Paint Xfractor SGC 10",
+   "price": 44.99,
+   "folder": "photos/2024-25-Bowman-U-Chrome/2024-25-Bowman-U-Chrome-WP-18_JuJu-Watkins_SGC-10_Warriors-of-the-Paint-Xfractor_9906721"
+  },
+  {
+   "sku": "SGC-3847566",
+   "title": "2024 Leaf Metal Women of Sport PROMO03 Paige Bueckers Promo SGC 9 MT UConn",
+   "price": 57.99,
+   "folder": "photos/2024-Leaf-Metal-Women-of-Sport/2024-Leaf-Metal-Women-of-Sport-PROMO03_Paige-Bueckers_SGC-9_Promo_3847566"
+  },
+  {
+   "sku": "SGC-9341253",
+   "title": "2024 Leaf Metal Women of Sport PROMO03 Paige Bueckers Promo SGC 9 MT UConn",
+   "price": 57.99,
+   "folder": "photos/2024-Leaf-Metal-Women-of-Sport/2024-Leaf-Metal-Women-of-Sport-PROMO03_Paige-Bueckers_SGC-9_Promo_9341253"
+  },
+  {
+   "sku": "PSA-103704385",
+   "title": "2024 Panini Instant WNBA #204 Caitlin Clark Rookie RC PSA 10 Gem Mint Fever",
+   "price": 129.99,
+   "folder": "photos/2024-Panini-Instant-WNBA/2024-Panini-Instant-WNBA-204_Caitlin-Clark_PSA-10_103704385"
+  },
+  {
+   "sku": "SGC-6433934",
+   "title": "2024 Panini Prizm WNBA #145 Caitlin Clark Rookie RC SGC 8.5 NM-MT+ Indiana Fever",
+   "price": 66.99,
+   "folder": "photos/2024-Panini-Prizm-WNBA/2024-Panini-Prizm-WNBA-145_Caitlin-Clark_SGC-8.5_6433934"
+  },
+  {
+   "sku": "SGC-4423935",
+   "title": "2024 Panini Prizm WNBA #146 Nika Muhl Rookie RC SGC 8.5 NM-MT+ Seattle Storm",
+   "price": 19.99,
+   "folder": "photos/2024-Panini-Prizm-WNBA/2024-Panini-Prizm-WNBA-146_Nika-Muhl_SGC-8.5_4423935"
+  },
+  {
+   "sku": "SGC-0747238",
+   "title": "2024 Panini Prizm WNBA #22 Caitlin Clark Rookie RC SGC 8 NM-MT Indiana Fever",
+   "price": 68.99,
+   "folder": "photos/2024-Panini-Prizm-WNBA/2024-Panini-Prizm-WNBA-22_Caitlin-Clark_SGC-8_0747238"
+  },
+  {
+   "sku": "PSA-111199862",
+   "title": "2024 Panini Select WNBA #72 Caitlin Clark Concourse RC PSA 10 Gem Mint Fever",
+   "price": 151.99,
+   "folder": "photos/2024-Panini-Select-WNBA/2024-Panini-Select-WNBA-72_Caitlin-Clark_PSA-10_Concourse_111199862"
+  },
+  {
+   "sku": "PSA-111199863",
+   "title": "2024 Panini Select WNBA #72 Caitlin Clark Concourse RC PSA 10 Gem Mint Fever",
+   "price": 151.99,
+   "folder": "photos/2024-Panini-Select-WNBA/2024-Panini-Select-WNBA-72_Caitlin-Clark_PSA-10_Concourse_111199863"
+  }
+ ],
+ "shipping_profile": "(legacy columns)",
+ "schedule_gmt": null
+}
