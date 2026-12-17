@@ -1,7 +1,7 @@
 {
  "sku": "SGC-6433934",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-16-wnba-19",
  "item": {
   "sport": "Basketball",
@@ -60,7 +60,9 @@
     "url": "https://www.ebay.com/sch/i.html?_nkw=caitlin+clark+prizm+145+psa+8&LH_Sold=1&LH_Complete=1"
    }
   ],
-  "proposed_at": "2026-12-17"
+  "proposed_at": "2026-12-17",
+  "final": 66.99,
+  "approved_at": "2026-12-17"
  },
  "needs_review": [],
  "history": [
@@ -77,6 +79,11 @@
   {
    "date": "2026-12-17",
    "event": "price_proposed",
+   "price": 66.99
+  },
+  {
+   "date": "2026-12-17",
+   "event": "price_approved",
    "price": 66.99
   }
  ],

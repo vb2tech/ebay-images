@@ -1,7 +1,7 @@
 {
  "sku": "SGC-9790495",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-16-wnba-19",
  "item": {
   "sport": "Basketball",
@@ -65,7 +65,9 @@
     "url": "https://www.ebay.com/sch/i.html?_nkw=juju+watkins+campus+icons+blue+150"
    }
   ],
-  "proposed_at": "2026-12-17"
+  "proposed_at": "2026-12-17",
+  "final": 184.99,
+  "approved_at": "2026-12-17"
  },
  "needs_review": [
   "back photo: SGC backs carry no cert; paired by card"
@@ -84,6 +86,11 @@
   {
    "date": "2026-12-17",
    "event": "price_proposed",
+   "price": 184.99
+  },
+  {
+   "date": "2026-12-17",
+   "event": "price_approved",
    "price": 184.99
   }
  ],

@@ -1,7 +1,7 @@
 {
  "sku": "SGC-9535681",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-16-wnba-19",
  "item": {
   "sport": "Basketball",
@@ -59,7 +59,9 @@
     "url": "https://www.ebay.com/sch/i.html?_nkw=paige+bueckers+big+kahuna+bk-16"
    }
   ],
-  "proposed_at": "2026-12-17"
+  "proposed_at": "2026-12-17",
+  "final": 253.99,
+  "approved_at": "2026-12-17"
  },
  "needs_review": [],
  "history": [
@@ -76,6 +78,11 @@
   {
    "date": "2026-12-17",
    "event": "price_proposed",
+   "price": 253.99
+  },
+  {
+   "date": "2026-12-17",
+   "event": "price_approved",
    "price": 253.99
   }
  ],

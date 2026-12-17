@@ -1,7 +1,7 @@
 {
  "sku": "SGC-9341253",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-16-wnba-19",
  "item": {
   "sport": "Basketball",
@@ -59,7 +59,9 @@
     "url": "https://www.ebay.com/sch/i.html?_nkw=paige+bueckers+leaf+metal+promo3"
    }
   ],
-  "proposed_at": "2026-12-17"
+  "proposed_at": "2026-12-17",
+  "final": 57.99,
+  "approved_at": "2026-12-17"
  },
  "needs_review": [
   "back photo: SGC backs carry no cert; paired with this front by photo order"
@@ -78,6 +80,11 @@
   {
    "date": "2026-12-17",
    "event": "price_proposed",
+   "price": 57.99
+  },
+  {
+   "date": "2026-12-17",
+   "event": "price_approved",
    "price": 57.99
   }
  ],
