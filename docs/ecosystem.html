@@ -107,7 +107,7 @@ footer{font-size:13px;color:var(--mute)}
   <div class="eyebrow">Ebay Listing creation · project map</div>
   <h1>eBay Listing Ecosystem</h1>
   <p class="lede">Photos of graded comics and sports cards go in; a validated eBay bulk upload file comes out. This page lists every skill, what each new chat can reach, where item data lives, and what's still open. It's updated whenever the pipeline changes.</p>
-  <div class="meta"><span>Version <span class="mono">0.16</span></span><span>Updated <span class="mono">2026-12-16</span></span><span>Repo <span class="mono">vb2tech/ebay-images</span></span></div>
+  <div class="meta"><span>Version <span class="mono">0.17</span></span><span>Updated <span class="mono">2026-12-17</span></span><span>Repo <span class="mono">vb2tech/ebay-images</span></span></div>
 </header>
 
 <div class="stats" aria-label="Current numbers">
@@ -207,7 +207,7 @@ footer{font-size:13px;color:var(--mute)}
     <div class="track">
       <div class="state"><b>new</b><span class="count">0</span><span>in repo, no approved price</span></div><span class="sep">→</span>
       <div class="state"><b>priced</b><span class="count">0</span><span>price approved</span></div><span class="sep">→</span>
-      <div class="state"><b>exported</b><span class="count">43</span><span>in an upload file</span></div><span class="sep">→</span>
+      <div class="state"><b>exported</b><span class="count">54</span><span>in an upload file</span></div><span class="sep">→</span>
       <div class="state cur"><b>uploaded</b><span class="count">136</span><span>confirmed on eBay</span></div>
       <div class="state"><b>hold · sold</b><span class="count">1</span><span>set aside or gone</span></div>
     </div>
@@ -265,6 +265,7 @@ footer{font-size:13px;color:var(--mute)}
 <section class="slab" aria-labelledby="log-h">
   <div class="band"><h2 id="log-h">Changelog</h2><span class="tag">newest first</span></div>
   <div class="body log">
+    <div><time>2026-12-17</time><span><b>11 more cards</b> (2 lots: Bueckers ONIT PSA 10s, Clark Prizm SGC 9.5 and Instant PSA 9, Mühl, Leaf RS-67, three Azzi Fudd Instant NIL autos /99, two Angel Reese Prizm #147). Four certs were read from clearer re-shoots. 22 photos trimmed, labels re-read (0 problems). New seller pricing rule: <b>cost + 60%</b> from now on (floor still cost + 30%). Exported as batch <code>2026-12-17_cards-261328_11</code> (Add, goes live): PASS, 0 errors, 0 warnings.</span></div>
     <div><time>2026-12-16</time><span>The 19-card lot was <b>priced and exported</b> as batch <code>2026-12-16_cards-261328_19</code> (Add, goes live): strict PASS, 0 errors (2 warnings: identical titles for the two Select #72 and two Leaf Metal copies), 38 photos verified. 130point's sold search returned nothing, so comps came from eBay sold and live listings in the seller's Chrome. Prices were raised to the seller's cost + 30% minimum where the market was lower; the seller set Fudd #58, Edwards and M&uuml;hl below it.</span></div>
     <div><time>2026-12-16</time><span><b>19 more cards</b> (lot <code>lot-2026-12-16-wnba-19</code>: Caitlin Clark Prizm/Select/Instant, JuJu Watkins Bowman U Chrome, Bueckers and Fudd ONIT/Leaf Metal/Big Kahuna, Aaliyah Edwards, Nika M&uuml;hl; 16 SGC, 3 PSA) ingested. Four blurry certs re-shot by the seller. All 38 photos trimmed with <code>slab_crop.py</code> (edges in <code>docs/photo-crops/</code>), then <b>lightened with shadows evened</b> by the new <code>tools/slab_enhance.py</code> (lightness-only envelope lift + centre white point). Labels re-read: 38 verified, 0 problems. Status <b>new</b>, awaiting prices.</span></div>
     <div><time>2026-12-13</time><span><b>23 college/NIL cards of Paige Bueckers and Azzi Fudd</b> (3 lots: ONIT UConn, Bowman U Chrome, Panini NIL, Leaf, Prizm Draft Picks; SGC and PSA) ingested, three sideways backs rotated, 46 photos trimmed with <code>slab_crop.py</code> (grid estimates, pad 40 + 20 bottom, checked with strips and a contact sheet; edges in <code>docs/photo-crops/</code>), labels re-read (0 problems). Comps from 130point (sold + live); prices set by the seller. Exported as batch <code>2026-12-13_cards-261328_bueckers23</code> (Add, goes live): PASS, 0 errors, 46 photo URLs checked. League is NCAA for these college cards.</span></div>
