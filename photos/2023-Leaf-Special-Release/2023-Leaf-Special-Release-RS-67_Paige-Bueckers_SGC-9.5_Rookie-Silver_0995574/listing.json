@@ -1,7 +1,7 @@
 {
  "sku": "SGC-0995574",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-17-wnba-7",
  "item": {
   "sport": "Basketball",
@@ -42,7 +42,9 @@
   "proposed": 49.99,
   "confidence": "low",
   "basis": "Seller priced the SGC 10 copy at $59.99; CGC/CCG 10 sold $5-26",
-  "proposed_at": "2026-12-18"
+  "proposed_at": "2026-12-18",
+  "final": 49.99,
+  "approved_at": "2026-12-18"
  },
  "needs_review": [],
  "history": [
@@ -54,6 +56,11 @@
   {
    "date": "2026-12-18",
    "event": "price_proposed",
+   "price": 49.99
+  },
+  {
+   "date": "2026-12-18",
+   "event": "price_approved",
    "price": 49.99
   }
  ],

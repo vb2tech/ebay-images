@@ -1,7 +1,7 @@
 {
  "sku": "SGC-5875658",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-17-wnba-4",
  "item": {
   "sport": "Basketball",
@@ -43,7 +43,9 @@
   "proposed": 229.99,
   "confidence": "low",
   "basis": "No auto grade on label, so a step under the Auto 10 copies; ungraded /99 auto listed $149.95",
-  "proposed_at": "2026-12-18"
+  "proposed_at": "2026-12-18",
+  "final": 487.99,
+  "approved_at": "2026-12-18"
  },
  "needs_review": [],
  "history": [
@@ -56,6 +58,11 @@
    "date": "2026-12-18",
    "event": "price_proposed",
    "price": 229.99
+  },
+  {
+   "date": "2026-12-18",
+   "event": "price_approved",
+   "price": 487.99
   }
  ],
  "photo_checks": {

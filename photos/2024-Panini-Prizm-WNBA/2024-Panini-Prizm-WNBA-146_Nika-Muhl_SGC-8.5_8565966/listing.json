@@ -1,7 +1,7 @@
 {
  "sku": "SGC-8565966",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-17-wnba-7",
  "item": {
   "sport": "Basketball",
@@ -42,7 +42,9 @@
   "proposed": 19.99,
   "confidence": "medium",
   "basis": "Matches seller's approved price for the same card SGC-4423935",
-  "proposed_at": "2026-12-18"
+  "proposed_at": "2026-12-18",
+  "final": 19.99,
+  "approved_at": "2026-12-18"
  },
  "needs_review": [],
  "history": [
@@ -54,6 +56,11 @@
   {
    "date": "2026-12-18",
    "event": "price_proposed",
+   "price": 19.99
+  },
+  {
+   "date": "2026-12-18",
+   "event": "price_approved",
    "price": 19.99
   }
  ],

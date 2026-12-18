@@ -1,7 +1,7 @@
 {
  "sku": "PSA-103704390",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-17-wnba-7",
  "item": {
   "sport": "Basketball",
@@ -42,7 +42,9 @@
   "proposed": 34.99,
   "confidence": "low",
   "basis": "Clark Instant #204 grade 9 ~$28 (SportsCardsPro); x1.2",
-  "proposed_at": "2026-12-18"
+  "proposed_at": "2026-12-18",
+  "final": 52.99,
+  "approved_at": "2026-12-18"
  },
  "needs_review": [],
  "history": [
@@ -55,6 +57,11 @@
    "date": "2026-12-18",
    "event": "price_proposed",
    "price": 34.99
+  },
+  {
+   "date": "2026-12-18",
+   "event": "price_approved",
+   "price": 52.99
   }
  ],
  "photo_checks": {

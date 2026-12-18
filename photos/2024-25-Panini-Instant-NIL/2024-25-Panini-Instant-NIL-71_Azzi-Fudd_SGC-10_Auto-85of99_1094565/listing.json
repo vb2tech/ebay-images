@@ -1,7 +1,7 @@
 {
  "sku": "SGC-1094565",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-17-wnba-7",
  "item": {
   "sport": "Basketball",
@@ -43,7 +43,9 @@
   "proposed": 249.99,
   "confidence": "low",
   "basis": "No graded sales found; ungraded /99 auto listed $149.95 (Amazon); SGC 10 / Auto 10 premium",
-  "proposed_at": "2026-12-18"
+  "proposed_at": "2026-12-18",
+  "final": 520.99,
+  "approved_at": "2026-12-18"
  },
  "needs_review": [],
  "history": [
@@ -56,6 +58,11 @@
    "date": "2026-12-18",
    "event": "price_proposed",
    "price": 249.99
+  },
+  {
+   "date": "2026-12-18",
+   "event": "price_approved",
+   "price": 520.99
   }
  ],
  "photo_checks": {

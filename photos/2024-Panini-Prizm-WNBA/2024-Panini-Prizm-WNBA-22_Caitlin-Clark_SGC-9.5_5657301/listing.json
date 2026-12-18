@@ -1,7 +1,7 @@
 {
  "sku": "SGC-5657301",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-17-wnba-7",
  "item": {
   "sport": "Basketball",
@@ -42,7 +42,9 @@
   "proposed": 77.99,
   "confidence": "medium",
   "basis": "Clark Prizm #22 SGC 9.5 sales $25-65 (SportsCardsPro); top $65 x1.2",
-  "proposed_at": "2026-12-18"
+  "proposed_at": "2026-12-18",
+  "final": 77.99,
+  "approved_at": "2026-12-18"
  },
  "needs_review": [],
  "history": [
@@ -54,6 +56,11 @@
   {
    "date": "2026-12-18",
    "event": "price_proposed",
+   "price": 77.99
+  },
+  {
+   "date": "2026-12-18",
+   "event": "price_approved",
    "price": 77.99
   }
  ],
