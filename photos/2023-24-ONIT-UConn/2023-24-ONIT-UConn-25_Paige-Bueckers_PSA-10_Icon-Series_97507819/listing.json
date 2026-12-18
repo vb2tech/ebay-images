@@ -67,6 +67,12 @@
    "event": "exported",
    "batch": "2026-12-17_cards-261328_11",
    "action": "Add"
+  },
+  {
+   "date": "2026-12-18",
+   "event": "exported",
+   "batch": "2026-12-17_cards-261328_30",
+   "action": "Add"
   }
  ],
  "photo_checks": {
