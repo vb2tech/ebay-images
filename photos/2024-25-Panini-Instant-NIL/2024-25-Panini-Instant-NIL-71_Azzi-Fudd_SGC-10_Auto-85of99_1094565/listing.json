@@ -1,0 +1,79 @@
+{
+ "sku": "SGC-1094565",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-17-wnba-7",
+ "item": {
+  "sport": "Basketball",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "player": "Azzi Fudd",
+  "team": [
+   "UConn Huskies"
+  ],
+  "autographed": true,
+  "manufacturer": "Panini",
+  "series": "2024-25 Panini Instant NIL",
+  "set": "2024-25 Panini Instant NIL",
+  "season": "2024-25",
+  "year": "2024",
+  "issue": "71",
+  "parallel": "[Base]",
+  "features": [
+   "Autographed",
+   "Serial Numbered"
+  ],
+  "grader": "SGC",
+  "grade": "10",
+  "cert": "1094565",
+  "variant_tag": "Auto-85of99",
+  "key_notes": [
+   "On-card autograph, serial numbered 85/99",
+   "Card graded SGC 10 Gem Mint, autograph graded 10",
+   "College card from her UConn Huskies career; 2026 WNBA No. 1 overall pick, Dallas Wings"
+  ]
+ },
+ "listing": {
+  "title": "2024-25 Panini Instant NIL #71 Azzi Fudd Auto 85/99 SGC 10 Auto 10 UConn"
+ },
+ "photos": [
+  "SGC-1094565-1.jpg",
+  "SGC-1094565-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-18",
+   "event": "ingested",
+   "lot": "lot-2026-12-17-wnba-7"
+  }
+ ],
+ "photo_checks": {
+  "SGC-1094565-1.jpg": {
+   "fp": "b0190a10246c2814bbd0a9d1bcd1bdd1b9d1be31bc11b851b409bd21b0089004",
+   "date": "2026-12-18",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2024-25 Panini Instant NIL ",
+    "issue": "71",
+    "grade": "10",
+    "cert": "1094565"
+   }
+  },
+  "SGC-1094565-2.jpg": {
+   "fp": "b89b9013b4e9b0e9bce5bce1bce1bce1b609b60bfce3f8a3f00bf803d013d005",
+   "date": "2026-12-18",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2024-25 Panini Instant NIL ",
+    "issue": "71",
+    "grade": "10",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

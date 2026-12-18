@@ -17,7 +17,7 @@ photos/<Series>/<Series>-<issue>_<Grader>-<grade>[_<Variant>]_<cert>/<SKU>-<n>.j
 This repo also holds the tools that turn these photos into eBay bulk uploads: see [CLAUDE.md](CLAUDE.md).
 Each book folder gets a `listing.json` (item details, price, upload status). Field requirements per eBay template: [docs/templates/](docs/templates/).
 
-## Books (180)
+## Books (187)
 
 | Series | Issue | Grade | Cert | Status | Folder |
 |---|---|---|---|---|---|
@@ -58,10 +58,12 @@ Each book folder gets a `listing.json` (item details, price, upload status). Fie
 | 2018 Rittenhouse WNBA | 78 | MNT 9 | 0000012022 | uploaded | [2018-Rittenhouse-WNBA-78_Kia-Nurse_MNT-9_0000012022](photos/2018-Rittenhouse-WNBA/2018-Rittenhouse-WNBA-78_Kia-Nurse_MNT-9_0000012022/) |
 | 2018 Rittenhouse WNBA | 96 | PSA 10 | 88464797 | uploaded | [2018-Rittenhouse-WNBA-96_Jordin-Canada_PSA-10_88464797](photos/2018-Rittenhouse-WNBA/2018-Rittenhouse-WNBA-96_Jordin-Canada_PSA-10_88464797/) |
 | 2023 Leaf Special Release | RS-67 | SGC 10 | 5870147 | exported | [2023-Leaf-Special-Release-RS-67_Paige-Bueckers_SGC-10_Rookie-Silver_5870147](photos/2023-Leaf-Special-Release/2023-Leaf-Special-Release-RS-67_Paige-Bueckers_SGC-10_Rookie-Silver_5870147/) |
+| 2023 Leaf Special Release | RS-67 | SGC 9.5 | 0995574 | new | [2023-Leaf-Special-Release-RS-67_Paige-Bueckers_SGC-9.5_Rookie-Silver_0995574](photos/2023-Leaf-Special-Release/2023-Leaf-Special-Release-RS-67_Paige-Bueckers_SGC-9.5_Rookie-Silver_0995574/) |
 | 2023-24 Bowman U Chrome | 90 | SGC 10 | 2231534 | exported | [2023-24-Bowman-U-Chrome-90_Paige-Bueckers_SGC-10_2231534](photos/2023-24-Bowman-U-Chrome/2023-24-Bowman-U-Chrome-90_Paige-Bueckers_SGC-10_2231534/) |
 | 2023-24 Bowman U Chrome | 90 | SGC 10 | 3499850 | exported | [2023-24-Bowman-U-Chrome-90_Paige-Bueckers_SGC-10_3499850](photos/2023-24-Bowman-U-Chrome/2023-24-Bowman-U-Chrome-90_Paige-Bueckers_SGC-10_3499850/) |
 | 2023-24 Bowman U Chrome | 90 | SGC 10 | 6206945 | exported | [2023-24-Bowman-U-Chrome-90_Paige-Bueckers_SGC-10_Pink-Refractor_6206945](photos/2023-24-Bowman-U-Chrome/2023-24-Bowman-U-Chrome-90_Paige-Bueckers_SGC-10_Pink-Refractor_6206945/) |
 | 2023-24 Bowman U Chrome | BK-16 | SGC 9 | 9535681 | exported | [2023-24-Bowman-U-Chrome-BK-16_Paige-Bueckers_SGC-9_The-Big-Kahuna_9535681](photos/2023-24-Bowman-U-Chrome/2023-24-Bowman-U-Chrome-BK-16_Paige-Bueckers_SGC-9_The-Big-Kahuna_9535681/) |
+| 2023-24 ONIT UConn | 25 | PSA 10 | 97507819 | new | [2023-24-ONIT-UConn-25_Paige-Bueckers_PSA-10_Icon-Series_97507819](photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-25_Paige-Bueckers_PSA-10_Icon-Series_97507819/) |
 | 2023-24 ONIT UConn | 25 | PSA 10 | 97507822 | exported | [2023-24-ONIT-UConn-25_Paige-Bueckers_PSA-10_Icon-Series_97507822](photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-25_Paige-Bueckers_PSA-10_Icon-Series_97507822/) |
 | 2023-24 ONIT UConn | 25 | SGC 8 | 4745787 | exported | [2023-24-ONIT-UConn-25_Paige-Bueckers_SGC-8_Icon-Series_4745787](photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-25_Paige-Bueckers_SGC-8_Icon-Series_4745787/) |
 | 2023-24 ONIT UConn | 25 | SGC 9.5 | 7292978 | exported | [2023-24-ONIT-UConn-25_Paige-Bueckers_SGC-9.5_Icon-Series_7292978](photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-25_Paige-Bueckers_SGC-9.5_Icon-Series_7292978/) |
@@ -72,6 +74,7 @@ Each book folder gets a `listing.json` (item details, price, upload status). Fie
 | 2023-24 ONIT UConn | 47 | SGC 9.5 | 3899608 | exported | [2023-24-ONIT-UConn-47_Paige-Bueckers_SGC-9.5_Holo-Gold_3899608](photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-47_Paige-Bueckers_SGC-9.5_Holo-Gold_3899608/) |
 | 2023-24 ONIT UConn | 52 | SGC 9 | 5800358 | exported | [2023-24-ONIT-UConn-52_Paige-Bueckers_SGC-9_Holo-Pink_5800358](photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-52_Paige-Bueckers_SGC-9_Holo-Pink_5800358/) |
 | 2023-24 ONIT UConn | 52 | SGC 9 | 9306178 | exported | [2023-24-ONIT-UConn-52_Paige-Bueckers_SGC-9_Holo-Pink_9306178](photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-52_Paige-Bueckers_SGC-9_Holo-Pink_9306178/) |
+| 2023-24 ONIT UConn | 55 | PSA 10 | 103861105 | new | [2023-24-ONIT-UConn-55_Paige-Bueckers_PSA-10_Icon-Series-Holo_103861105](photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-55_Paige-Bueckers_PSA-10_Icon-Series-Holo_103861105/) |
 | 2023-24 ONIT UConn | 55 | SGC 10 | 2346748 | exported | [2023-24-ONIT-UConn-55_Paige-Bueckers_SGC-10_Icon-Series-Holo_2346748](photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-55_Paige-Bueckers_SGC-10_Icon-Series-Holo_2346748/) |
 | 2023-24 ONIT UConn | 55 | SGC 8.5 | 5209245 | exported | [2023-24-ONIT-UConn-55_Paige-Bueckers_SGC-8.5_Icon-Series-Holo_5209245](photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-55_Paige-Bueckers_SGC-8.5_Icon-Series-Holo_5209245/) |
 | 2023-24 ONIT UConn | 55 | SGC 9 | 2277390 | exported | [2023-24-ONIT-UConn-55_Paige-Bueckers_SGC-9_Icon-Series-Holo_2277390](photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-55_Paige-Bueckers_SGC-9_Icon-Series-Holo_2277390/) |
@@ -86,19 +89,23 @@ Each book folder gets a `listing.json` (item details, price, upload status). Fie
 | 2024 Leaf Metal Women of Sport | PROMO03 | SGC 9 | 3847566 | exported | [2024-Leaf-Metal-Women-of-Sport-PROMO03_Paige-Bueckers_SGC-9_Promo_3847566](photos/2024-Leaf-Metal-Women-of-Sport/2024-Leaf-Metal-Women-of-Sport-PROMO03_Paige-Bueckers_SGC-9_Promo_3847566/) |
 | 2024 Leaf Metal Women of Sport | PROMO03 | SGC 9 | 9341253 | exported | [2024-Leaf-Metal-Women-of-Sport-PROMO03_Paige-Bueckers_SGC-9_Promo_9341253](photos/2024-Leaf-Metal-Women-of-Sport/2024-Leaf-Metal-Women-of-Sport-PROMO03_Paige-Bueckers_SGC-9_Promo_9341253/) |
 | 2024 Panini Instant WNBA | 204 | PSA 10 | 103704385 | exported | [2024-Panini-Instant-WNBA-204_Caitlin-Clark_PSA-10_103704385](photos/2024-Panini-Instant-WNBA/2024-Panini-Instant-WNBA-204_Caitlin-Clark_PSA-10_103704385/) |
+| 2024 Panini Instant WNBA | 204 | PSA 9 | 103704390 | new | [2024-Panini-Instant-WNBA-204_Caitlin-Clark_PSA-9_103704390](photos/2024-Panini-Instant-WNBA/2024-Panini-Instant-WNBA-204_Caitlin-Clark_PSA-9_103704390/) |
 | 2024 Panini NIL UConn | NNO | SGC 7 | 3962636 | exported | [2024-Panini-NIL-UConn-NNO_Paige-Bueckers_SGC-7_Blue-Jersey_3962636](photos/2024-Panini-NIL-UConn/2024-Panini-NIL-UConn-NNO_Paige-Bueckers_SGC-7_Blue-Jersey_3962636/) |
 | 2024 Panini NIL UConn | NNO | SGC 9 | 7399620 | exported | [2024-Panini-NIL-UConn-NNO_Paige-Bueckers_SGC-9_Blue-Jersey_7399620](photos/2024-Panini-NIL-UConn/2024-Panini-NIL-UConn-NNO_Paige-Bueckers_SGC-9_Blue-Jersey_7399620/) |
 | 2024 Panini NIL UConn | NNO | SGC 9.5 | 0950973 | exported | [2024-Panini-NIL-UConn-NNO_Paige-Bueckers_SGC-9.5_White-Jersey_0950973](photos/2024-Panini-NIL-UConn/2024-Panini-NIL-UConn-NNO_Paige-Bueckers_SGC-9.5_White-Jersey_0950973/) |
 | 2024 Panini NIL UConn | NNO | SGC 9.5 | 1624873 | exported | [2024-Panini-NIL-UConn-NNO_Paige-Bueckers_SGC-9.5_White-Jersey_1624873](photos/2024-Panini-NIL-UConn/2024-Panini-NIL-UConn-NNO_Paige-Bueckers_SGC-9.5_White-Jersey_1624873/) |
 | 2024 Panini Prizm WNBA | 145 | SGC 8.5 | 6433934 | exported | [2024-Panini-Prizm-WNBA-145_Caitlin-Clark_SGC-8.5_6433934](photos/2024-Panini-Prizm-WNBA/2024-Panini-Prizm-WNBA-145_Caitlin-Clark_SGC-8.5_6433934/) |
 | 2024 Panini Prizm WNBA | 146 | SGC 8.5 | 4423935 | exported | [2024-Panini-Prizm-WNBA-146_Nika-Muhl_SGC-8.5_4423935](photos/2024-Panini-Prizm-WNBA/2024-Panini-Prizm-WNBA-146_Nika-Muhl_SGC-8.5_4423935/) |
+| 2024 Panini Prizm WNBA | 146 | SGC 8.5 | 8565966 | new | [2024-Panini-Prizm-WNBA-146_Nika-Muhl_SGC-8.5_8565966](photos/2024-Panini-Prizm-WNBA/2024-Panini-Prizm-WNBA-146_Nika-Muhl_SGC-8.5_8565966/) |
 | 2024 Panini Prizm WNBA | 22 | SGC 8 | 0747238 | exported | [2024-Panini-Prizm-WNBA-22_Caitlin-Clark_SGC-8_0747238](photos/2024-Panini-Prizm-WNBA/2024-Panini-Prizm-WNBA-22_Caitlin-Clark_SGC-8_0747238/) |
+| 2024 Panini Prizm WNBA | 22 | SGC 9.5 | 5657301 | new | [2024-Panini-Prizm-WNBA-22_Caitlin-Clark_SGC-9.5_5657301](photos/2024-Panini-Prizm-WNBA/2024-Panini-Prizm-WNBA-22_Caitlin-Clark_SGC-9.5_5657301/) |
 | 2024 Panini Select WNBA | 72 | PSA 10 | 111199862 | exported | [2024-Panini-Select-WNBA-72_Caitlin-Clark_PSA-10_Concourse_111199862](photos/2024-Panini-Select-WNBA/2024-Panini-Select-WNBA-72_Caitlin-Clark_PSA-10_Concourse_111199862/) |
 | 2024 Panini Select WNBA | 72 | PSA 10 | 111199863 | exported | [2024-Panini-Select-WNBA-72_Caitlin-Clark_PSA-10_Concourse_111199863](photos/2024-Panini-Select-WNBA/2024-Panini-Select-WNBA-72_Caitlin-Clark_PSA-10_Concourse_111199863/) |
 | 2024 Prizm Draft Picks | 2 | PSA 10 | 110439281 | exported | [2024-Prizm-Draft-Picks-2_Paige-Bueckers_PSA-10_Rated-Prospect_110439281](photos/2024-Prizm-Draft-Picks/2024-Prizm-Draft-Picks-2_Paige-Bueckers_PSA-10_Rated-Prospect_110439281/) |
 | 2024-25 Bowman U Chrome | 37 | SGC 10 | 5966969 | exported | [2024-25-Bowman-U-Chrome-37_JuJu-Watkins_SGC-10_Green-Shimmer-Refractor_5966969](photos/2024-25-Bowman-U-Chrome/2024-25-Bowman-U-Chrome-37_JuJu-Watkins_SGC-10_Green-Shimmer-Refractor_5966969/) |
 | 2024-25 Bowman U Chrome | CI-16 | SGC 10 | 9790495 | exported | [2024-25-Bowman-U-Chrome-CI-16_JuJu-Watkins_SGC-10_Campus-Icons-Blue-Refractor_9790495](photos/2024-25-Bowman-U-Chrome/2024-25-Bowman-U-Chrome-CI-16_JuJu-Watkins_SGC-10_Campus-Icons-Blue-Refractor_9790495/) |
 | 2024-25 Bowman U Chrome | WP-18 | SGC 10 | 9906721 | exported | [2024-25-Bowman-U-Chrome-WP-18_JuJu-Watkins_SGC-10_Warriors-of-the-Paint-Xfractor_9906721](photos/2024-25-Bowman-U-Chrome/2024-25-Bowman-U-Chrome-WP-18_JuJu-Watkins_SGC-10_Warriors-of-the-Paint-Xfractor_9906721/) |
+| 2024-25 Panini Instant NIL | 71 | SGC 10 | 1094565 | new | [2024-25-Panini-Instant-NIL-71_Azzi-Fudd_SGC-10_Auto-85of99_1094565](photos/2024-25-Panini-Instant-NIL/2024-25-Panini-Instant-NIL-71_Azzi-Fudd_SGC-10_Auto-85of99_1094565/) |
 | Action Comics | 684 | CGC 8.5 | 4402566012 | uploaded | [Action-Comics-684_CGC-8.5_4402566012](photos/Action-Comics/Action-Comics-684_CGC-8.5_4402566012/) |
 | Alpha Flight | 11 | CGC 8.5 | 4395366015 | uploaded | [Alpha-Flight-11_CGC-8.5_4395366015](photos/Alpha-Flight/Alpha-Flight-11_CGC-8.5_4395366015/) |
 | Avengers | 221 | CGC 4.0 | (unreadable) | hold | [Avengers-221_CGC-4.0_Newsstand_AVENGERS221-4.0](photos/Avengers/Avengers-221_CGC-4.0_Newsstand_AVENGERS221-4.0/) |

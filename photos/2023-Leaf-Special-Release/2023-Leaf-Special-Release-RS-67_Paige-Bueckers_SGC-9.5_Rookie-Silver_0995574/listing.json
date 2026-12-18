@@ -1,0 +1,78 @@
+{
+ "sku": "SGC-0995574",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-17-wnba-7",
+ "item": {
+  "sport": "Basketball",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "player": "Paige Bueckers",
+  "team": [
+   "UConn Huskies"
+  ],
+  "autographed": false,
+  "manufacturer": "Leaf",
+  "series": "2023 Leaf Special Release",
+  "set": "2023 Leaf Special Release",
+  "season": "2023",
+  "year": "2023",
+  "issue": "RS-67",
+  "parallel": "Silver",
+  "features": [
+   "Rookie",
+   "Parallel/Variety"
+  ],
+  "grader": "SGC",
+  "grade": "9.5",
+  "cert": "0995574",
+  "variant_tag": "Rookie-Silver",
+  "key_notes": [
+   "Rookie Silver (Leaf Draft design back)",
+   "College card from her UConn Huskies career; 2025 WNBA No. 1 overall pick, Dallas Wings"
+  ]
+ },
+ "listing": {
+  "title": "2023 Leaf Special Release #RS-67 Paige Bueckers Rookie Silver SGC 9.5 MT+ UConn"
+ },
+ "photos": [
+  "SGC-0995574-1.jpg",
+  "SGC-0995574-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-18",
+   "event": "ingested",
+   "lot": "lot-2026-12-17-wnba-7"
+  }
+ ],
+ "photo_checks": {
+  "SGC-0995574-1.jpg": {
+   "fp": "e00560254015606571057095730ff30cf18d798d798d700d740df048a01a803a",
+   "date": "2026-12-18",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2023 Leaf Special Release ",
+    "issue": "RS-67",
+    "grade": "9.5",
+    "cert": "0995574"
+   }
+  },
+  "SGC-0995574-2.jpg": {
+   "fp": "602560376007606579057895fa86fa8cf88dfd0dbd0db00db00db008c038800c",
+   "date": "2026-12-18",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2023 Leaf Special Release ",
+    "issue": "RS-67",
+    "grade": "9.5",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

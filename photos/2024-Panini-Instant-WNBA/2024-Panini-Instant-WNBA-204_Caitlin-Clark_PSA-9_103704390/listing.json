@@ -1,0 +1,78 @@
+{
+ "sku": "PSA-103704390",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-17-wnba-7",
+ "item": {
+  "sport": "Basketball",
+  "league": "WNBA",
+  "player": "Caitlin Clark",
+  "team": [
+   "Indiana Fever"
+  ],
+  "autographed": false,
+  "manufacturer": "Panini",
+  "series": "2024 Panini Instant WNBA",
+  "set": "2024-25 Panini Instant WNBA",
+  "season": "2024",
+  "year": "2024",
+  "issue": "204",
+  "parallel": "[Base]",
+  "features": [
+   "Rookie"
+  ],
+  "grader": "PSA",
+  "grade": "9",
+  "cert": "103704390",
+  "variant_tag": null,
+  "key_notes": [
+   "2024 Rookie card",
+   "Sept. 8, 2024: Clark works overtime in win vs. Atlanta",
+   "Print run 6,675"
+  ]
+ },
+ "listing": {
+  "title": "2024 Panini Instant WNBA #204 Caitlin Clark Rookie RC PSA 9 Mint Indiana Fever"
+ },
+ "photos": [
+  "PSA-103704390-1.jpg",
+  "PSA-103704390-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-18",
+   "event": "ingested",
+   "lot": "lot-2026-12-17-wnba-7"
+  }
+ ],
+ "photo_checks": {
+  "PSA-103704390-1.jpg": {
+   "fp": "c032c01260267046788468c76c4766466e466646f24ef84ef00ee00cb00cc014",
+   "date": "2026-12-18",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2024 Panini Instant WNBA ",
+    "issue": "204",
+    "grade": "9",
+    "cert": "103704390"
+   }
+  },
+  "PSA-103704390-2.jpg": {
+   "fp": "6010601240766026788579877147f886fa26f466b066b14eb00cb20cb00d901d",
+   "date": "2026-12-18",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2024 Panini Instant WNBA ",
+    "issue": "204",
+    "grade": "9",
+    "cert": "103704390"
+   }
+  }
+ }
+}
