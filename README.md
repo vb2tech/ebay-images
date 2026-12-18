@@ -17,7 +17,7 @@ photos/<Series>/<Series>-<issue>_<Grader>-<grade>[_<Variant>]_<cert>/<SKU>-<n>.j
 This repo also holds the tools that turn these photos into eBay bulk uploads: see [CLAUDE.md](CLAUDE.md).
 Each book folder gets a `listing.json` (item details, price, upload status). Field requirements per eBay template: [docs/templates/](docs/templates/).
 
-## Books (187)
+## Books (191)
 
 | Series | Issue | Grade | Cert | Status | Folder |
 |---|---|---|---|---|---|
@@ -97,6 +97,8 @@ Each book folder gets a `listing.json` (item details, price, upload status). Fie
 | 2024 Panini Prizm WNBA | 145 | SGC 8.5 | 6433934 | exported | [2024-Panini-Prizm-WNBA-145_Caitlin-Clark_SGC-8.5_6433934](photos/2024-Panini-Prizm-WNBA/2024-Panini-Prizm-WNBA-145_Caitlin-Clark_SGC-8.5_6433934/) |
 | 2024 Panini Prizm WNBA | 146 | SGC 8.5 | 4423935 | exported | [2024-Panini-Prizm-WNBA-146_Nika-Muhl_SGC-8.5_4423935](photos/2024-Panini-Prizm-WNBA/2024-Panini-Prizm-WNBA-146_Nika-Muhl_SGC-8.5_4423935/) |
 | 2024 Panini Prizm WNBA | 146 | SGC 8.5 | 8565966 | new | [2024-Panini-Prizm-WNBA-146_Nika-Muhl_SGC-8.5_8565966](photos/2024-Panini-Prizm-WNBA/2024-Panini-Prizm-WNBA-146_Nika-Muhl_SGC-8.5_8565966/) |
+| 2024 Panini Prizm WNBA | 147 | SGC 8.5 | 2501717 | new | [2024-Panini-Prizm-WNBA-147_Angel-Reese_SGC-8.5_2501717](photos/2024-Panini-Prizm-WNBA/2024-Panini-Prizm-WNBA-147_Angel-Reese_SGC-8.5_2501717/) |
+| 2024 Panini Prizm WNBA | 147 | SGC 9 | 7713821 | new | [2024-Panini-Prizm-WNBA-147_Angel-Reese_SGC-9_7713821](photos/2024-Panini-Prizm-WNBA/2024-Panini-Prizm-WNBA-147_Angel-Reese_SGC-9_7713821/) |
 | 2024 Panini Prizm WNBA | 22 | SGC 8 | 0747238 | exported | [2024-Panini-Prizm-WNBA-22_Caitlin-Clark_SGC-8_0747238](photos/2024-Panini-Prizm-WNBA/2024-Panini-Prizm-WNBA-22_Caitlin-Clark_SGC-8_0747238/) |
 | 2024 Panini Prizm WNBA | 22 | SGC 9.5 | 5657301 | new | [2024-Panini-Prizm-WNBA-22_Caitlin-Clark_SGC-9.5_5657301](photos/2024-Panini-Prizm-WNBA/2024-Panini-Prizm-WNBA-22_Caitlin-Clark_SGC-9.5_5657301/) |
 | 2024 Panini Select WNBA | 72 | PSA 10 | 111199862 | exported | [2024-Panini-Select-WNBA-72_Caitlin-Clark_PSA-10_Concourse_111199862](photos/2024-Panini-Select-WNBA/2024-Panini-Select-WNBA-72_Caitlin-Clark_PSA-10_Concourse_111199862/) |
@@ -105,6 +107,8 @@ Each book folder gets a `listing.json` (item details, price, upload status). Fie
 | 2024-25 Bowman U Chrome | 37 | SGC 10 | 5966969 | exported | [2024-25-Bowman-U-Chrome-37_JuJu-Watkins_SGC-10_Green-Shimmer-Refractor_5966969](photos/2024-25-Bowman-U-Chrome/2024-25-Bowman-U-Chrome-37_JuJu-Watkins_SGC-10_Green-Shimmer-Refractor_5966969/) |
 | 2024-25 Bowman U Chrome | CI-16 | SGC 10 | 9790495 | exported | [2024-25-Bowman-U-Chrome-CI-16_JuJu-Watkins_SGC-10_Campus-Icons-Blue-Refractor_9790495](photos/2024-25-Bowman-U-Chrome/2024-25-Bowman-U-Chrome-CI-16_JuJu-Watkins_SGC-10_Campus-Icons-Blue-Refractor_9790495/) |
 | 2024-25 Bowman U Chrome | WP-18 | SGC 10 | 9906721 | exported | [2024-25-Bowman-U-Chrome-WP-18_JuJu-Watkins_SGC-10_Warriors-of-the-Paint-Xfractor_9906721](photos/2024-25-Bowman-U-Chrome/2024-25-Bowman-U-Chrome-WP-18_JuJu-Watkins_SGC-10_Warriors-of-the-Paint-Xfractor_9906721/) |
+| 2024-25 Panini Instant NIL | 71 | SGC 10 | 6787409 | new | [2024-25-Panini-Instant-NIL-71_Azzi-Fudd_SGC-10_Auto-57of99_6787409](photos/2024-25-Panini-Instant-NIL/2024-25-Panini-Instant-NIL-71_Azzi-Fudd_SGC-10_Auto-57of99_6787409/) |
+| 2024-25 Panini Instant NIL | 71 | SGC 10 | 5875658 | new | [2024-25-Panini-Instant-NIL-71_Azzi-Fudd_SGC-10_Auto-77of99_5875658](photos/2024-25-Panini-Instant-NIL/2024-25-Panini-Instant-NIL-71_Azzi-Fudd_SGC-10_Auto-77of99_5875658/) |
 | 2024-25 Panini Instant NIL | 71 | SGC 10 | 1094565 | new | [2024-25-Panini-Instant-NIL-71_Azzi-Fudd_SGC-10_Auto-85of99_1094565](photos/2024-25-Panini-Instant-NIL/2024-25-Panini-Instant-NIL-71_Azzi-Fudd_SGC-10_Auto-85of99_1094565/) |
 | Action Comics | 684 | CGC 8.5 | 4402566012 | uploaded | [Action-Comics-684_CGC-8.5_4402566012](photos/Action-Comics/Action-Comics-684_CGC-8.5_4402566012/) |
 | Alpha Flight | 11 | CGC 8.5 | 4395366015 | uploaded | [Alpha-Flight-11_CGC-8.5_4395366015](photos/Alpha-Flight/Alpha-Flight-11_CGC-8.5_4395366015/) |

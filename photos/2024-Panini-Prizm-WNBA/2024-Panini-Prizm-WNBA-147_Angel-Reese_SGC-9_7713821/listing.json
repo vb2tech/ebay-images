@@ -1,0 +1,76 @@
+{
+ "sku": "SGC-7713821",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-17-wnba-4",
+ "item": {
+  "sport": "Basketball",
+  "league": "WNBA",
+  "player": "Angel Reese",
+  "team": [
+   "Chicago Sky"
+  ],
+  "autographed": false,
+  "manufacturer": "Panini",
+  "series": "2024 Panini Prizm WNBA",
+  "set": "2024 Panini Prizm WNBA",
+  "season": "2024",
+  "year": "2024",
+  "issue": "147",
+  "parallel": "[Base]",
+  "features": [
+   "Rookie",
+   "Base Set"
+  ],
+  "grader": "SGC",
+  "grade": "9",
+  "cert": "7713821",
+  "key_notes": [
+   "Rookie card (RC), Chicago Sky"
+  ]
+ },
+ "listing": {
+  "title": "2024 Panini Prizm WNBA #147 Angel Reese Rookie RC SGC 9 MT Chicago Sky"
+ },
+ "photos": [
+  "SGC-7713821-1.jpg",
+  "SGC-7713821-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-18",
+   "event": "ingested",
+   "lot": "lot-2026-12-17-wnba-4"
+  }
+ ],
+ "photo_checks": {
+  "SGC-7713821-1.jpg": {
+   "fp": "c03cd16cf898f398f3b8f09af452f09aa992ac92bcf09ed09ff89c219ef1aff9",
+   "date": "2026-12-18",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2024 Panini Prizm WNBA ",
+    "issue": "147",
+    "grade": "9",
+    "cert": "7713821"
+   }
+  },
+  "SGC-7713821-2.jpg": {
+   "fp": "6000110b629340927c0a7142f10afa06f0c6f446f346f006b006b0159015c03d",
+   "date": "2026-12-18",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2024 Panini Prizm WNBA ",
+    "issue": "147",
+    "grade": "9",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}
