@@ -1,0 +1,79 @@
+{
+ "batch": "2026-12-17_cards-261328_11",
+ "group": "cards-261328",
+ "action": "Add",
+ "file": "uploads/2026-12-17_cards-261328_11/2026-12-17_cards-261328_11.xlsx",
+ "validated_xlsx": "uploads/2026-12-17_cards-261328_11/2026-12-17_cards-261328_11.xlsx",
+ "verdict": "PASS",
+ "plain_csv": "uploads/2026-12-17_cards-261328_11/2026-12-17_cards-261328_11.csv",
+ "items": [
+  {
+   "sku": "PSA-97507819",
+   "title": "2023-24 ONIT UConn #25 Paige Bueckers Icon Series PSA 10 Gem Mint Dallas Wings",
+   "price": 255.99,
+   "folder": "photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-25_Paige-Bueckers_PSA-10_Icon-Series_97507819"
+  },
+  {
+   "sku": "PSA-103861105",
+   "title": "2023-24 ONIT UConn #55 Paige Bueckers Icon Series Holo PSA 10 Gem MT Wings",
+   "price": 287.99,
+   "folder": "photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-55_Paige-Bueckers_PSA-10_Icon-Series-Holo_103861105"
+  },
+  {
+   "sku": "SGC-0995574",
+   "title": "2023 Leaf Special Release #RS-67 Paige Bueckers Rookie Silver SGC 9.5 MT+ UConn",
+   "price": 49.99,
+   "folder": "photos/2023-Leaf-Special-Release/2023-Leaf-Special-Release-RS-67_Paige-Bueckers_SGC-9.5_Rookie-Silver_0995574"
+  },
+  {
+   "sku": "SGC-6787409",
+   "title": "2024-25 Panini Instant NIL #71 Azzi Fudd Auto 57/99 SGC 10 Auto 10 UConn",
+   "price": 720.99,
+   "folder": "photos/2024-25-Panini-Instant-NIL/2024-25-Panini-Instant-NIL-71_Azzi-Fudd_SGC-10_Auto-57of99_6787409"
+  },
+  {
+   "sku": "SGC-5875658",
+   "title": "2024-25 Panini Instant NIL #71 Azzi Fudd Auto 77/99 SGC 10 Gem Mint UConn",
+   "price": 600.99,
+   "folder": "photos/2024-25-Panini-Instant-NIL/2024-25-Panini-Instant-NIL-71_Azzi-Fudd_SGC-10_Auto-77of99_5875658"
+  },
+  {
+   "sku": "SGC-1094565",
+   "title": "2024-25 Panini Instant NIL #71 Azzi Fudd Auto 85/99 SGC 10 Auto 10 UConn",
+   "price": 640.99,
+   "folder": "photos/2024-25-Panini-Instant-NIL/2024-25-Panini-Instant-NIL-71_Azzi-Fudd_SGC-10_Auto-85of99_1094565"
+  },
+  {
+   "sku": "PSA-103704390",
+   "title": "2024 Panini Instant WNBA #204 Caitlin Clark Rookie RC PSA 9 Mint Indiana Fever",
+   "price": 64.99,
+   "folder": "photos/2024-Panini-Instant-WNBA/2024-Panini-Instant-WNBA-204_Caitlin-Clark_PSA-9_103704390"
+  },
+  {
+   "sku": "SGC-8565966",
+   "title": "2024 Panini Prizm WNBA #146 Nika Muhl Rookie RC SGC 8.5 NM-MT+ Seattle Storm",
+   "price": 19.99,
+   "folder": "photos/2024-Panini-Prizm-WNBA/2024-Panini-Prizm-WNBA-146_Nika-Muhl_SGC-8.5_8565966"
+  },
+  {
+   "sku": "SGC-2501717",
+   "title": "2024 Panini Prizm WNBA #147 Angel Reese Rookie RC SGC 8.5 NM-MT+ Chicago Sky",
+   "price": 19.99,
+   "folder": "photos/2024-Panini-Prizm-WNBA/2024-Panini-Prizm-WNBA-147_Angel-Reese_SGC-8.5_2501717"
+  },
+  {
+   "sku": "SGC-7713821",
+   "title": "2024 Panini Prizm WNBA #147 Angel Reese Rookie RC SGC 9 MT Chicago Sky",
+   "price": 24.99,
+   "folder": "photos/2024-Panini-Prizm-WNBA/2024-Panini-Prizm-WNBA-147_Angel-Reese_SGC-9_7713821"
+  },
+  {
+   "sku": "SGC-5657301",
+   "title": "2024 Panini Prizm WNBA #22 Caitlin Clark Rookie RC SGC 9.5 MT+ Indiana Fever",
+   "price": 77.99,
+   "folder": "photos/2024-Panini-Prizm-WNBA/2024-Panini-Prizm-WNBA-22_Caitlin-Clark_SGC-9.5_5657301"
+  }
+ ],
+ "shipping_profile": "(legacy columns)",
+ "schedule_gmt": null
+}

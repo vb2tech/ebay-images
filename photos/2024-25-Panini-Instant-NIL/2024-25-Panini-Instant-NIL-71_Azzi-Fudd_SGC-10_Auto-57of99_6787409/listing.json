@@ -1,7 +1,7 @@
 {
  "sku": "SGC-6787409",
  "template": "cards-261328",
- "status": "priced",
+ "status": "exported",
  "lot": "lot-2026-12-17-wnba-4",
  "item": {
   "sport": "Basketball",
@@ -68,6 +68,12 @@
    "date": "2026-12-18",
    "event": "price_approved",
    "price": 720.99
+  },
+  {
+   "date": "2026-12-18",
+   "event": "exported",
+   "batch": "2026-12-17_cards-261328_11",
+   "action": "Add"
   }
  ],
  "photo_checks": {

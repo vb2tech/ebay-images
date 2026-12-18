@@ -1,7 +1,7 @@
 {
  "sku": "PSA-97507819",
  "template": "cards-261328",
- "status": "priced",
+ "status": "exported",
  "lot": "lot-2026-12-17-wnba-7",
  "item": {
   "sport": "Basketball",
@@ -61,6 +61,12 @@
    "date": "2026-12-18",
    "event": "price_approved",
    "price": 255.99
+  },
+  {
+   "date": "2026-12-18",
+   "event": "exported",
+   "batch": "2026-12-17_cards-261328_11",
+   "action": "Add"
   }
  ],
  "photo_checks": {
