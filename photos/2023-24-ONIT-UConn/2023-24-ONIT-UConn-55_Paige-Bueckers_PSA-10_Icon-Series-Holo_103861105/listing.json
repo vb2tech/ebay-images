@@ -38,13 +38,23 @@
   "PSA-103861105-1.jpg",
   "PSA-103861105-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 179.99,
+  "confidence": "low",
+  "basis": "Seller priced SGC 10 of #55 at $179.99; PSA 10 sold $35-160 in 2026, live PSA 10 ask $159.99",
+  "proposed_at": "2026-12-18"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-18",
    "event": "ingested",
    "lot": "lot-2026-12-17-wnba-7"
+  },
+  {
+   "date": "2026-12-18",
+   "event": "price_proposed",
+   "price": 179.99
   }
  ],
  "photo_checks": {

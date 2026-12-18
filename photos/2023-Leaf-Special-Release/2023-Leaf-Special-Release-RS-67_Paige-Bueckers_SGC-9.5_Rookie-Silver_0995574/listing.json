@@ -38,13 +38,23 @@
   "SGC-0995574-1.jpg",
   "SGC-0995574-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 49.99,
+  "confidence": "low",
+  "basis": "Seller priced the SGC 10 copy at $59.99; CGC/CCG 10 sold $5-26",
+  "proposed_at": "2026-12-18"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-18",
    "event": "ingested",
    "lot": "lot-2026-12-17-wnba-7"
+  },
+  {
+   "date": "2026-12-18",
+   "event": "price_proposed",
+   "price": 49.99
   }
  ],
  "photo_checks": {

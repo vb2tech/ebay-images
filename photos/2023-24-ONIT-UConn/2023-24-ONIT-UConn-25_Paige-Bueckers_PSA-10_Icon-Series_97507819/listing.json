@@ -37,13 +37,23 @@
   "PSA-97507819-1.jpg",
   "PSA-97507819-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 159.99,
+  "confidence": "medium",
+  "basis": "Matches seller's approved price for the same card PSA-97507822 ($159.99)",
+  "proposed_at": "2026-12-18"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-18",
    "event": "ingested",
    "lot": "lot-2026-12-17-wnba-7"
+  },
+  {
+   "date": "2026-12-18",
+   "event": "price_proposed",
+   "price": 159.99
   }
  ],
  "photo_checks": {
