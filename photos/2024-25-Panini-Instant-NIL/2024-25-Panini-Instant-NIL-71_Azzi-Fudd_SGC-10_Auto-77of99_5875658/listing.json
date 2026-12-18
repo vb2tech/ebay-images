@@ -44,7 +44,7 @@
   "confidence": "low",
   "basis": "No auto grade on label, so a step under the Auto 10 copies; ungraded /99 auto listed $149.95",
   "proposed_at": "2026-12-18",
-  "final": 487.99,
+  "final": 600.99,
   "approved_at": "2026-12-18"
  },
  "needs_review": [],
@@ -63,6 +63,11 @@
    "date": "2026-12-18",
    "event": "price_approved",
    "price": 487.99
+  },
+  {
+   "date": "2026-12-18",
+   "event": "price_approved",
+   "price": 600.99
   }
  ],
  "photo_checks": {

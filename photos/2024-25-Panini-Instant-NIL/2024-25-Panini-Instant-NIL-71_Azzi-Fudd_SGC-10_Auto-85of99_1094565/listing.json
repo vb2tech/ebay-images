@@ -44,7 +44,7 @@
   "confidence": "low",
   "basis": "No graded sales found; ungraded /99 auto listed $149.95 (Amazon); SGC 10 / Auto 10 premium",
   "proposed_at": "2026-12-18",
-  "final": 520.99,
+  "final": 640.99,
   "approved_at": "2026-12-18"
  },
  "needs_review": [],
@@ -63,6 +63,11 @@
    "date": "2026-12-18",
    "event": "price_approved",
    "price": 520.99
+  },
+  {
+   "date": "2026-12-18",
+   "event": "price_approved",
+   "price": 640.99
   }
  ],
  "photo_checks": {

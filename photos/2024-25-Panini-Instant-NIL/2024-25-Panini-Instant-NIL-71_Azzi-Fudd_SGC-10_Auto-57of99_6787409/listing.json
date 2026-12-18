@@ -44,7 +44,7 @@
   "confidence": "low",
   "basis": "Same as 85/99 SGC 10/Auto 10 proposal; no graded sales found; ungraded /99 auto listed $149.95",
   "proposed_at": "2026-12-18",
-  "final": 585.99,
+  "final": 720.99,
   "approved_at": "2026-12-18"
  },
  "needs_review": [],
@@ -63,6 +63,11 @@
    "date": "2026-12-18",
    "event": "price_approved",
    "price": 585.99
+  },
+  {
+   "date": "2026-12-18",
+   "event": "price_approved",
+   "price": 720.99
   }
  ],
  "photo_checks": {
