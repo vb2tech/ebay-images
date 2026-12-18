@@ -36,13 +36,23 @@
   "SGC-7713821-1.jpg",
   "SGC-7713821-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 24.99,
+  "confidence": "low",
+  "basis": "Base #147 raw listed ~$1.50-1.88; no SGC 9 sales found; graded floor pricing",
+  "proposed_at": "2026-12-18"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-18",
    "event": "ingested",
    "lot": "lot-2026-12-17-wnba-4"
+  },
+  {
+   "date": "2026-12-18",
+   "event": "price_proposed",
+   "price": 24.99
   }
  ],
  "photo_checks": {

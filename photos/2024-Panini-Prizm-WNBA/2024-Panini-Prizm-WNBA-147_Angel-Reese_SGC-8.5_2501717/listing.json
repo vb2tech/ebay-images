@@ -36,13 +36,23 @@
   "SGC-2501717-1.jpg",
   "SGC-2501717-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 19.99,
+  "confidence": "low",
+  "basis": "Base #147 raw listed ~$1.50-1.88; no SGC 8.5 sales found; matches the seller's $19.99 SGC 8.5 Muhl",
+  "proposed_at": "2026-12-18"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-18",
    "event": "ingested",
    "lot": "lot-2026-12-17-wnba-4"
+  },
+  {
+   "date": "2026-12-18",
+   "event": "price_proposed",
+   "price": 19.99
   }
  ],
  "photo_checks": {
