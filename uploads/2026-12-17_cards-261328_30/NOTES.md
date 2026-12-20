@@ -1,0 +1,1 @@
+- 2026-12-19: seller confirms no rows rejected; eBay results file no longer available
