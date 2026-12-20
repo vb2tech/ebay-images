@@ -42,7 +42,12 @@
   "RAW-261219-07-1.jpg",
   "RAW-261219-07-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 79.99,
+  "confidence": "low",
+  "basis": "jumbo jersey auto /99; comps as #6 with jumbo premium",
+  "proposed_at": "2026-12-20"
+ },
  "needs_review": [
   "serial: photo was upside down, ask seller"
  ],
@@ -51,6 +56,11 @@
    "date": "2026-12-20",
    "event": "ingested",
    "lot": "lot-2026-12-19-raw-amoore-12"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 79.99
   }
  ],
  "photo_checks": {

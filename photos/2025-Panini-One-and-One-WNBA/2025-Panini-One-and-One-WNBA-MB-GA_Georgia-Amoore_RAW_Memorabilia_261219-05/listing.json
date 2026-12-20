@@ -42,7 +42,12 @@
   "RAW-261219-05-1.jpg",
   "RAW-261219-05-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 34.99,
+  "confidence": "low",
+  "basis": "as #4 plus last-of-run 99/99 premium",
+  "proposed_at": "2026-12-20"
+ },
  "needs_review": [
   "serial: photo blurry, ask seller"
  ],
@@ -51,6 +56,11 @@
    "date": "2026-12-20",
    "event": "ingested",
    "lot": "lot-2026-12-19-raw-amoore-12"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 34.99
   }
  ],
  "photo_checks": {

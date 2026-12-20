@@ -107,7 +107,7 @@ footer{font-size:13px;color:var(--mute)}
   <div class="eyebrow">Ebay Listing creation · project map</div>
   <h1>eBay Listing Ecosystem</h1>
   <p class="lede">Photos of graded comics and sports cards go in; a validated eBay bulk upload file comes out. This page lists every skill, what each new chat can reach, where item data lives, and what's still open. It's updated whenever the pipeline changes.</p>
-  <div class="meta"><span>Version <span class="mono">0.22</span></span><span>Updated <span class="mono">2026-12-19</span></span><span>Repo <span class="mono">vb2tech/ebay-images</span></span></div>
+  <div class="meta"><span>Version <span class="mono">0.23</span></span><span>Updated <span class="mono">2026-12-19</span></span><span>Repo <span class="mono">vb2tech/ebay-images</span></span></div>
 </header>
 
 <div class="stats" aria-label="Current numbers">
@@ -263,6 +263,7 @@ footer{font-size:13px;color:var(--mute)}
 <section class="slab" aria-labelledby="log-h">
   <div class="band"><h2 id="log-h">Changelog</h2><span class="tag">newest first</span></div>
   <div class="body log">
+    <div><time>2026-12-19</time><span><b>Raw (ungraded) cards</b> now use the same pipeline: grader <code>RAW</code>, SKU <code>RAW-&lt;yymmdd&gt;-&lt;nn&gt;</code>, condition <code>4000-Ungraded</code> with a Card Condition (default Near mint or better), serial number in place of a cert for the photo check. First lot: 12 raw Georgia Amoore rookies (2025 One and One, 2025 Impeccable) ingested, photos trimmed, prices proposed; waiting for costs.</span></div>
     <div><time>2026-12-19</time><span>eBay results for the 42-card batch: <b>35 live</b> (item numbers saved), <b>7 failed</b> with error 240 "listing multiple cards". All 7 were Nykesha Sales titles ending "CT Sun": eBay reads "CT" as a card count. Retitled with "Connecticut Sun" and rebuilt as batch <code>2026-12-19_cards-261328_7retry</code>: strict PASS, 0 warnings. The validator now fails count words (ct, lot, cards, set of, bundle, 2x) in card titles, and the list-graded-cards skill records the rule.</span></div>
     <div><time>2026-12-19</time><span>The seller confirmed batches <code>2026-12-13_cards-261328_bueckers23</code> (23) and <code>2026-12-12_cards-261328_1</code> (1) are uploaded: marked <b>uploaded</b> (190 items on eBay). The 42-card batch <code>2026-12-19_cards-261328_42</code> is not uploaded yet.</span></div>
     <div><time>2026-12-19</time><span>The seller uploaded batch <code>2026-12-17_cards-261328_30</code> on 2026-12-18 with no rows rejected (the results file is no longer available): all 30 cards marked <b>uploaded</b> (166 items on eBay).</span></div>

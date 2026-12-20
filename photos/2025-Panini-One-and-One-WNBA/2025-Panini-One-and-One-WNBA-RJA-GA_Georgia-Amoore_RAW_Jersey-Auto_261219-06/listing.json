@@ -42,7 +42,12 @@
   "RAW-261219-06-1.jpg",
   "RAW-261219-06-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 69.99,
+  "confidence": "low",
+  "basis": "no direct sales; Amoore Leaf Metal RC auto /69 asks $64.99; One and One RJA /99 of other rookies sell $20-$177",
+  "proposed_at": "2026-12-20"
+ },
  "needs_review": [
   "serial: printed sideways, ask seller"
  ],
@@ -51,6 +56,11 @@
    "date": "2026-12-20",
    "event": "ingested",
    "lot": "lot-2026-12-19-raw-amoore-12"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 69.99
   }
  ],
  "photo_checks": {

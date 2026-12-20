@@ -43,7 +43,12 @@
   "RAW-261219-03-1.jpg",
   "RAW-261219-03-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 39.99,
+  "confidence": "low",
+  "basis": "no direct sales; One and One RC jersey cards /49 list $30-$85",
+  "proposed_at": "2026-12-20"
+ },
  "needs_review": [
   "serial: photo blurry, ask seller"
  ],
@@ -52,6 +57,11 @@
    "date": "2026-12-20",
    "event": "ingested",
    "lot": "lot-2026-12-19-raw-amoore-12"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 39.99
   }
  ],
  "photo_checks": {

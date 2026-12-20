@@ -41,13 +41,23 @@
   "RAW-261219-12-1.jpg",
   "RAW-261219-12-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 49.99,
+  "confidence": "low",
+  "basis": "Impeccable base RCs /75 of 2025 rookies list $12.99-$60",
+  "proposed_at": "2026-12-20"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-20",
    "event": "ingested",
    "lot": "lot-2026-12-19-raw-amoore-12"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 49.99
   }
  ],
  "photo_checks": {
