@@ -43,13 +43,23 @@
   "RAW-261220-03-1.jpg",
   "RAW-261220-03-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 9.99,
+  "confidence": "medium",
+  "basis": "Amoore 2025 Prizm #103 Blue /199 sold $5.00-$12.50 (Apr-May 2026), Red /299 sold $4.25-$8.00 (SCI)",
+  "proposed_at": "2026-12-20"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-20",
    "event": "ingested",
    "lot": "lot-2026-12-20-raw-amoore-prizm-10"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 9.99
   }
  ],
  "photo_checks": {
