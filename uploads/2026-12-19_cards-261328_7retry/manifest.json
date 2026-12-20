@@ -51,5 +51,17 @@
   }
  ],
  "shipping_profile": "(legacy columns)",
- "schedule_gmt": null
+ "schedule_gmt": null,
+ "uploaded": [
+  "SGC-3766495",
+  "SGC-7568452",
+  "SGC-7769404",
+  "SGC-0567073",
+  "SGC-2221797",
+  "SGC-2415962",
+  "SGC-8888869"
+ ],
+ "failed": [],
+ "confirmed_at": "2026-12-20",
+ "upload_note": "seller reports the 7 retitled cards uploaded 2026-12-19; no results file shared"
 }

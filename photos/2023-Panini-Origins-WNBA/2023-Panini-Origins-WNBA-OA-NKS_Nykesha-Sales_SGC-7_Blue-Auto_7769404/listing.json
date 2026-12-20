@@ -1,7 +1,7 @@
 {
  "sku": "SGC-7769404",
  "template": "cards-261328",
- "status": "exported",
+ "status": "uploaded",
  "lot": "lot-2026-12-19-wnba-10d",
  "item": {
   "sport": "Basketball",
@@ -89,6 +89,12 @@
    "event": "exported",
    "batch": "2026-12-19_cards-261328_7retry",
    "action": "Add"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "uploaded",
+   "batch": "2026-12-19_cards-261328_7retry",
+   "note": "seller reports the 7 retitled cards uploaded 2026-12-19; no results file shared"
   }
  ],
  "photo_checks": {
