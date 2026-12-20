@@ -1,7 +1,7 @@
 {
  "sku": "PSA-27290490",
  "template": "cards-261328",
- "status": "uploaded",
+ "status": "exported",
  "lot": "lot-2026-12-19-wnba-10",
  "item": {
   "sport": "Basketball",
@@ -67,12 +67,6 @@
    "event": "exported",
    "batch": "2026-12-19_cards-261328_42",
    "action": "Add"
-  },
-  {
-   "date": "2026-12-20",
-   "event": "uploaded",
-   "batch": "2026-12-19_cards-261328_42",
-   "note": "seller confirms uploaded (reported 2026-12-19, 'everything has been uploaded'); no results file"
   }
  ],
  "photo_checks": {
