@@ -71,7 +71,7 @@
  ],
  "photo_checks": {
   "SGC-3766495-1.jpg": {
-   "fp": "e271d279b5a5f4a5b4e5b0e5f175ea51e8b1e9f171f151f15ff95621d7f9aff9",
+   "fp": "833e6b2a6dd964796469616960696a4c684cf8f8b1f8b1d8affeb618b37a8dfe",
    "date": "2026-12-20",
    "method": "label-read",
    "result": "match",
@@ -84,7 +84,7 @@
    }
   },
   "SGC-3766495-2.jpg": {
-   "fp": "30bb2279a139a5e1b9b5bb15bb15b891b8716a7168f16df167f967f967f96bf9",
+   "fp": "a35a835a671ae78be209eb09e988a938ac78a8f8a1f8b7f80ffe5ffc5ffc53be",
    "date": "2026-12-20",
    "method": "label-read",
    "result": "match-no-cert",

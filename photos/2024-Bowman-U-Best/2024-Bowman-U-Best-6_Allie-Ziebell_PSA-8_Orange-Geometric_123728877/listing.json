@@ -65,7 +65,7 @@
  ],
  "photo_checks": {
   "PSA-123728877-1.jpg": {
-   "fp": "000bc2f3c513e5c3dc93dd03d513f4334ce344e34de34dd36db27da27b622bf2",
+   "fp": "813ea6d2a6d2b6229e42dcc2d28ed62ec63cd63cd6f8def2cbfef64c7e5c49fe",
    "date": "2026-12-20",
    "method": "label-read",
    "result": "match",
@@ -78,7 +78,7 @@
    }
   },
   "PSA-123728877-2.jpg": {
-   "fp": "810de079e3d9ef99f8c9794179a17421f5a1b541bfd1aed1a1b1ab63ab7b95fb",
+   "fp": "807e81a68fe6ba66b162b0d8e0c8e828ed48eb50f8e4dae4cedc593c593a4b16",
    "date": "2026-12-20",
    "method": "label-read",
    "result": "match",

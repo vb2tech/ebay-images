@@ -68,7 +68,7 @@
  ],
  "photo_checks": {
   "SGC-2221797-1.jpg": {
-   "fp": "c2c3d2f9dcc1dc21cea3d92bdf09d299da69f1c1d64159f95ba9da699dfbaffb",
+   "fp": "8170037c3962bc0a8eda991ab90aa6cab22eb9e2a762b07abbfebb52befaa9fe",
    "date": "2026-12-20",
    "method": "label-read",
    "result": "match",
@@ -81,7 +81,7 @@
    }
   },
   "SGC-2221797-2.jpg": {
-   "fp": "6079607d5cf07711777170f1731173197691d6d1b791bbf1aff9aff9aff9bffd",
+   "fp": "807ea07e79f96e996af961e96399e69ce6c8ecc8ef88a3b8bffcbffcbffcbff2",
    "date": "2026-12-20",
    "method": "label-read",
    "result": "match-no-cert",
