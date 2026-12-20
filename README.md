@@ -17,7 +17,7 @@ photos/<Series>/<Series>-<issue>_<Grader>-<grade>[_<Variant>]_<cert>/<SKU>-<n>.j
 This repo also holds the tools that turn these photos into eBay bulk uploads: see [CLAUDE.md](CLAUDE.md).
 Each book folder gets a `listing.json` (item details, price, upload status). Field requirements per eBay template: [docs/templates/](docs/templates/).
 
-## Books (232)
+## Books (233)
 
 | Series | Issue | Grade | Cert | Status | Folder |
 |---|---|---|---|---|---|
@@ -75,6 +75,7 @@ Each book folder gets a `listing.json` (item details, price, upload status). Fie
 | 2018 Rittenhouse WNBA | 78 | MNT 9 | 0000012022 | uploaded | [2018-Rittenhouse-WNBA-78_Kia-Nurse_MNT-9_0000012022](photos/2018-Rittenhouse-WNBA/2018-Rittenhouse-WNBA-78_Kia-Nurse_MNT-9_0000012022/) |
 | 2018 Rittenhouse WNBA | 96 | PSA 10 | 88464797 | uploaded | [2018-Rittenhouse-WNBA-96_Jordin-Canada_PSA-10_88464797](photos/2018-Rittenhouse-WNBA/2018-Rittenhouse-WNBA-96_Jordin-Canada_PSA-10_88464797/) |
 | 2019 Donruss WNBA | 40 | BGS Authentic | 00018625196 | new | [2019-Donruss-WNBA-40_Gabby-Williams_BGS-Authentic_BAS-Auto-10_00018625196](photos/2019-Donruss-WNBA/2019-Donruss-WNBA-40_Gabby-Williams_BGS-Authentic_BAS-Auto-10_00018625196/) |
+| 2019 Donruss WNBA | 95 | CGC 10 | 1401022658082 | new | [2019-Donruss-WNBA-95_Napheesa-Collier_CGC-10_Rated-Rookie_1401022658082](photos/2019-Donruss-WNBA/2019-Donruss-WNBA-95_Napheesa-Collier_CGC-10_Rated-Rookie_1401022658082/) |
 | 2019 Donruss WNBA | 95 | SGC 9 | 3036897 | new | [2019-Donruss-WNBA-95_Napheesa-Collier_SGC-9_Rated-Rookie_3036897](photos/2019-Donruss-WNBA/2019-Donruss-WNBA-95_Napheesa-Collier_SGC-9_Rated-Rookie_3036897/) |
 | 2019 Donruss WNBA | 95 | SGC 9 | 9361062 | new | [2019-Donruss-WNBA-95_Napheesa-Collier_SGC-9_Rated-Rookie_9361062](photos/2019-Donruss-WNBA/2019-Donruss-WNBA-95_Napheesa-Collier_SGC-9_Rated-Rookie_9361062/) |
 | 2019 Donruss WNBA | JYG | PSA 9 | 97777300 | new | [2019-Donruss-WNBA-JYG_Jackie-Young_PSA-9_Signature-Series_97777300](photos/2019-Donruss-WNBA/2019-Donruss-WNBA-JYG_Jackie-Young_PSA-9_Signature-Series_97777300/) |

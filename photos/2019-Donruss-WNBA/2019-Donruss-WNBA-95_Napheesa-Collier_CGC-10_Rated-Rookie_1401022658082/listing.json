@@ -1,0 +1,88 @@
+{
+ "sku": "CGC-1401022658082",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-19-wnba-1f",
+ "item": {
+  "sport": "Basketball",
+  "player": "Napheesa Collier",
+  "league": "WNBA",
+  "team": [
+   "Minnesota Lynx"
+  ],
+  "manufacturer": "Panini",
+  "series": "2019 Donruss WNBA",
+  "set": "2019 Panini Donruss WNBA",
+  "season": "2019",
+  "year": "2019",
+  "issue": "95",
+  "autographed": false,
+  "parallel": "[Base]",
+  "features": [
+   "Rookie",
+   "Base Set"
+  ],
+  "grader": "CGC",
+  "grade": "10",
+  "cert": "1401022658082",
+  "variant_tag": "Rated-Rookie",
+  "key_notes": [
+   "Rated Rookie card (RC)",
+   "Minnesota Lynx, 2019 first-round pick out of UConn"
+  ]
+ },
+ "listing": {
+  "title": "2019 Donruss WNBA #95 Napheesa Collier Rated Rookie RC CGC 10 Gem Mint Lynx"
+ },
+ "photos": [
+  "CGC-1401022658082-1.jpg",
+  "CGC-1401022658082-2.jpg"
+ ],
+ "pricing": {
+  "proposed": 199.99,
+  "confidence": "medium",
+  "basis": "Collier RR PSA 10 guide $184-$320; CGC 10 = 80%",
+  "proposed_at": "2026-12-20"
+ },
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-19-wnba-1f"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 199.99
+  }
+ ],
+ "photo_checks": {
+  "CGC-1401022658082-1.jpg": {
+   "fp": "800dd233ec63e80be12be59be09b6d53677366f36ff36bf3fc72aef2aff29ff2",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2019 Donruss WNBA",
+    "issue": "95",
+    "grade": "10",
+    "cert": "1401022658082"
+   }
+  },
+  "CGC-1401022658082-2.jpg": {
+   "fp": "693c7018f31875387c407118750874c87508b718b6d8a7f8b8f0b8f0ba79b67d",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2019 Donruss WNBA",
+    "issue": "95",
+    "grade": "10",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}
