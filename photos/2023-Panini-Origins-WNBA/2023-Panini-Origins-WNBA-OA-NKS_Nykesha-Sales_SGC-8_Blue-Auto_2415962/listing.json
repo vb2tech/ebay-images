@@ -1,0 +1,90 @@
+{
+ "sku": "SGC-2415962",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-19-wnba-2e",
+ "item": {
+  "sport": "Basketball",
+  "player": "Nykesha Sales",
+  "league": "WNBA",
+  "team": [
+   "Connecticut Sun"
+  ],
+  "manufacturer": "Panini",
+  "series": "2023 Panini Origins WNBA",
+  "set": "2023 Panini Origins WNBA",
+  "season": "2023",
+  "year": "2023",
+  "autographed": true,
+  "parallel": "Blue",
+  "features": [
+   "Autographed",
+   "Insert",
+   "Parallel/Variety",
+   "Serial Numbered"
+  ],
+  "grader": "SGC",
+  "issue": "OA-NKS",
+  "grade": "8",
+  "cert": "2415962",
+  "variant_tag": "Blue-Auto",
+  "key_notes": [
+   "Origins Autographs Blue parallel, serial numbered 21/25; SGC autograph grade 10",
+   "Connecticut Sun"
+  ]
+ },
+ "listing": {
+  "title": "2023 Panini Origins WNBA Auto Nykesha Sales Blue 21/25 SGC 8 Auto 10 CT Sun"
+ },
+ "photos": [
+  "SGC-2415962-1.jpg",
+  "SGC-2415962-2.jpg"
+ ],
+ "pricing": {
+  "proposed": 39.99,
+  "confidence": "low",
+  "basis": "Blue /25 auto, same as other Blue SGC 8 copies",
+  "proposed_at": "2026-12-20"
+ },
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-19-wnba-2e"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 39.99
+  }
+ ],
+ "photo_checks": {
+  "SGC-2415962-1.jpg": {
+   "fp": "c179c17ccd41d695c615dd154d854b1d5b61d9e1da619cf99f919b71adf99ff9",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2023 Panini Origins WNBA",
+    "issue": "OA-NKS",
+    "grade": "8",
+    "cert": "2415962"
+   }
+  },
+  "SGC-2415962-2.jpg": {
+   "fp": "e03cd0fafcb2f71a74fa71ba739a53185658d6c8d398bbf8affcaffcaffc9ff4",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2023 Panini Origins WNBA",
+    "issue": "OA-NKS",
+    "grade": "8",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

@@ -1,0 +1,90 @@
+{
+ "sku": "SGC-7199269",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-19-wnba-2e",
+ "item": {
+  "sport": "Basketball",
+  "player": "Nykesha Sales",
+  "league": "WNBA",
+  "team": [
+   "Connecticut Sun"
+  ],
+  "manufacturer": "Panini",
+  "series": "2023 Panini Origins WNBA",
+  "set": "2023 Panini Origins WNBA",
+  "season": "2023",
+  "year": "2023",
+  "autographed": true,
+  "parallel": "Blue",
+  "features": [
+   "Autographed",
+   "Insert",
+   "Parallel/Variety",
+   "Serial Numbered"
+  ],
+  "grader": "SGC",
+  "issue": "LS-NSL",
+  "grade": "8.5",
+  "cert": "7199269",
+  "variant_tag": "Legacy-Sig-Blue",
+  "key_notes": [
+   "WNBA Legacy Signatures Blue parallel, serial numbered 12/25; SGC autograph grade 10",
+   "Connecticut Sun"
+  ]
+ },
+ "listing": {
+  "title": "2023 Panini Origins Legacy Signatures Nykesha Sales Blue 12/25 SGC 8.5 Auto 10"
+ },
+ "photos": [
+  "SGC-7199269-1.jpg",
+  "SGC-7199269-2.jpg"
+ ],
+ "pricing": {
+  "proposed": 49.99,
+  "confidence": "low",
+  "basis": "Legacy Signatures Blue /25 auto, no comps",
+  "proposed_at": "2026-12-20"
+ },
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-19-wnba-2e"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 49.99
+  }
+ ],
+ "photo_checks": {
+  "SGC-7199269-1.jpg": {
+   "fp": "313220736399769164697cc12cc12cc16d49efd9eff9cff9cda1cdf947fb4ffb",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2023 Panini Origins WNBA",
+    "issue": "LS-NSL",
+    "grade": "8.5",
+    "cert": "7199269"
+   }
+  },
+  "SGC-7199269-2.jpg": {
+   "fp": "6836687969197cc178e579657b257ba5daa9da21bbe1a7f18ff38ff38ffb9ffa",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2023 Panini Origins WNBA",
+    "issue": "LS-NSL",
+    "grade": "8.5",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

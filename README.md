@@ -17,7 +17,7 @@ photos/<Series>/<Series>-<issue>_<Grader>-<grade>[_<Variant>]_<cert>/<SKU>-<n>.j
 This repo also holds the tools that turn these photos into eBay bulk uploads: see [CLAUDE.md](CLAUDE.md).
 Each book folder gets a `listing.json` (item details, price, upload status). Field requirements per eBay template: [docs/templates/](docs/templates/).
 
-## Books (230)
+## Books (232)
 
 | Series | Issue | Grade | Cert | Status | Folder |
 |---|---|---|---|---|---|
@@ -81,9 +81,11 @@ Each book folder gets a `listing.json` (item details, price, upload status). Fie
 | 2020 Panini Prizm WNBA | 90 | PSA 10 | 95960324 | new | [2020-Panini-Prizm-WNBA-90_Satou-Sabally_PSA-10_95960324](photos/2020-Panini-Prizm-WNBA/2020-Panini-Prizm-WNBA-90_Satou-Sabally_PSA-10_95960324/) |
 | 2023 Leaf Special Release | RS-67 | SGC 10 | 5870147 | exported | [2023-Leaf-Special-Release-RS-67_Paige-Bueckers_SGC-10_Rookie-Silver_5870147](photos/2023-Leaf-Special-Release/2023-Leaf-Special-Release-RS-67_Paige-Bueckers_SGC-10_Rookie-Silver_5870147/) |
 | 2023 Leaf Special Release | RS-67 | SGC 9.5 | 0995574 | exported | [2023-Leaf-Special-Release-RS-67_Paige-Bueckers_SGC-9.5_Rookie-Silver_0995574](photos/2023-Leaf-Special-Release/2023-Leaf-Special-Release-RS-67_Paige-Bueckers_SGC-9.5_Rookie-Silver_0995574/) |
+| 2023 Panini Origins WNBA | LS-NSL | SGC 8.5 | 7199269 | new | [2023-Panini-Origins-WNBA-LS-NSL_Nykesha-Sales_SGC-8.5_Legacy-Sig-Blue_7199269](photos/2023-Panini-Origins-WNBA/2023-Panini-Origins-WNBA-LS-NSL_Nykesha-Sales_SGC-8.5_Legacy-Sig-Blue_7199269/) |
 | 2023 Panini Origins WNBA | OA-NKS | SGC 7 | 7769404 | new | [2023-Panini-Origins-WNBA-OA-NKS_Nykesha-Sales_SGC-7_Blue-Auto_7769404](photos/2023-Panini-Origins-WNBA/2023-Panini-Origins-WNBA-OA-NKS_Nykesha-Sales_SGC-7_Blue-Auto_7769404/) |
 | 2023 Panini Origins WNBA | OA-NKS | SGC 8 | 0567073 | new | [2023-Panini-Origins-WNBA-OA-NKS_Nykesha-Sales_SGC-8_Blue-Auto_0567073](photos/2023-Panini-Origins-WNBA/2023-Panini-Origins-WNBA-OA-NKS_Nykesha-Sales_SGC-8_Blue-Auto_0567073/) |
 | 2023 Panini Origins WNBA | OA-NKS | SGC 8 | 2221797 | new | [2023-Panini-Origins-WNBA-OA-NKS_Nykesha-Sales_SGC-8_Blue-Auto_2221797](photos/2023-Panini-Origins-WNBA/2023-Panini-Origins-WNBA-OA-NKS_Nykesha-Sales_SGC-8_Blue-Auto_2221797/) |
+| 2023 Panini Origins WNBA | OA-NKS | SGC 8 | 2415962 | new | [2023-Panini-Origins-WNBA-OA-NKS_Nykesha-Sales_SGC-8_Blue-Auto_2415962](photos/2023-Panini-Origins-WNBA/2023-Panini-Origins-WNBA-OA-NKS_Nykesha-Sales_SGC-8_Blue-Auto_2415962/) |
 | 2023 Panini Origins WNBA | OA-NKS | SGC 9 | 8888869 | new | [2023-Panini-Origins-WNBA-OA-NKS_Nykesha-Sales_SGC-9_Gold-Auto_8888869](photos/2023-Panini-Origins-WNBA/2023-Panini-Origins-WNBA-OA-NKS_Nykesha-Sales_SGC-9_Gold-Auto_8888869/) |
 | 2023-24 Bowman U Chrome | 90 | SGC 10 | 2231534 | exported | [2023-24-Bowman-U-Chrome-90_Paige-Bueckers_SGC-10_2231534](photos/2023-24-Bowman-U-Chrome/2023-24-Bowman-U-Chrome-90_Paige-Bueckers_SGC-10_2231534/) |
 | 2023-24 Bowman U Chrome | 90 | SGC 10 | 2956433 | new | [2023-24-Bowman-U-Chrome-90_Paige-Bueckers_SGC-10_2956433](photos/2023-24-Bowman-U-Chrome/2023-24-Bowman-U-Chrome-90_Paige-Bueckers_SGC-10_2956433/) |
