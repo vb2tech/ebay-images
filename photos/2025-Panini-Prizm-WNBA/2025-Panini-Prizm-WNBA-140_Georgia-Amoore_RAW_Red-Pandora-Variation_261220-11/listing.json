@@ -1,0 +1,96 @@
+{
+ "sku": "RAW-261220-11",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-20-raw-amoore-prizm-2b",
+ "item": {
+  "sport": "Basketball",
+  "player": "Georgia Amoore",
+  "league": "WNBA",
+  "team": [
+   "Washington Mystics"
+  ],
+  "manufacturer": "Panini",
+  "season": "2025",
+  "year": "2025",
+  "grader": "RAW",
+  "grade": "RAW",
+  "card_condition": "Near mint or better",
+  "series": "2025 Panini Prizm WNBA",
+  "set": "2025 Panini Prizm WNBA",
+  "holder": "Top loader",
+  "autographed": false,
+  "card_name": "Georgia Amoore",
+  "issue": "140",
+  "parallel": "Red Pandora",
+  "serial": "109/199",
+  "variant_tag": "Red-Pandora-Variation",
+  "features": [
+   "Rookie",
+   "Base Set",
+   "Parallel/Variety",
+   "Serial Numbered",
+   "Variation"
+  ],
+  "key_notes": [
+   "Rookie card (RC), photo variation (V on back), Red Pandora Prizm parallel serial numbered 109/199",
+   "Washington Mystics"
+  ]
+ },
+ "listing": {
+  "title": "2025 Panini Prizm WNBA #140 Georgia Amoore RC Variation Red Pandora 109/199"
+ },
+ "photos": [
+  "RAW-261220-11-1.jpg",
+  "RAW-261220-11-2.jpg"
+ ],
+ "pricing": {
+  "proposed": 15.99,
+  "confidence": "medium",
+  "basis": "as RAW-261220-05..07 (#140 variation Red Pandora /199)",
+  "proposed_at": "2026-12-20"
+ },
+ "needs_review": [
+  "#140 photo variation: confirm (V on back)"
+ ],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-20-raw-amoore-prizm-2b"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 15.99
+  }
+ ],
+ "photo_checks": {
+  "RAW-261220-11-1.jpg": {
+   "fp": "007e090ccd9cc528f068d172f1e2f961c863e243abd0e1d8d5b0fcfcc3fcdff8",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Panini Prizm WNBA",
+    "issue": "140",
+    "grade": "RAW",
+    "cert": "UNREADABLE"
+   }
+  },
+  "RAW-261220-11-2.jpg": {
+   "fp": "0004c018f0f8d818c008ee18efe8df08eac8f2c0dac1d980c500d108cf0a0000",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2025 Panini Prizm WNBA",
+    "issue": "140",
+    "grade": "RAW",
+    "cert": "109/199"
+   }
+  }
+ }
+}
