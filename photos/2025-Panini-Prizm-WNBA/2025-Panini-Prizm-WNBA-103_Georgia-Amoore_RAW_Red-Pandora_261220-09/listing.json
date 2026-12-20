@@ -1,0 +1,83 @@
+{
+ "sku": "RAW-261220-09",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-20-raw-amoore-prizm-10",
+ "item": {
+  "sport": "Basketball",
+  "player": "Georgia Amoore",
+  "league": "WNBA",
+  "team": [
+   "Washington Mystics"
+  ],
+  "manufacturer": "Panini",
+  "season": "2025",
+  "year": "2025",
+  "grader": "RAW",
+  "grade": "RAW",
+  "card_condition": "Near mint or better",
+  "series": "2025 Panini Prizm WNBA",
+  "set": "2025 Panini Prizm WNBA",
+  "holder": "Top loader",
+  "autographed": false,
+  "card_name": "Georgia Amoore",
+  "issue": "103",
+  "parallel": "Red Pandora",
+  "serial": "073/199",
+  "variant_tag": "Red-Pandora",
+  "features": [
+   "Rookie",
+   "Base Set",
+   "Parallel/Variety",
+   "Serial Numbered"
+  ],
+  "key_notes": [
+   "Rookie card (RC), Red Pandora Prizm parallel serial numbered 073/199",
+   "Washington Mystics"
+  ]
+ },
+ "listing": {
+  "title": "2025 Panini Prizm WNBA #103 Georgia Amoore RC Red Pandora 073/199 Mystics"
+ },
+ "photos": [
+  "RAW-261220-09-1.jpg",
+  "RAW-261220-09-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-20-raw-amoore-prizm-10"
+  }
+ ],
+ "photo_checks": {
+  "RAW-261220-09-1.jpg": {
+   "fp": "80248816c494d838f964f1f2f8d3d8c3e1d0f270f370f1f1d8c1ddb9d7f96ff9",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Panini Prizm WNBA",
+    "issue": "103",
+    "grade": "RAW",
+    "cert": "UNREADABLE"
+   }
+  },
+  "RAW-261220-09-2.jpg": {
+   "fp": "b8004004e0f8e018c00ce210ea48c708e088f2ccd944d8c0cc00c048c8020000",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2025 Panini Prizm WNBA",
+    "issue": "103",
+    "grade": "RAW",
+    "cert": "073/199"
+   }
+  }
+ }
+}

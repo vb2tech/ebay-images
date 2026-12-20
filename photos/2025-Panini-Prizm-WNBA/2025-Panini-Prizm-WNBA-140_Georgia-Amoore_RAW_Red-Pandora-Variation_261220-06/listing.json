@@ -1,0 +1,86 @@
+{
+ "sku": "RAW-261220-06",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-20-raw-amoore-prizm-10",
+ "item": {
+  "sport": "Basketball",
+  "player": "Georgia Amoore",
+  "league": "WNBA",
+  "team": [
+   "Washington Mystics"
+  ],
+  "manufacturer": "Panini",
+  "season": "2025",
+  "year": "2025",
+  "grader": "RAW",
+  "grade": "RAW",
+  "card_condition": "Near mint or better",
+  "series": "2025 Panini Prizm WNBA",
+  "set": "2025 Panini Prizm WNBA",
+  "holder": "Top loader",
+  "autographed": false,
+  "card_name": "Georgia Amoore",
+  "issue": "140",
+  "parallel": "Red Pandora",
+  "serial": "179/199",
+  "variant_tag": "Red-Pandora-Variation",
+  "features": [
+   "Rookie",
+   "Base Set",
+   "Parallel/Variety",
+   "Serial Numbered",
+   "Variation"
+  ],
+  "key_notes": [
+   "Rookie card (RC), photo variation (V on back), Red Pandora Prizm parallel serial numbered 179/199",
+   "Washington Mystics"
+  ]
+ },
+ "listing": {
+  "title": "2025 Panini Prizm WNBA #140 Georgia Amoore RC Variation Red Pandora 179/199"
+ },
+ "photos": [
+  "RAW-261220-06-1.jpg",
+  "RAW-261220-06-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [
+  "#140 photo variation: confirm (V on back)"
+ ],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-20-raw-amoore-prizm-10"
+  }
+ ],
+ "photo_checks": {
+  "RAW-261220-06-1.jpg": {
+   "fp": "805ccbacf318d810f871f9b9f871f9f8f578f178f4f8f0f8ead8fe3ce5fc6ff9",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Panini Prizm WNBA",
+    "issue": "140",
+    "grade": "RAW",
+    "cert": "UNREADABLE"
+   }
+  },
+  "RAW-261220-06-2.jpg": {
+   "fp": "6004c008f0f8d018c088ea18c3e8d709fac9f2c9d289d981cd80d300d806c000",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2025 Panini Prizm WNBA",
+    "issue": "140",
+    "grade": "RAW",
+    "cert": "179/199"
+   }
+  }
+ }
+}

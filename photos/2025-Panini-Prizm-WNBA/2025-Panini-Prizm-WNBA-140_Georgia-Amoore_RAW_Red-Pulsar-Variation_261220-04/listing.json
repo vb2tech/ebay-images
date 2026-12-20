@@ -1,0 +1,86 @@
+{
+ "sku": "RAW-261220-04",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-20-raw-amoore-prizm-10",
+ "item": {
+  "sport": "Basketball",
+  "player": "Georgia Amoore",
+  "league": "WNBA",
+  "team": [
+   "Washington Mystics"
+  ],
+  "manufacturer": "Panini",
+  "season": "2025",
+  "year": "2025",
+  "grader": "RAW",
+  "grade": "RAW",
+  "card_condition": "Near mint or better",
+  "series": "2025 Panini Prizm WNBA",
+  "set": "2025 Panini Prizm WNBA",
+  "holder": "Top loader",
+  "autographed": false,
+  "card_name": "Georgia Amoore",
+  "issue": "140",
+  "parallel": "Red Pulsar",
+  "serial": "181/299",
+  "variant_tag": "Red-Pulsar-Variation",
+  "features": [
+   "Rookie",
+   "Base Set",
+   "Parallel/Variety",
+   "Serial Numbered",
+   "Variation"
+  ],
+  "key_notes": [
+   "Rookie card (RC), photo variation (V on back), Red Pulsar Prizm parallel serial numbered 181/299",
+   "Washington Mystics"
+  ]
+ },
+ "listing": {
+  "title": "2025 Panini Prizm WNBA #140 Georgia Amoore RC Variation Red Pulsar 181/299"
+ },
+ "photos": [
+  "RAW-261220-04-1.jpg",
+  "RAW-261220-04-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [
+  "#140 photo variation: confirm (V on back)"
+ ],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-20-raw-amoore-prizm-10"
+  }
+ ],
+ "photo_checks": {
+  "RAW-261220-04-1.jpg": {
+   "fp": "803e8a4cc89cb238f8eaf9e0f960f163e160f178f178f4f8daf0f37ccbfcdffc",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Panini Prizm WNBA",
+    "issue": "140",
+    "grade": "RAW",
+    "cert": "UNREADABLE"
+   }
+  },
+  "RAW-261220-04-2.jpg": {
+   "fp": "c004f0f8d898c00ce410e218cfa8df28eac8d2c4dac4d880c480d000c406c002",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2025 Panini Prizm WNBA",
+    "issue": "140",
+    "grade": "RAW",
+    "cert": "181/299"
+   }
+  }
+ }
+}
