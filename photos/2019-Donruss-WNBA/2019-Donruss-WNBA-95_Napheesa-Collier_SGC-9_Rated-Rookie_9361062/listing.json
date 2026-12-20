@@ -1,7 +1,7 @@
 {
  "sku": "SGC-9361062",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-19-wnba-10d",
  "item": {
   "sport": "Basketball",
@@ -42,7 +42,9 @@
   "proposed": 99.99,
   "confidence": "medium",
   "basis": "Collier RR grade 9 guide $49.99-$92.15",
-  "proposed_at": "2026-12-20"
+  "proposed_at": "2026-12-20",
+  "final": 73.99,
+  "approved_at": "2026-12-20"
  },
  "needs_review": [],
  "history": [
@@ -55,6 +57,11 @@
    "date": "2026-12-20",
    "event": "price_proposed",
    "price": 99.99
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_approved",
+   "price": 73.99
   }
  ],
  "photo_checks": {

@@ -1,7 +1,7 @@
 {
  "sku": "PSA-23022318",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-19-wnba-10",
  "item": {
   "sport": "Basketball",
@@ -40,7 +40,9 @@
   "proposed": 95.99,
   "confidence": "medium",
   "basis": "PSA 10 guide $79.99; sales $59.99-$69.99",
-  "proposed_at": "2026-12-20"
+  "proposed_at": "2026-12-20",
+  "final": 262.99,
+  "approved_at": "2026-12-20"
  },
  "needs_review": [],
  "history": [
@@ -53,6 +55,11 @@
    "date": "2026-12-20",
    "event": "price_proposed",
    "price": 95.99
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_approved",
+   "price": 262.99
   }
  ],
  "photo_checks": {
