@@ -1,0 +1,80 @@
+{
+ "sku": "SGC-7769404",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-19-wnba-10d",
+ "item": {
+  "sport": "Basketball",
+  "autographed": true,
+  "parallel": "Blue",
+  "features": [
+   "Autographed",
+   "Insert",
+   "Parallel/Variety",
+   "Serial Numbered"
+  ],
+  "player": "Nykesha Sales",
+  "league": "WNBA",
+  "team": [
+   "Connecticut Sun"
+  ],
+  "manufacturer": "Panini",
+  "series": "2023 Panini Origins WNBA",
+  "set": "2023 Panini Origins WNBA",
+  "season": "2023",
+  "year": "2023",
+  "issue": "OA-NKS",
+  "grader": "SGC",
+  "grade": "7",
+  "cert": "7769404",
+  "variant_tag": "Blue-Auto",
+  "key_notes": [
+   "Origins Autographs Blue parallel, serial numbered 25/25 (last of the run); SGC autograph grade 10",
+   "Connecticut Sun"
+  ]
+ },
+ "listing": {
+  "title": "2023 Panini Origins WNBA Auto Nykesha Sales Blue 25/25 SGC 7 Auto 10 CT Sun"
+ },
+ "photos": [
+  "SGC-7769404-1.jpg",
+  "SGC-7769404-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-19-wnba-10d"
+  }
+ ],
+ "photo_checks": {
+  "SGC-7769404-1.jpg": {
+   "fp": "c13cd13cdd60de80c651dd14cd94d34cdb7c59e053e058714ffd5b15db75adfd",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2023 Panini Origins WNBA",
+    "issue": "OA-NKS",
+    "grade": "7",
+    "cert": "7769404"
+   }
+  },
+  "SGC-7769404-2.jpg": {
+   "fp": "6078617c7cf07b90733170f1711973197ad1dad1d391cbf9c7f9cff9cffddffd",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2023 Panini Origins WNBA",
+    "issue": "OA-NKS",
+    "grade": "7",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

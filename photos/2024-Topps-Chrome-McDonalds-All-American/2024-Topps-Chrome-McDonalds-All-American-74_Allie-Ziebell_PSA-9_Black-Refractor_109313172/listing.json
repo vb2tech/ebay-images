@@ -1,0 +1,78 @@
+{
+ "sku": "PSA-109313172",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-19-wnba-10d",
+ "item": {
+  "sport": "Basketball",
+  "autographed": false,
+  "parallel": "Black Refractor",
+  "features": [
+   "Parallel/Variety",
+   "Serial Numbered"
+  ],
+  "player": "Allie Ziebell",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "team": [
+   "UConn Huskies"
+  ],
+  "manufacturer": "Topps",
+  "series": "2024 Topps Chrome McDonald's All American",
+  "set": "2024 Topps Chrome McDonald's All American",
+  "season": "2024",
+  "year": "2024",
+  "issue": "74",
+  "grader": "PSA",
+  "grade": "9",
+  "cert": "109313172",
+  "variant_tag": "Black-Refractor",
+  "key_notes": [
+   "Black Refractor parallel, serial numbered 01/10",
+   "2024 McDonald's All American (West), 3-point contest winner; UConn"
+  ]
+ },
+ "listing": {
+  "title": "2024 Topps Chrome McDonald's All American #74 Allie Ziebell Black /10 PSA 9"
+ },
+ "photos": [
+  "PSA-109313172-1.jpg",
+  "PSA-109313172-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-19-wnba-10d"
+  }
+ ],
+ "photo_checks": {
+  "PSA-109313172-1.jpg": {
+   "fp": "63384b3cc9f4d964db14d294d934c15c495868f06ec06bf86ed8389829b8affc",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2024 Topps Chrome McDonald's All American",
+    "issue": "74",
+    "grade": "9",
+    "cert": "109313172"
+   }
+  },
+  "PSA-109313172-2.jpg": {
+   "fp": "e1386130f2d0fcf0f4d0f250f2b0f8d0f9386bf86ff86f386ed86930693936dd",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2024 Topps Chrome McDonald's All American",
+    "issue": "74",
+    "grade": "9",
+    "cert": "109313172"
+   }
+  }
+ }
+}

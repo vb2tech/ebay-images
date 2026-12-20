@@ -1,0 +1,77 @@
+{
+ "sku": "PSA-131002524",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-19-wnba-10d",
+ "item": {
+  "sport": "Basketball",
+  "autographed": false,
+  "parallel": "Orange",
+  "features": [
+   "Parallel/Variety"
+  ],
+  "player": "Allie Ziebell",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "team": [
+   "UConn Huskies"
+  ],
+  "manufacturer": "Bowman",
+  "series": "2024 Bowman U Best",
+  "set": "2024-25 Bowman's Best University",
+  "season": "2024-25",
+  "year": "2024",
+  "issue": "6",
+  "grader": "PSA",
+  "grade": "9",
+  "cert": "131002524",
+  "variant_tag": "Orange-Mini-Diamond",
+  "key_notes": [
+   "Orange Mini-Diamond Refractor parallel",
+   "UConn Huskies guard"
+  ]
+ },
+ "listing": {
+  "title": "2024 Bowman U Best #6 Allie Ziebell Orange Mini Diamond PSA 9 Mint UConn"
+ },
+ "photos": [
+  "PSA-131002524-1.jpg",
+  "PSA-131002524-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-19-wnba-10d"
+  }
+ ],
+ "photo_checks": {
+  "PSA-131002524-1.jpg": {
+   "fp": "e178d2c4d660ce44cfd0eb90f28cf668ea7878b06ef06ff86ed87ed879b827fc",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2024 Bowman U Best",
+    "issue": "6",
+    "grade": "9",
+    "cert": "131002524"
+   }
+  },
+  "PSA-131002524-2.jpg": {
+   "fp": "603869a46fccec4cf960fad0f150f150f1507c607fe86be866d86970693826dc",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2024 Bowman U Best",
+    "issue": "6",
+    "grade": "9",
+    "cert": "131002524"
+   }
+  }
+ }
+}

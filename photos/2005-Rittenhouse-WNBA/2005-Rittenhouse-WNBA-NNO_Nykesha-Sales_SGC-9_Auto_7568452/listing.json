@@ -1,0 +1,78 @@
+{
+ "sku": "SGC-7568452",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-19-wnba-10d",
+ "item": {
+  "sport": "Basketball",
+  "autographed": true,
+  "parallel": "[Base]",
+  "features": [
+   "Autographed",
+   "Insert"
+  ],
+  "player": "Nykesha Sales",
+  "league": "WNBA",
+  "team": [
+   "Connecticut Sun"
+  ],
+  "manufacturer": "Rittenhouse",
+  "series": "2005 Rittenhouse WNBA",
+  "set": "2005 Rittenhouse WNBA",
+  "season": "2005",
+  "year": "2005",
+  "issue": "NNO",
+  "grader": "SGC",
+  "grade": "9",
+  "cert": "7568452",
+  "variant_tag": "Auto",
+  "key_notes": [
+   "Limited edition autograph card ('04 All-WNBA Second Team)",
+   "Connecticut Sun; UConn legend"
+  ]
+ },
+ "listing": {
+  "title": "2005 Rittenhouse WNBA Nykesha Sales Auto All-WNBA 2nd Team SGC 9 Mint CT Sun"
+ },
+ "photos": [
+  "SGC-7568452-1.jpg",
+  "SGC-7568452-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-19-wnba-10d"
+  }
+ ],
+ "photo_checks": {
+  "SGC-7568452-1.jpg": {
+   "fp": "51b1616d5a955af15a715851707170597471fcf198f189f98ef19e318bf997fd",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2005 Rittenhouse WNBA",
+    "issue": "NNO",
+    "grade": "9",
+    "cert": "7568452"
+   }
+  },
+  "SGC-7568452-2.jpg": {
+   "fp": "12266179596153217331733171b170737473b0f399e39ff38ff38ff38ffb9ffb",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2005 Rittenhouse WNBA",
+    "issue": "NNO",
+    "grade": "9",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

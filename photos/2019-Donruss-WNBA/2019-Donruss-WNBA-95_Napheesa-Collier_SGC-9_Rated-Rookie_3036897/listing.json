@@ -1,0 +1,78 @@
+{
+ "sku": "SGC-3036897",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-19-wnba-10d",
+ "item": {
+  "sport": "Basketball",
+  "autographed": false,
+  "parallel": "[Base]",
+  "features": [
+   "Rookie",
+   "Base Set"
+  ],
+  "player": "Napheesa Collier",
+  "league": "WNBA",
+  "team": [
+   "Minnesota Lynx"
+  ],
+  "manufacturer": "Panini",
+  "series": "2019 Donruss WNBA",
+  "set": "2019 Panini Donruss WNBA",
+  "season": "2019",
+  "year": "2019",
+  "issue": "95",
+  "grader": "SGC",
+  "grade": "9",
+  "variant_tag": "Rated-Rookie",
+  "key_notes": [
+   "Rated Rookie card (RC)",
+   "Minnesota Lynx, 2019 first-round pick out of UConn"
+  ],
+  "cert": "3036897"
+ },
+ "listing": {
+  "title": "2019 Donruss WNBA #95 Napheesa Collier Rated Rookie RC SGC 9 Mint Lynx"
+ },
+ "photos": [
+  "SGC-3036897-1.jpg",
+  "SGC-3036897-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-19-wnba-10d"
+  }
+ ],
+ "photo_checks": {
+  "SGC-3036897-1.jpg": {
+   "fp": "c479b265ac25a005a0a5a4c5a355a929a731a37127f12ff91ff93c6117f90ff9",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2019 Donruss WNBA",
+    "issue": "95",
+    "grade": "9",
+    "cert": "3036897"
+   }
+  },
+  "SGC-3036897-2.jpg": {
+   "fp": "617941ec52d47310751178e1733174d97531d73196d196f18ff98ff98ff997fd",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2019 Donruss WNBA",
+    "issue": "95",
+    "grade": "9",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "sku": "PSA-119864211",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-19-wnba-10d",
+ "item": {
+  "sport": "Basketball",
+  "autographed": false,
+  "parallel": "Gold",
+  "features": [
+   "Insert",
+   "Parallel/Variety",
+   "Serial Numbered"
+  ],
+  "player": "Allie Ziebell",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "team": [
+   "UConn Huskies"
+  ],
+  "manufacturer": "Panini",
+  "series": "2024-25 Panini UConn",
+  "set": "2024-25 Panini University of Connecticut",
+  "season": "2024-25",
+  "year": "2025",
+  "issue": "5",
+  "grader": "PSA",
+  "grade": "9",
+  "cert": "119864211",
+  "variant_tag": "Contenders-Gold",
+  "key_notes": [
+   "College Contenders College Ticket, Gold parallel numbered to 10",
+   "UConn Huskies guard"
+  ]
+ },
+ "listing": {
+  "title": "2024-25 Panini UConn College Contenders #5 Allie Ziebell Gold /10 PSA 9"
+ },
+ "photos": [
+  "PSA-119864211-1.jpg",
+  "PSA-119864211-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-19-wnba-10d"
+  }
+ ],
+ "photo_checks": {
+  "PSA-119864211-1.jpg": {
+   "fp": "61b86bb969317c3974f972e172b972d1b2b1b5d1b571a6f9bad1bcb197f99ffd",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2024-25 Panini UConn",
+    "issue": "5",
+    "grade": "9",
+    "cert": "119864211"
+   }
+  },
+  "PSA-119864211-2.jpg": {
+   "fp": "e3196b31f711f619fcf1f131f591f719f4716de969a16ff9679969712b3936fd",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2024-25 Panini UConn",
+    "issue": "5",
+    "grade": "9",
+    "cert": "119864211"
+   }
+  }
+ }
+}

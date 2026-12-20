@@ -1,0 +1,79 @@
+{
+ "sku": "PSA-118411704",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-19-wnba-10d",
+ "item": {
+  "sport": "Basketball",
+  "autographed": true,
+  "parallel": "Orange",
+  "features": [
+   "Autographed",
+   "Memorabilia",
+   "Parallel/Variety"
+  ],
+  "player": "Kayleigh Heckel",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "team": [
+   "USC Trojans"
+  ],
+  "manufacturer": "Bowman",
+  "series": "2024 Bowman U Best",
+  "set": "2024-25 Bowman's Best University",
+  "season": "2024-25",
+  "year": "2025",
+  "issue": "PJRA-KH",
+  "grader": "PSA",
+  "grade": "9",
+  "cert": "118411704",
+  "variant_tag": "Jumbo-Relic-Auto",
+  "key_notes": [
+   "Prospect Jumbo Relic Autograph, Orange Mini-Diamond parallel; player-worn patch",
+   "Topps certified autograph; USC Trojans"
+  ]
+ },
+ "listing": {
+  "title": "2024-25 Bowman U Best Kayleigh Heckel Jumbo Patch Auto Orange Mini Diamond PSA 9"
+ },
+ "photos": [
+  "PSA-118411704-1.jpg",
+  "PSA-118411704-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-19-wnba-10d"
+  }
+ ],
+ "photo_checks": {
+  "PSA-118411704-1.jpg": {
+   "fp": "3060207e60e2602670127246784677267726a6a6a766abe6b5a6bca6bff69ff6",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2024 Bowman U Best",
+    "issue": "PJRA-KH",
+    "grade": "9",
+    "cert": "118411704"
+   }
+  },
+  "PSA-118411704-2.jpg": {
+   "fp": "607961f871a474e47ce47de079e079a06b306c70afd0a9f0a6d8a970a934a6dc",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2024 Bowman U Best",
+    "issue": "PJRA-KH",
+    "grade": "9",
+    "cert": "118411704"
+   }
+  }
+ }
+}
