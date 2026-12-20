@@ -107,12 +107,12 @@ footer{font-size:13px;color:var(--mute)}
   <div class="eyebrow">Ebay Listing creation · project map</div>
   <h1>eBay Listing Ecosystem</h1>
   <p class="lede">Photos of graded comics and sports cards go in; a validated eBay bulk upload file comes out. This page lists every skill, what each new chat can reach, where item data lives, and what's still open. It's updated whenever the pipeline changes.</p>
-  <div class="meta"><span>Version <span class="mono">0.26</span></span><span>Updated <span class="mono">2026-12-20</span></span><span>Repo <span class="mono">vb2tech/ebay-images</span></span></div>
+  <div class="meta"><span>Version <span class="mono">0.27</span></span><span>Updated <span class="mono">2026-12-20</span></span><span>Repo <span class="mono">vb2tech/ebay-images</span></span></div>
 </header>
 
 <div class="stats" aria-label="Current numbers">
   <div class="stat"><b>5</b><span>skills in the pipeline</span></div>
-  <div class="stat"><b>257</b><span>items in the repo (102 comics, 155 cards)</span></div>
+  <div class="stat"><b>277</b><span>items in the repo (102 comics, 175 cards)</span></div>
   <div class="stat"><b>232</b><span>on eBay (101 comic drafts, 131 cards live)</span></div>
   <div class="stat"><b>2</b><span>listing groups (comics, cards)</span></div>
 </div>
@@ -205,7 +205,7 @@ footer{font-size:13px;color:var(--mute)}
   <div class="band"><h2 id="status-h">Item status</h2><span class="tag">listing.json → status</span></div>
   <div class="body">
     <div class="track">
-      <div class="state"><b>new</b><span class="count">0</span><span>in repo, no approved price</span></div><span class="sep">→</span>
+      <div class="state"><b>new</b><span class="count">20</span><span>in repo, no approved price</span></div><span class="sep">→</span>
       <div class="state"><b>priced</b><span class="count">0</span><span>price approved</span></div><span class="sep">→</span>
       <div class="state"><b>exported</b><span class="count">24</span><span>in an upload file</span></div><span class="sep">→</span>
       <div class="state cur"><b>uploaded</b><span class="count">232</span><span>confirmed on eBay</span></div>
@@ -236,6 +236,7 @@ footer{font-size:13px;color:var(--mute)}
       <li><span class="chip warn">You</span><div>Save the <b>Create bulk upload</b> skill card.</div></li>
       <li><span class="chip idle">Claude</span><div>Teach the validator eBay's drafts CSV layout (it currently applies live-listing rules to it).</div></li>
       <li><span class="chip warn">You</span><div>Finish and publish the 101 comic drafts in Seller Hub → Listings → Drafts (location Hartford, CT and shipping weren't in the drafts file). Delete any older drafts of the 18 re-uploaded books, which show the wrong photos.</div></li>
+      <li><span class="chip warn">You</span><div>Send costs for RAW-261220-14..32, a price for the 35-copy #103 WNBA Logo listing (RAW-261220-13, $10.99 proposed) and say whether #29 (#140 Checkerboard) is a second copy of #23; then the approval sheet and upload file follow.</div></li>
       <li><span class="chip warn">You</span><div>Upload batch <code>2026-12-20_cards-261328_raw12prizm</code> (12 raw Georgia Amoore 2025 Prizm rookies, $161.88; live on upload) and send eBay's results file. Costs for these 12 aren't on file, so the cost + 30% floor wasn't checked.</div></li>
       <li><span class="chip warn">You</span><div>Upload batch <code>2026-12-19_cards-261328_raw12</code> (12 raw Georgia Amoore rookies, $960.88; live on upload) and send eBay's results file.</div></li>
       <li><span class="chip warn">You</span><div>Send the <b>cert number</b> for Avengers #221 (CGC 4.0) so it can join the next batch.</div></li>
@@ -264,6 +265,7 @@ footer{font-size:13px;color:var(--mute)}
 <section class="slab" aria-labelledby="log-h">
   <div class="band"><h2 id="log-h">Changelog</h2><span class="tag">newest first</span></div>
   <div class="body log">
+    <div><time>2026-12-20</time><span>New raw list (20 items, status <b>new</b>): RAW-261220-13 is one <b>multi-quantity</b> listing (35 identical #103 WNBA Logo Prizm RCs); RAW-261220-14..32 are 19 single Amoore cards (unnumbered Prizm parallels, #140 variations, Groovy, Fractal, Abstract SSP, Donruss Net Marvels incl. Purple Laser 47/49, Throwback Signatures Green auto). Photos trimmed, 37 verified. The builder now writes listing.json <code>quantity</code> for raw cards and the validator no longer warns on quantity &gt; 1 for 4000-Ungraded rows. Seller confirmed the last 20 photos were repeats of the Prizm 12 batch; nothing added. Waiting for costs and price approval.</span></div>
     <div><time>2026-12-20</time><span>Second raw lot: 12 Georgia Amoore 2025 Prizm rookies (Blue Pulsar /199, Red Pulsar /299, Red Pandora /199; #140 photo variations). Seller approved the proposed prices without costs. Exported as <code>2026-12-20_cards-261328_raw12prizm</code> (Add, goes live; 4000-Ungraded): strict PASS, 0 errors, 0 warnings, 24 photos verified.</span></div>
     <div><time>2026-12-19</time><span>First <b>raw-card batch</b>: the seller confirmed serials (#7 is 46/99), sent costs and approved prices (higher of cost + 60% and the market proposal). Exported as <code>2026-12-19_cards-261328_raw12</code> (Add, goes live; 4000-Ungraded, Near mint or better): strict PASS, 0 errors, 0 warnings, 24 photos verified. The photo check now accepts seller-confirmed identical printed backs (<code>identical_back_ok</code>).</span></div>
     <div><time>2026-12-19</time><span>The seller uploaded the 7-card retry batch <code>2026-12-19_cards-261328_7retry</code> (Nykesha Sales titles now say "Connecticut Sun"): marked <b>uploaded</b>. All 131 graded cards are on eBay (232 items).</span></div>
