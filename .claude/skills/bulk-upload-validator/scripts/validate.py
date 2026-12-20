@@ -340,7 +340,8 @@ def validate(path, rules, template=None, strict=False, repo=None, check_urls=Fal
         if q:
             if not re.fullmatch(r"\d+", q) or int(q) < 1:
                 A("ERROR", "Quantity", f"Quantity '{q}' must be a whole number of at least 1.")
-            elif int(q) != rules["fields"]["Quantity"].get("project_expect", int(q)):
+            elif int(q) != rules["fields"]["Quantity"].get("project_expect", int(q)) and \
+                    not str(g(vals, "Condition ID") or "").startswith("4000"):
                 A("WARNING", "Quantity", f"Quantity {q}: graded slabs are unique, expected 1.")
 
         # --- condition descriptors (trading cards: grader / grade / cert for 2750-Graded)

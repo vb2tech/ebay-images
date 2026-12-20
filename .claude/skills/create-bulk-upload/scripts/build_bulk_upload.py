@@ -232,7 +232,7 @@ def main():
         return {
             "Action": action, "Custom label (SKU)": d["sku"], "Category name": D["category_name"],
             "Category ID": D["category_id"], "Title": L.build_title(d),
-            "Start price": (L.money(d["pricing"]["final"]), True), "Quantity": (D["quantity"], True),
+            "Start price": (L.money(d["pricing"]["final"]), True), "Quantity": (int(d.get("quantity") or D["quantity"]), True),
             "Item photo URL": "|".join(L.photos_of(d)),
             **({"Condition ID": D.get("condition_raw", "4000-Ungraded"),
                 hdr_k("CD:Card Condition"): descriptor("Card Condition - (ID: 40001)",

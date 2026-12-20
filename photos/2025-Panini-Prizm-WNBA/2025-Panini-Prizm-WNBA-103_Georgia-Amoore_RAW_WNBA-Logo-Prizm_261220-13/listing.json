@@ -1,0 +1,94 @@
+{
+ "sku": "RAW-261220-13",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-20-raw-amoore-logo-35",
+ "item": {
+  "sport": "Basketball",
+  "player": "Georgia Amoore",
+  "league": "WNBA",
+  "team": [
+   "Washington Mystics"
+  ],
+  "manufacturer": "Panini",
+  "season": "2025",
+  "year": "2025",
+  "grader": "RAW",
+  "grade": "RAW",
+  "card_condition": "Near mint or better",
+  "series": "2025 Panini Prizm WNBA",
+  "set": "2025 Panini Prizm WNBA",
+  "autographed": false,
+  "card_name": "Georgia Amoore",
+  "issue": "103",
+  "parallel": "WNBA Logo Prizm",
+  "variant_tag": "WNBA-Logo-Prizm",
+  "features": [
+   "Rookie",
+   "Base Set",
+   "Parallel/Variety"
+  ],
+  "key_notes": [
+   "Rookie card (RC), WNBA Logo Prizm parallel (unnumbered, Dick's Sporting Goods blaster exclusive)",
+   "Washington Mystics"
+  ],
+  "footer": "Multi-quantity listing: identical copies of this card are available. You will receive one copy in the same near mint or better condition as the card pictured. Ships protected in a penny sleeve and top loader in a padded mailer."
+ },
+ "listing": {
+  "title": "2025 Panini Prizm WNBA #103 Georgia Amoore RC WNBA Logo Prizm Mystics"
+ },
+ "photos": [
+  "RAW-261220-13-1.jpg",
+  "RAW-261220-13-2.jpg"
+ ],
+ "pricing": {
+  "proposed": 10.99,
+  "confidence": "low",
+  "basis": "seller rule: cost x1.6 = 10.40 -> 10.99; unnumbered WNBA Logo Prizm RCs of mid-tier players sell low (non-RC Logo Prizm ~$1.50); 2024 Angel Reese Logo Prizm RC sold $24.50",
+  "proposed_at": "2026-12-20"
+ },
+ "needs_review": [
+  "quantity 35 identical copies: seller confirmed 2026-12-20"
+ ],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-20-raw-amoore-logo-35"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 10.99
+  }
+ ],
+ "quantity": 35,
+ "photo_checks": {
+  "RAW-261220-13-1.jpg": {
+   "fp": "0683ed2c811cee347378f378d27cd150e178f668d378f9f9b871d8f1d2a51f9f",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Panini Prizm WNBA Georgia Amoore RC WNBA Logo Prizm",
+    "issue": "103",
+    "grade": "RAW",
+    "cert": ""
+   }
+  },
+  "RAW-261220-13-2.jpg": {
+   "fp": "0003c014e1fcb00c8086d748dfd0ffe4df24f0ccf2c4b3c4b8809991e7cddf0d",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Panini WNBA Prizm Basketball Georgia Amoore",
+    "issue": "103",
+    "grade": "RAW",
+    "cert": ""
+   }
+  }
+ }
+}

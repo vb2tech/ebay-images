@@ -17,7 +17,7 @@ photos/<Series>/<Series>-<issue>_<Grader>-<grade>[_<Variant>]_<cert>/<SKU>-<n>.j
 This repo also holds the tools that turn these photos into eBay bulk uploads: see [CLAUDE.md](CLAUDE.md).
 Each book folder gets a `listing.json` (item details, price, upload status). Field requirements per eBay template: [docs/templates/](docs/templates/).
 
-## Books (257)
+## Books (258)
 
 | Series | Issue | Grade | Cert | Status | Folder |
 |---|---|---|---|---|---|
@@ -171,6 +171,7 @@ Each book folder gets a `listing.json` (item details, price, upload status). Fie
 | 2025 Panini Prizm WNBA | 103 | RAW RAW | (unreadable) | exported | [2025-Panini-Prizm-WNBA-103_Georgia-Amoore_RAW_Red-Pandora_261220-12](photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-103_Georgia-Amoore_RAW_Red-Pandora_261220-12/) |
 | 2025 Panini Prizm WNBA | 103 | RAW RAW | (unreadable) | exported | [2025-Panini-Prizm-WNBA-103_Georgia-Amoore_RAW_Red-Pulsar_261220-03](photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-103_Georgia-Amoore_RAW_Red-Pulsar_261220-03/) |
 | 2025 Panini Prizm WNBA | 103 | RAW RAW | (unreadable) | exported | [2025-Panini-Prizm-WNBA-103_Georgia-Amoore_RAW_Red-Pulsar_261220-10](photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-103_Georgia-Amoore_RAW_Red-Pulsar_261220-10/) |
+| 2025 Panini Prizm WNBA | 103 | RAW RAW | (unreadable) | new | [2025-Panini-Prizm-WNBA-103_Georgia-Amoore_RAW_WNBA-Logo-Prizm_261220-13](photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-103_Georgia-Amoore_RAW_WNBA-Logo-Prizm_261220-13/) |
 | 2025 Panini Prizm WNBA | 140 | RAW RAW | (unreadable) | exported | [2025-Panini-Prizm-WNBA-140_Georgia-Amoore_RAW_Red-Pandora-Variation_261220-05](photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-140_Georgia-Amoore_RAW_Red-Pandora-Variation_261220-05/) |
 | 2025 Panini Prizm WNBA | 140 | RAW RAW | (unreadable) | exported | [2025-Panini-Prizm-WNBA-140_Georgia-Amoore_RAW_Red-Pandora-Variation_261220-06](photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-140_Georgia-Amoore_RAW_Red-Pandora-Variation_261220-06/) |
 | 2025 Panini Prizm WNBA | 140 | RAW RAW | (unreadable) | exported | [2025-Panini-Prizm-WNBA-140_Georgia-Amoore_RAW_Red-Pandora-Variation_261220-07](photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-140_Georgia-Amoore_RAW_Red-Pandora-Variation_261220-07/) |

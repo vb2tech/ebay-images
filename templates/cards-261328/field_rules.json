@@ -39,6 +39,10 @@
     {
       "date": "2026-12-20",
       "change": "CDA:Certification Number stays standard for 2750-Graded only (only_condition 2750); raw cards (4000-Ungraded, SKU RAW-<yymmdd>-<nn>) carry CD:Card Condition instead."
+    },
+    {
+      "date": "2026-12-20",
+      "change": "Quantity: raw cards (4000-Ungraded) may list identical copies as one listing with quantity > 1 (listing.json \"quantity\"); the graded 'expected 1' warning no longer fires for raw rows."
     }
   ],
   "fields": {
@@ -100,7 +104,7 @@
       "type": "int",
       "min": 1,
       "project_expect": 1,
-      "notes": "Graded slabs are unique, so we expect 1."
+      "notes": "Graded slabs are unique, so we expect 1. Raw cards (4000-Ungraded) may list identical copies with a higher quantity (listing.json \"quantity\")."
     },
     "Item photo URL": {
       "tier": "required",
