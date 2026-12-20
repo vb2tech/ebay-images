@@ -34,7 +34,7 @@
   ]
  },
  "listing": {
-  "title": "2023 Panini Origins WNBA Auto Nykesha Sales Gold 4/10 SGC 9 Auto 10 CT Sun"
+  "title": "2023 Panini Origins Auto Nykesha Sales Gold 4/10 SGC 9 Auto 10 Connecticut Sun"
  },
  "photos": [
   "SGC-8888869-1.jpg",
@@ -69,6 +69,25 @@
    "date": "2026-12-20",
    "event": "exported",
    "batch": "2026-12-19_cards-261328_42",
+   "action": "Add"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "upload_failed",
+   "batch": "2026-12-19_cards-261328_42",
+   "reason": "Failure 240 Error - The item cannot be listed or modified. The title and/or description may contain improper words, or the listing or seller may be in violation of eBay policy.|It looks like you're listing multiple cards, but you have selected the Trading Cards Singles category. Please change the ca"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "title_changed",
+   "from": "2023 Panini Origins WNBA Auto Nykesha Sales Gold 4/10 SGC 9 Auto 10 CT Sun",
+   "to": "2023 Panini Origins Auto Nykesha Sales Gold 4/10 SGC 9 Auto 10 Connecticut Sun",
+   "reason": "eBay error 240: 'CT' read as card count"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "exported",
+   "batch": "2026-12-19_cards-261328_7retry",
    "action": "Add"
   }
  ],

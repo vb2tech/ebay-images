@@ -270,8 +270,6 @@
   "PSA-87004134",
   "SGC-2667787",
   "SGC-1726105",
-  "SGC-3766495",
-  "SGC-7568452",
   "PSA-23022318",
   "PSA-57685157",
   "PSA-70036169",
@@ -289,11 +287,6 @@
   "SGC-2956433",
   "SGC-7291271",
   "SGC-7199269",
-  "SGC-7769404",
-  "SGC-0567073",
-  "SGC-2221797",
-  "SGC-2415962",
-  "SGC-8888869",
   "SGC-9236553",
   "SGC-5626206",
   "SGC-7494653",
@@ -306,7 +299,15 @@
   "SGC-5493436",
   "PSA-143462585"
  ],
- "failed": [],
+ "failed": [
+  "SGC-3766495",
+  "SGC-7568452",
+  "SGC-7769404",
+  "SGC-0567073",
+  "SGC-2221797",
+  "SGC-2415962",
+  "SGC-8888869"
+ ],
  "confirmed_at": "2026-12-20",
- "upload_note": "seller confirms uploaded (reported 2026-12-19, 'everything has been uploaded'); no results file"
+ "upload_note": "eBay results file 2026-12-19: 35 live; 7 failed error 240 (multiple-cards check)"
 }

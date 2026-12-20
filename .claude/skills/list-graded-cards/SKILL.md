@@ -20,6 +20,7 @@ Pipeline: **ingest → trim photos → price → build → validate → hand ove
 Follow `.claude/skills/upload-lot-photos/SKILL.md`. For cards:
 - One item = one slab; front first, back second. Rotate sideways photos upright and show the seller before saving.
 - Read every label: year, set, card number, player, grader, grade (and auto grade), cert. Research team, league, season, rookie status. Folder: `photos/<Set>/<Set>-<num>_<Player>_<Grader>-<grade>_<cert>/`, SKU `<Grader>-<cert>`.
+- **No count words in titles.** eBay rejects a Trading Card Singles title that reads like a lot (error 240, "It looks like you're listing multiple cards"). On 2026-12-19, 7 of 42 cards failed only because their titles ended in "CT Sun" (eBay read "10 CT" as a card count). Spell out team names ("Connecticut Sun") and never use ct / count / lot / cards / set of / bundle / 2x. The validator fails such titles.
 - **One player name only.** eBay rejects a listing that looks like more than one card. 2010 Rittenhouse WNBA cards show two players (e.g. PSA label `MNTGMRY/JKBSN-ZGTA`), and PSA-87377829 was rejected on 2026-12-12 for that reason. For any card from that set, or any other card that names two players, **ask the seller which name to use**. Put only that name in the title, Player/Athlete and Card Name. Keep the second name out of the description too: store it under `item.internal_notes`, not `key_notes`, and never use "A / B" in any field.
 - `required_item` in `listing_defaults.json` lists the fields every card needs (series, issue, player, sport, league, team, manufacturer, season, grader, grade, cert).
 - Record a label read for every photo (`photo_check.py record`); no photo goes into an upload without one.
@@ -94,6 +95,7 @@ If the seller asks for a review step, `--schedule +7d` adds a start date (Add on
 | 12-11 | Plain CSV of the category template (#INFO rows, Add, scheduled, policy names) | failed (no results file) |
 | 12-12 | Category-template CSV as Draft (header on line 1, condition 2750) | failed |
 | 12-12 | eBay's drafts template (11 columns) | failed; can't hold grader/grade/cert anyway |
+| 12-19 | 42-card file: 7 titles ending "CT Sun" | those 7 rows: error 240 "listing multiple cards" (the other 35 went live); retitled "Connecticut Sun" |
 | 12-12 | Active listings report + new rows | not an upload format (no action/photo/description columns) |
 Likely common cause of the failures after the first: the business-policy names those files used no longer existed on the account (the Dec 12 template lists none).
 

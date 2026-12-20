@@ -1,0 +1,55 @@
+{
+ "batch": "2026-12-19_cards-261328_7retry",
+ "group": "cards-261328",
+ "action": "Add",
+ "file": "uploads/2026-12-19_cards-261328_7retry/2026-12-19_cards-261328_7retry.xlsx",
+ "validated_xlsx": "uploads/2026-12-19_cards-261328_7retry/2026-12-19_cards-261328_7retry.xlsx",
+ "verdict": "PASS",
+ "plain_csv": "uploads/2026-12-19_cards-261328_7retry/2026-12-19_cards-261328_7retry.csv",
+ "items": [
+  {
+   "sku": "SGC-3766495",
+   "title": "2005 Rittenhouse Nykesha Sales Auto All-WNBA 2nd Team SGC 9.5 Connecticut Sun",
+   "price": 79.99,
+   "folder": "photos/2005-Rittenhouse-WNBA/2005-Rittenhouse-WNBA-NNO_Nykesha-Sales_SGC-9.5_Auto_3766495"
+  },
+  {
+   "sku": "SGC-7568452",
+   "title": "2005 Rittenhouse Nykesha Sales Auto All-WNBA 2nd Team SGC 9 Mint Connecticut Sun",
+   "price": 73.99,
+   "folder": "photos/2005-Rittenhouse-WNBA/2005-Rittenhouse-WNBA-NNO_Nykesha-Sales_SGC-9_Auto_7568452"
+  },
+  {
+   "sku": "SGC-7769404",
+   "title": "2023 Panini Origins Auto Nykesha Sales Blue 25/25 SGC 7 Auto 10 Connecticut Sun",
+   "price": 84.99,
+   "folder": "photos/2023-Panini-Origins-WNBA/2023-Panini-Origins-WNBA-OA-NKS_Nykesha-Sales_SGC-7_Blue-Auto_7769404"
+  },
+  {
+   "sku": "SGC-0567073",
+   "title": "2023 Panini Origins Auto Nykesha Sales Blue /25 SGC 8 Auto 10 Connecticut Sun",
+   "price": 72.99,
+   "folder": "photos/2023-Panini-Origins-WNBA/2023-Panini-Origins-WNBA-OA-NKS_Nykesha-Sales_SGC-8_Blue-Auto_0567073"
+  },
+  {
+   "sku": "SGC-2221797",
+   "title": "2023 Panini Origins Auto Nykesha Sales Blue 5/25 SGC 8 Auto 10 Connecticut Sun",
+   "price": 73.99,
+   "folder": "photos/2023-Panini-Origins-WNBA/2023-Panini-Origins-WNBA-OA-NKS_Nykesha-Sales_SGC-8_Blue-Auto_2221797"
+  },
+  {
+   "sku": "SGC-2415962",
+   "title": "2023 Panini Origins Auto Nykesha Sales Blue 21/25 SGC 8 Auto 10 Connecticut Sun",
+   "price": 73.99,
+   "folder": "photos/2023-Panini-Origins-WNBA/2023-Panini-Origins-WNBA-OA-NKS_Nykesha-Sales_SGC-8_Blue-Auto_2415962"
+  },
+  {
+   "sku": "SGC-8888869",
+   "title": "2023 Panini Origins Auto Nykesha Sales Gold 4/10 SGC 9 Auto 10 Connecticut Sun",
+   "price": 116.99,
+   "folder": "photos/2023-Panini-Origins-WNBA/2023-Panini-Origins-WNBA-OA-NKS_Nykesha-Sales_SGC-9_Gold-Auto_8888869"
+  }
+ ],
+ "shipping_profile": "(legacy columns)",
+ "schedule_gmt": null
+}

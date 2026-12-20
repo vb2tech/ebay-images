@@ -313,6 +313,14 @@ def validate(path, rules, template=None, strict=False, repo=None, check_urls=Fal
             A("ERROR", "Title", f"Title is {len(title)} characters (max 80).", "Shorten it.")
         if re.search(r"[<>]", title):
             A("WARNING", "Title", "Title contains < or >, which eBay strips or rejects.")
+        # eBay error 240 (2026-12-19): in Trading Card Singles (261328) a title with a word that
+        # reads as a multi-card lot is rejected as "listing multiple cards". All 7 failures that
+        # day ended in "CT Sun": eBay reads "10 CT" / "CT" as a card count.
+        if title and cid == "261328":
+            mc = re.search(r"\b(ct|cnt|count|lot|lots|cards|set of|bundle|\d+\s*x)\b", title, re.I)
+            if mc:
+                A("ERROR", "Title", f"Title contains '{mc.group(0)}', which eBay reads as several cards "
+                  "(error 240, Trading Card Singles).", "Spell it out, e.g. 'Connecticut Sun' instead of 'CT Sun'.")
         if title:
             seen["Title"].append((title, rown))
 

@@ -1,7 +1,7 @@
 {
  "sku": "PSA-23022318",
  "template": "cards-261328",
- "status": "exported",
+ "status": "uploaded",
  "lot": "lot-2026-12-19-wnba-10",
  "item": {
   "sport": "Basketball",
@@ -66,6 +66,12 @@
    "event": "exported",
    "batch": "2026-12-19_cards-261328_42",
    "action": "Add"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "uploaded",
+   "batch": "2026-12-19_cards-261328_42",
+   "note": "eBay results file 2026-12-19: 35 live; 7 failed error 240 (multiple-cards check)"
   }
  ],
  "photo_checks": {

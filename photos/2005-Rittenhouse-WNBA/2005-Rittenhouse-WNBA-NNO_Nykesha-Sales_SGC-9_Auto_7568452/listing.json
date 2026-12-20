@@ -32,7 +32,7 @@
   ]
  },
  "listing": {
-  "title": "2005 Rittenhouse WNBA Nykesha Sales Auto All-WNBA 2nd Team SGC 9 Mint CT Sun"
+  "title": "2005 Rittenhouse Nykesha Sales Auto All-WNBA 2nd Team SGC 9 Mint Connecticut Sun"
  },
  "photos": [
   "SGC-7568452-1.jpg",
@@ -67,6 +67,25 @@
    "date": "2026-12-20",
    "event": "exported",
    "batch": "2026-12-19_cards-261328_42",
+   "action": "Add"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "upload_failed",
+   "batch": "2026-12-19_cards-261328_42",
+   "reason": "Failure 240 Error - The item cannot be listed or modified. The title and/or description may contain improper words, or the listing or seller may be in violation of eBay policy.|It looks like you're listing multiple cards, but you have selected the Trading Cards Singles category. Please change the ca"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "title_changed",
+   "from": "2005 Rittenhouse WNBA Nykesha Sales Auto All-WNBA 2nd Team SGC 9 Mint CT Sun",
+   "to": "2005 Rittenhouse Nykesha Sales Auto All-WNBA 2nd Team SGC 9 Mint Connecticut Sun",
+   "reason": "eBay error 240: 'CT' read as card count"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "exported",
+   "batch": "2026-12-19_cards-261328_7retry",
    "action": "Add"
   }
  ],
