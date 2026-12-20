@@ -15,5 +15,11 @@
   }
  ],
  "shipping_profile": "(legacy columns)",
- "schedule_gmt": null
+ "schedule_gmt": null,
+ "uploaded": [
+  "PSA-87377829"
+ ],
+ "failed": [],
+ "confirmed_at": "2026-12-20",
+ "upload_note": "seller confirms uploaded (reported 2026-12-19, 'everything has been uploaded'); no results file"
 }

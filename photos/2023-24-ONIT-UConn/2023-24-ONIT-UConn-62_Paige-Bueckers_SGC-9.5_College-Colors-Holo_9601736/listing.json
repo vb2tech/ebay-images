@@ -1,7 +1,7 @@
 {
  "sku": "SGC-9601736",
  "template": "cards-261328",
- "status": "exported",
+ "status": "uploaded",
  "lot": "lot-2026-12-13-bueckers-10",
  "item": {
   "sport": "Basketball",
@@ -68,6 +68,12 @@
    "event": "exported",
    "batch": "2026-12-13_cards-261328_bueckers23",
    "action": "Add"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "uploaded",
+   "batch": "2026-12-13_cards-261328_bueckers23",
+   "note": "seller confirms uploaded (reported 2026-12-19, 'everything has been uploaded'); no results file"
   }
  ],
  "photo_checks": {
