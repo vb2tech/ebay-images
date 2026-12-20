@@ -40,13 +40,23 @@
   "SGC-0567073-1.jpg",
   "SGC-0567073-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 39.99,
+  "confidence": "low",
+  "basis": "Origins base auto ended $6; Blue /25",
+  "proposed_at": "2026-12-20"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-20",
    "event": "ingested",
    "lot": "lot-2026-12-19-wnba-9c"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 39.99
   }
  ],
  "photo_checks": {

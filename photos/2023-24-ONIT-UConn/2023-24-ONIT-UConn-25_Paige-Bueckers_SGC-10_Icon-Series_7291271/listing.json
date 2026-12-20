@@ -37,13 +37,23 @@
   "SGC-7291271-1.jpg",
   "SGC-7291271-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 149.99,
+  "confidence": "medium",
+  "basis": "PSA 10 same card listed $159.99; SGC 10 = 95%",
+  "proposed_at": "2026-12-20"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-20",
    "event": "ingested",
    "lot": "lot-2026-12-19-wnba-9c"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 149.99
   }
  ],
  "photo_checks": {

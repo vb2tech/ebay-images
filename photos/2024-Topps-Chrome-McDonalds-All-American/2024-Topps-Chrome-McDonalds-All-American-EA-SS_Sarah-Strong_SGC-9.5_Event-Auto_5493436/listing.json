@@ -38,13 +38,23 @@
   "SGC-5493436-1.jpg",
   "SGC-5493436-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 219.99,
+  "confidence": "medium",
+  "basis": "EA-SS guide raw $119.38, grade 9 $195; ask $149.99",
+  "proposed_at": "2026-12-20"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-20",
    "event": "ingested",
    "lot": "lot-2026-12-19-wnba-9c"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 219.99
   }
  ],
  "photo_checks": {

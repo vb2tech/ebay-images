@@ -39,13 +39,23 @@
   "SGC-2667787-1.jpg",
   "SGC-2667787-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 34.99,
+  "confidence": "low",
+  "basis": "Fresh Ink raw guide $7.86; SGC auto 10 premium",
+  "proposed_at": "2026-12-20"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-20",
    "event": "ingested",
    "lot": "lot-2026-12-19-wnba-9c"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 34.99
   }
  ],
  "photo_checks": {

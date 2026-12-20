@@ -38,13 +38,23 @@
   "SGC-7494653-1.jpg",
   "SGC-7494653-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 149.99,
+  "confidence": "low",
+  "basis": "5/5 parallel, no comps",
+  "proposed_at": "2026-12-20"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-20",
    "event": "ingested",
    "lot": "lot-2026-12-19-wnba-9c"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 149.99
   }
  ],
  "photo_checks": {

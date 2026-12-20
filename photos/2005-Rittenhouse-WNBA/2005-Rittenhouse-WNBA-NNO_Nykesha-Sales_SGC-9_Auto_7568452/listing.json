@@ -38,13 +38,23 @@
   "SGC-7568452-1.jpg",
   "SGC-7568452-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 69.99,
+  "confidence": "low",
+  "basis": "same card SGC 9.5 proposed $79.99",
+  "proposed_at": "2026-12-20"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-20",
    "event": "ingested",
    "lot": "lot-2026-12-19-wnba-10d"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 69.99
   }
  ],
  "photo_checks": {

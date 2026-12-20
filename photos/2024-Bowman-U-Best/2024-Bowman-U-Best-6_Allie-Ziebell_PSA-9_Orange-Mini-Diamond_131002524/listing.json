@@ -37,13 +37,23 @@
   "PSA-131002524-1.jpg",
   "PSA-131002524-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 29.99,
+  "confidence": "low",
+  "basis": "Ziebell geometric raw ~$18",
+  "proposed_at": "2026-12-20"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-20",
    "event": "ingested",
    "lot": "lot-2026-12-19-wnba-10d"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 29.99
   }
  ],
  "photo_checks": {

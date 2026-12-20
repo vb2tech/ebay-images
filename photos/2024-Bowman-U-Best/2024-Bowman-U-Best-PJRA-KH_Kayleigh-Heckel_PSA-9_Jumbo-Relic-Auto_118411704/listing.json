@@ -39,13 +39,23 @@
   "PSA-118411704-1.jpg",
   "PSA-118411704-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 99.99,
+  "confidence": "low",
+  "basis": "no comps; jumbo patch auto",
+  "proposed_at": "2026-12-20"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-20",
    "event": "ingested",
    "lot": "lot-2026-12-19-wnba-10d"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 99.99
   }
  ],
  "photo_checks": {
