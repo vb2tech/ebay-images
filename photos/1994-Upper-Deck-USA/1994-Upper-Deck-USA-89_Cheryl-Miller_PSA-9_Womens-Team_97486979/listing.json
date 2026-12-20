@@ -42,7 +42,7 @@
   "confidence": "medium",
   "basis": "PSA 9 sales $22-$40.16",
   "proposed_at": "2026-12-20",
-  "final": 49.99,
+  "final": 59.99,
   "approved_at": "2026-12-20"
  },
  "needs_review": [],
@@ -61,6 +61,11 @@
    "date": "2026-12-20",
    "event": "price_approved",
    "price": 49.99
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_approved",
+   "price": 59.99
   }
  ],
  "photo_checks": {
