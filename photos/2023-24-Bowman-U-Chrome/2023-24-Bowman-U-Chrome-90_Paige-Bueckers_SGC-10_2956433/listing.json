@@ -1,7 +1,7 @@
 {
  "sku": "SGC-2956433",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-19-wnba-10b",
  "item": {
   "sport": "Basketball",
@@ -41,7 +41,9 @@
   "proposed": 79.99,
   "confidence": "high",
   "basis": "same card SGC 10 listed at $79.99 by seller (Dec batch)",
-  "proposed_at": "2026-12-20"
+  "proposed_at": "2026-12-20",
+  "final": 76.99,
+  "approved_at": "2026-12-20"
  },
  "needs_review": [],
  "history": [
@@ -54,6 +56,11 @@
    "date": "2026-12-20",
    "event": "price_proposed",
    "price": 79.99
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_approved",
+   "price": 76.99
   }
  ],
  "photo_checks": {

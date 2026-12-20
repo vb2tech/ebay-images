@@ -1,7 +1,7 @@
 {
  "sku": "SGC-5083863",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-19-wnba-10",
  "item": {
   "sport": "Basketball",
@@ -40,7 +40,9 @@
   "proposed": 58.99,
   "confidence": "medium",
   "basis": "grade 9.5 guide ~$48; BGS 9.5 sold $49.99",
-  "proposed_at": "2026-12-20"
+  "proposed_at": "2026-12-20",
+  "final": 153.99,
+  "approved_at": "2026-12-20"
  },
  "needs_review": [],
  "history": [
@@ -53,6 +55,11 @@
    "date": "2026-12-20",
    "event": "price_proposed",
    "price": 58.99
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_approved",
+   "price": 153.99
   }
  ],
  "photo_checks": {

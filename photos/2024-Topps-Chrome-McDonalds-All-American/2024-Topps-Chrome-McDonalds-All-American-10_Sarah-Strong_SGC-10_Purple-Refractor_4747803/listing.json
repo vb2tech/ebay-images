@@ -1,7 +1,7 @@
 {
  "sku": "SGC-4747803",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-19-wnba-10b",
  "item": {
   "sport": "Basketball",
@@ -42,7 +42,9 @@
   "proposed": 78.99,
   "confidence": "medium",
   "basis": "Purple /150 PSA 10 guide $68.84; SGC 10 = 95%",
-  "proposed_at": "2026-12-20"
+  "proposed_at": "2026-12-20",
+  "final": 42.99,
+  "approved_at": "2026-12-20"
  },
  "needs_review": [],
  "history": [
@@ -55,6 +57,11 @@
    "date": "2026-12-20",
    "event": "price_proposed",
    "price": 78.99
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_approved",
+   "price": 42.99
   }
  ],
  "photo_checks": {

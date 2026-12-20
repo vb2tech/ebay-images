@@ -1,7 +1,7 @@
 {
  "sku": "SGC-2667787",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-19-wnba-9c",
  "item": {
   "sport": "Basketball",
@@ -43,7 +43,9 @@
   "proposed": 34.99,
   "confidence": "low",
   "basis": "Fresh Ink raw guide $7.86; SGC auto 10 premium",
-  "proposed_at": "2026-12-20"
+  "proposed_at": "2026-12-20",
+  "final": 146.99,
+  "approved_at": "2026-12-20"
  },
  "needs_review": [],
  "history": [
@@ -56,6 +58,11 @@
    "date": "2026-12-20",
    "event": "price_proposed",
    "price": 34.99
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_approved",
+   "price": 146.99
   }
  ],
  "photo_checks": {

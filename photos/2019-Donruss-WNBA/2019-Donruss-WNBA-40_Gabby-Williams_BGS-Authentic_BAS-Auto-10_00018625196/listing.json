@@ -1,7 +1,7 @@
 {
  "sku": "BGS-00018625196",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-19-wnba-10b",
  "item": {
   "sport": "Basketball",
@@ -42,7 +42,9 @@
   "proposed": 79.99,
   "confidence": "low",
   "basis": "BAS auto 10 Donruss cards of other players asked/sold ~$150",
-  "proposed_at": "2026-12-20"
+  "proposed_at": "2026-12-20",
+  "final": 72.99,
+  "approved_at": "2026-12-20"
  },
  "needs_review": [],
  "history": [
@@ -55,6 +57,11 @@
    "date": "2026-12-20",
    "event": "price_proposed",
    "price": 79.99
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_approved",
+   "price": 72.99
   }
  ],
  "photo_checks": {

@@ -1,7 +1,7 @@
 {
  "sku": "PSA-119864211",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-19-wnba-10d",
  "item": {
   "sport": "Basketball",
@@ -43,7 +43,9 @@
   "proposed": 49.99,
   "confidence": "low",
   "basis": "Gold /10 parallel, no comps",
-  "proposed_at": "2026-12-20"
+  "proposed_at": "2026-12-20",
+  "final": 61.99,
+  "approved_at": "2026-12-20"
  },
  "needs_review": [],
  "history": [
@@ -56,6 +58,11 @@
    "date": "2026-12-20",
    "event": "price_proposed",
    "price": 49.99
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_approved",
+   "price": 61.99
   }
  ],
  "photo_checks": {

@@ -1,7 +1,7 @@
 {
  "sku": "PSA-97486979",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-19-wnba-10",
  "item": {
   "sport": "Basketball",
@@ -41,7 +41,9 @@
   "proposed": 48.99,
   "confidence": "medium",
   "basis": "PSA 9 sales $22-$40.16",
-  "proposed_at": "2026-12-20"
+  "proposed_at": "2026-12-20",
+  "final": 49.99,
+  "approved_at": "2026-12-20"
  },
  "needs_review": [],
  "history": [
@@ -54,6 +56,11 @@
    "date": "2026-12-20",
    "event": "price_proposed",
    "price": 48.99
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_approved",
+   "price": 49.99
   }
  ],
  "photo_checks": {

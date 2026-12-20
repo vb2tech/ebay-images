@@ -1,7 +1,7 @@
 {
  "sku": "SGC-1726105",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-19-wnba-10b",
  "item": {
   "sport": "Basketball",
@@ -43,7 +43,9 @@
   "proposed": 29.99,
   "confidence": "low",
   "basis": "Fresh Ink raw guide $7.86; no graded comps",
-  "proposed_at": "2026-12-20"
+  "proposed_at": "2026-12-20",
+  "final": 75.99,
+  "approved_at": "2026-12-20"
  },
  "needs_review": [],
  "history": [
@@ -56,6 +58,11 @@
    "date": "2026-12-20",
    "event": "price_proposed",
    "price": 29.99
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_approved",
+   "price": 75.99
   }
  ],
  "photo_checks": {

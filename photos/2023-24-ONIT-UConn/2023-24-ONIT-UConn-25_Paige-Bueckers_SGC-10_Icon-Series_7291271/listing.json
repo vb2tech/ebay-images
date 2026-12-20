@@ -1,7 +1,7 @@
 {
  "sku": "SGC-7291271",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-19-wnba-9c",
  "item": {
   "sport": "Basketball",
@@ -41,7 +41,9 @@
   "proposed": 149.99,
   "confidence": "medium",
   "basis": "PSA 10 same card listed $159.99; SGC 10 = 95%",
-  "proposed_at": "2026-12-20"
+  "proposed_at": "2026-12-20",
+  "final": 88.99,
+  "approved_at": "2026-12-20"
  },
  "needs_review": [],
  "history": [
@@ -54,6 +56,11 @@
    "date": "2026-12-20",
    "event": "price_proposed",
    "price": 149.99
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_approved",
+   "price": 88.99
   }
  ],
  "photo_checks": {

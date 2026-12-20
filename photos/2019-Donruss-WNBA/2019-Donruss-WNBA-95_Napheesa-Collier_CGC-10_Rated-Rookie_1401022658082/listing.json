@@ -1,7 +1,7 @@
 {
  "sku": "CGC-1401022658082",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-19-wnba-1f",
  "item": {
   "sport": "Basketball",
@@ -42,7 +42,9 @@
   "proposed": 199.99,
   "confidence": "medium",
   "basis": "Collier RR PSA 10 guide $184-$320; CGC 10 = 80%",
-  "proposed_at": "2026-12-20"
+  "proposed_at": "2026-12-20",
+  "final": 222.99,
+  "approved_at": "2026-12-20"
  },
  "needs_review": [],
  "history": [
@@ -55,6 +57,11 @@
    "date": "2026-12-20",
    "event": "price_proposed",
    "price": 199.99
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_approved",
+   "price": 222.99
   }
  ],
  "photo_checks": {

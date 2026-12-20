@@ -1,7 +1,7 @@
 {
  "sku": "PSA-123728877",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-19-wnba-10",
  "item": {
   "sport": "Basketball",
@@ -41,7 +41,9 @@
   "proposed": 24.99,
   "confidence": "low",
   "basis": "Orange Geo /25 raw $13-$57; Ziebell geo raw $18",
-  "proposed_at": "2026-12-20"
+  "proposed_at": "2026-12-20",
+  "final": 56.99,
+  "approved_at": "2026-12-20"
  },
  "needs_review": [],
  "history": [
@@ -54,6 +56,11 @@
    "date": "2026-12-20",
    "event": "price_proposed",
    "price": 24.99
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_approved",
+   "price": 56.99
   }
  ],
  "photo_checks": {
