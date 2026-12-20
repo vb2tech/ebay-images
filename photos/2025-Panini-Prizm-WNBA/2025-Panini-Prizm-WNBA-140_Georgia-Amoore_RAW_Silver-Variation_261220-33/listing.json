@@ -1,7 +1,7 @@
 {
  "sku": "RAW-261220-33",
  "template": "cards-261328",
- "status": "new",
+ "status": "exported",
  "lot": "lot-2026-12-20-raw-amoore-silver140",
  "item": {
   "sport": "Basketball",
@@ -46,7 +46,9 @@
   "proposed": 4.99,
   "confidence": "low",
   "basis": "matches seller-approved $5.49 for the other unnumbered #140 variation parallels",
-  "proposed_at": "2026-12-20"
+  "proposed_at": "2026-12-20",
+  "final": 5.49,
+  "approved_at": "2026-12-20"
  },
  "needs_review": [],
  "history": [
@@ -59,6 +61,17 @@
    "date": "2026-12-20",
    "event": "price_proposed",
    "price": 4.99
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_approved",
+   "price": 5.49
+  },
+  {
+   "date": "2026-12-20",
+   "event": "exported",
+   "batch": "2026-12-20_cards-261328_raw-list20",
+   "action": "Add"
   }
  ],
  "quantity": 10,

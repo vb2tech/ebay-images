@@ -31,7 +31,8 @@
   "key_notes": [
    "Rookie card (RC), Silver Prizm parallel (unnumbered)",
    "Washington Mystics"
-  ]
+  ],
+  "footer": "Multi-quantity listing: identical copies of this card are available. You will receive one copy in the same near mint or better condition as the card pictured. Ships protected in a penny sleeve and top loader in a padded mailer."
  },
  "listing": {
   "title": "2025 Panini Prizm WNBA #103 Georgia Amoore RC Silver Prizm Mystics Rookie"
@@ -70,6 +71,12 @@
    "event": "exported",
    "batch": "2026-12-20_cards-261328_raw-list19",
    "action": "Add"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "exported",
+   "batch": "2026-12-20_cards-261328_raw-list20",
+   "action": "Add"
   }
  ],
  "photo_checks": {
@@ -100,5 +107,5 @@
    }
   }
  },
- "quantity": 1
+ "quantity": 10
 }
