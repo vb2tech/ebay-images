@@ -81,5 +81,22 @@
   }
  ],
  "shipping_profile": "(legacy columns)",
- "schedule_gmt": null
+ "schedule_gmt": null,
+ "uploaded": [
+  "RAW-261220-01",
+  "RAW-261220-02",
+  "RAW-261220-08",
+  "RAW-261220-09",
+  "RAW-261220-12",
+  "RAW-261220-03",
+  "RAW-261220-10",
+  "RAW-261220-05",
+  "RAW-261220-06",
+  "RAW-261220-07",
+  "RAW-261220-11",
+  "RAW-261220-04"
+ ],
+ "failed": [],
+ "confirmed_at": "2026-12-20",
+ "upload_note": "Seller said the 12 serial-numbered Prizm cards were uploaded (2026-12-20); no results file"
 }

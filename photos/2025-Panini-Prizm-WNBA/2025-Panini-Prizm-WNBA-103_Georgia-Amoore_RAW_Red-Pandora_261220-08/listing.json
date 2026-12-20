@@ -1,7 +1,7 @@
 {
  "sku": "RAW-261220-08",
  "template": "cards-261328",
- "status": "exported",
+ "status": "uploaded",
  "lot": "lot-2026-12-20-raw-amoore-prizm-10",
  "item": {
   "sport": "Basketball",
@@ -73,6 +73,12 @@
    "event": "exported",
    "batch": "2026-12-20_cards-261328_raw12prizm",
    "action": "Add"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "uploaded",
+   "batch": "2026-12-20_cards-261328_raw12prizm",
+   "note": "Seller said the 12 serial-numbered Prizm cards were uploaded (2026-12-20); no results file"
   }
  ],
  "photo_checks": {
