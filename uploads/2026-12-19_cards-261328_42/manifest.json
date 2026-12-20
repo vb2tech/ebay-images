@@ -1,0 +1,265 @@
+{
+ "batch": "2026-12-19_cards-261328_42",
+ "group": "cards-261328",
+ "action": "Add",
+ "file": "uploads/2026-12-19_cards-261328_42/2026-12-19_cards-261328_42.xlsx",
+ "validated_xlsx": "uploads/2026-12-19_cards-261328_42/2026-12-19_cards-261328_42.xlsx",
+ "verdict": "PASS WITH WARNINGS",
+ "plain_csv": "uploads/2026-12-19_cards-261328_42/2026-12-19_cards-261328_42.csv",
+ "items": [
+  {
+   "sku": "PSA-97486979",
+   "title": "1994 Upper Deck USA Women's Team #89 Cheryl Miller PSA 9 Mint Olympics USC",
+   "price": 59.99,
+   "folder": "photos/1994-Upper-Deck-USA/1994-Upper-Deck-USA-89_Cheryl-Miller_PSA-9_Womens-Team_97486979"
+  },
+  {
+   "sku": "PSA-27290490",
+   "title": "1997 Pinnacle Inside WNBA #3 Rebecca Lobo Rookie RC PSA 10 Gem Mint NY Liberty",
+   "price": 126.99,
+   "folder": "photos/1997-Pinnacle-Inside-WNBA/1997-Pinnacle-Inside-WNBA-3_Rebecca-Lobo_PSA-10_27290490"
+  },
+  {
+   "sku": "PSA-63168204",
+   "title": "1997 Pinnacle Inside WNBA My Town! #8 Rebecca Lobo PSA 10 Gem Mint NY Liberty",
+   "price": 89.99,
+   "folder": "photos/1997-Pinnacle-Inside-WNBA/1997-Pinnacle-Inside-WNBA-8_Rebecca-Lobo_PSA-10_My-Town_63168204"
+  },
+  {
+   "sku": "SGC-4147859",
+   "title": "1999 SkyBox Hoops WNBA Autographics Nykesha Sales Auto SGC 9 Mint Miracle",
+   "price": 64.99,
+   "folder": "photos/1999-Hoops-WNBA/1999-Hoops-WNBA-NNO_Nykesha-Sales_SGC-9_Autographics_4147859"
+  },
+  {
+   "sku": "PSA-87004134",
+   "title": "1999 Fleer Ultra WNBA #104 Nykesha Sales Rookie RC PSA 8 NM-MT Orlando Miracle",
+   "price": 18.99,
+   "folder": "photos/1999-Ultra-WNBA/1999-Ultra-WNBA-104_Nykesha-Sales_PSA-8_87004134"
+  },
+  {
+   "sku": "SGC-2667787",
+   "title": "1999 Fleer Ultra WNBA Fresh Ink Nykesha Sales Auto /400 SGC 9.5 Auto 10",
+   "price": 146.99,
+   "folder": "photos/1999-Ultra-WNBA/1999-Ultra-WNBA-NNO_Nykesha-Sales_SGC-9.5_Fresh-Ink-Auto10_2667787"
+  },
+  {
+   "sku": "SGC-1726105",
+   "title": "1999 Fleer Ultra WNBA Fresh Ink Nykesha Sales Auto /400 SGC 9.5 Orlando Miracle",
+   "price": 75.99,
+   "folder": "photos/1999-Ultra-WNBA/1999-Ultra-WNBA-NNO_Nykesha-Sales_SGC-9.5_Fresh-Ink_1726105"
+  },
+  {
+   "sku": "SGC-3766495",
+   "title": "2005 Rittenhouse WNBA Nykesha Sales Auto All-WNBA 2nd Team SGC 9.5 CT Sun",
+   "price": 79.99,
+   "folder": "photos/2005-Rittenhouse-WNBA/2005-Rittenhouse-WNBA-NNO_Nykesha-Sales_SGC-9.5_Auto_3766495"
+  },
+  {
+   "sku": "SGC-7568452",
+   "title": "2005 Rittenhouse WNBA Nykesha Sales Auto All-WNBA 2nd Team SGC 9 Mint CT Sun",
+   "price": 73.99,
+   "folder": "photos/2005-Rittenhouse-WNBA/2005-Rittenhouse-WNBA-NNO_Nykesha-Sales_SGC-9_Auto_7568452"
+  },
+  {
+   "sku": "PSA-23022318",
+   "title": "2007 Topps McDonald's All American #MM Maya Moore PSA 10 Gem Mint UConn Lynx",
+   "price": 262.99,
+   "folder": "photos/2007-Topps-McDonalds-All-American/2007-Topps-McDonalds-All-American-MM_Maya-Moore_PSA-10_23022318"
+  },
+  {
+   "sku": "PSA-57685157",
+   "title": "2007 Topps McDonald's All American #MM Maya Moore PSA 10 Gem Mint UConn Lynx",
+   "price": 262.99,
+   "folder": "photos/2007-Topps-McDonalds-All-American/2007-Topps-McDonalds-All-American-MM_Maya-Moore_PSA-10_57685157"
+  },
+  {
+   "sku": "PSA-70036169",
+   "title": "2007 Topps McDonald's All American #MM Maya Moore PSA 10 Gem Mint UConn Lynx",
+   "price": 262.99,
+   "folder": "photos/2007-Topps-McDonalds-All-American/2007-Topps-McDonalds-All-American-MM_Maya-Moore_PSA-10_70036169"
+  },
+  {
+   "sku": "SGC-2831327",
+   "title": "2007 Topps McDonald's All American #MM Maya Moore SGC 10 Gem Mint UConn Lynx",
+   "price": 179.99,
+   "folder": "photos/2007-Topps-McDonalds-All-American/2007-Topps-McDonalds-All-American-MM_Maya-Moore_SGC-10_2831327"
+  },
+  {
+   "sku": "SGC-5083863",
+   "title": "2007 Topps McDonald's All American #MM Maya Moore SGC 9.5 MT+ UConn Lynx",
+   "price": 153.99,
+   "folder": "photos/2007-Topps-McDonalds-All-American/2007-Topps-McDonalds-All-American-MM_Maya-Moore_SGC-9.5_5083863"
+  },
+  {
+   "sku": "BGS-0015488962",
+   "title": "2013-14 Exquisite Limited Logos Skylar Diggins Patch Auto /25 BGS 9 Notre Dame",
+   "price": 348.99,
+   "folder": "photos/2013-14-Exquisite-Collection-Limited-Logos/2013-14-Exquisite-Collection-Limited-Logos-LL-SD_Skylar-Diggins_BGS-9_0015488962"
+  },
+  {
+   "sku": "PSA-69071726",
+   "title": "2013-14 Fleer Retro SkyBox Prime Time Rookies Auto Skylar Diggins /60 PSA 9",
+   "price": 205.99,
+   "folder": "photos/2013-14-Fleer-Retro/2013-14-Fleer-Retro-16_Skylar-Diggins_PSA-9_Prime-Time-Rookies-Auto_69071726"
+  },
+  {
+   "sku": "PSA-69071715",
+   "title": "2013-14 Fleer Retro Ultra All Rookie Series Auto #ARS-2 Skylar Diggins PSA 9",
+   "price": 89.99,
+   "folder": "photos/2013-14-Fleer-Retro/2013-14-Fleer-Retro-ARS-2_Skylar-Diggins_PSA-9_All-Rookie-Auto_69071715"
+  },
+  {
+   "sku": "BGS-00018625196",
+   "title": "2019 Donruss WNBA #40 Gabby Williams Auto Beckett BAS Authentic 10 Chicago Sky",
+   "price": 79.99,
+   "folder": "photos/2019-Donruss-WNBA/2019-Donruss-WNBA-40_Gabby-Williams_BGS-Authentic_BAS-Auto-10_00018625196"
+  },
+  {
+   "sku": "CGC-1401022658082",
+   "title": "2019 Donruss WNBA #95 Napheesa Collier Rated Rookie RC CGC 10 Gem Mint Lynx",
+   "price": 222.99,
+   "folder": "photos/2019-Donruss-WNBA/2019-Donruss-WNBA-95_Napheesa-Collier_CGC-10_Rated-Rookie_1401022658082"
+  },
+  {
+   "sku": "SGC-3036897",
+   "title": "2019 Donruss WNBA #95 Napheesa Collier Rated Rookie RC SGC 9 Mint Lynx",
+   "price": 99.99,
+   "folder": "photos/2019-Donruss-WNBA/2019-Donruss-WNBA-95_Napheesa-Collier_SGC-9_Rated-Rookie_3036897"
+  },
+  {
+   "sku": "SGC-9361062",
+   "title": "2019 Donruss WNBA #95 Napheesa Collier Rated Rookie RC SGC 9 Mint Lynx",
+   "price": 99.99,
+   "folder": "photos/2019-Donruss-WNBA/2019-Donruss-WNBA-95_Napheesa-Collier_SGC-9_Rated-Rookie_9361062"
+  },
+  {
+   "sku": "PSA-97777300",
+   "title": "2019 Donruss WNBA Signature Series #JYG Jackie Young Auto PSA 9 Mint Aces",
+   "price": 112.99,
+   "folder": "photos/2019-Donruss-WNBA/2019-Donruss-WNBA-JYG_Jackie-Young_PSA-9_Signature-Series_97777300"
+  },
+  {
+   "sku": "PSA-95960324",
+   "title": "2020 Panini Prizm WNBA #90 Satou Sabally Rookie RC PSA 10 Gem Mint Dallas Wings",
+   "price": 95.99,
+   "folder": "photos/2020-Panini-Prizm-WNBA/2020-Panini-Prizm-WNBA-90_Satou-Sabally_PSA-10_95960324"
+  },
+  {
+   "sku": "SGC-2956433",
+   "title": "2023-24 Bowman U Chrome #90 Paige Bueckers 1st Bowman SGC 10 Gem Dallas Wings",
+   "price": 79.99,
+   "folder": "photos/2023-24-Bowman-U-Chrome/2023-24-Bowman-U-Chrome-90_Paige-Bueckers_SGC-10_2956433"
+  },
+  {
+   "sku": "SGC-7291271",
+   "title": "2023-24 ONIT UConn #25 Paige Bueckers Icon Series SGC 10 Gem Mint Dallas Wings",
+   "price": 149.99,
+   "folder": "photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-25_Paige-Bueckers_SGC-10_Icon-Series_7291271"
+  },
+  {
+   "sku": "SGC-7199269",
+   "title": "2023 Panini Origins Legacy Signatures Nykesha Sales Blue 12/25 SGC 8.5 Auto 10",
+   "price": 76.99,
+   "folder": "photos/2023-Panini-Origins-WNBA/2023-Panini-Origins-WNBA-LS-NSL_Nykesha-Sales_SGC-8.5_Legacy-Sig-Blue_7199269"
+  },
+  {
+   "sku": "SGC-7769404",
+   "title": "2023 Panini Origins WNBA Auto Nykesha Sales Blue 25/25 SGC 7 Auto 10 CT Sun",
+   "price": 84.99,
+   "folder": "photos/2023-Panini-Origins-WNBA/2023-Panini-Origins-WNBA-OA-NKS_Nykesha-Sales_SGC-7_Blue-Auto_7769404"
+  },
+  {
+   "sku": "SGC-0567073",
+   "title": "2023 Panini Origins WNBA Auto Nykesha Sales Blue /25 SGC 8 Auto 10 CT Sun",
+   "price": 72.99,
+   "folder": "photos/2023-Panini-Origins-WNBA/2023-Panini-Origins-WNBA-OA-NKS_Nykesha-Sales_SGC-8_Blue-Auto_0567073"
+  },
+  {
+   "sku": "SGC-2221797",
+   "title": "2023 Panini Origins WNBA Auto Nykesha Sales Blue 5/25 SGC 8 Auto 10 CT Sun",
+   "price": 73.99,
+   "folder": "photos/2023-Panini-Origins-WNBA/2023-Panini-Origins-WNBA-OA-NKS_Nykesha-Sales_SGC-8_Blue-Auto_2221797"
+  },
+  {
+   "sku": "SGC-2415962",
+   "title": "2023 Panini Origins WNBA Auto Nykesha Sales Blue 21/25 SGC 8 Auto 10 CT Sun",
+   "price": 73.99,
+   "folder": "photos/2023-Panini-Origins-WNBA/2023-Panini-Origins-WNBA-OA-NKS_Nykesha-Sales_SGC-8_Blue-Auto_2415962"
+  },
+  {
+   "sku": "SGC-8888869",
+   "title": "2023 Panini Origins WNBA Auto Nykesha Sales Gold 4/10 SGC 9 Auto 10 CT Sun",
+   "price": 116.99,
+   "folder": "photos/2023-Panini-Origins-WNBA/2023-Panini-Origins-WNBA-OA-NKS_Nykesha-Sales_SGC-9_Gold-Auto_8888869"
+  },
+  {
+   "sku": "SGC-9236553",
+   "title": "2024-25 Bowman U Chrome #37 JuJu Watkins Purple Lava Refractor SGC 10 USC",
+   "price": 52.99,
+   "folder": "photos/2024-25-Bowman-U-Chrome/2024-25-Bowman-U-Chrome-37_JuJu-Watkins_SGC-10_Purple-Lava_9236553"
+  },
+  {
+   "sku": "SGC-5626206",
+   "title": "2024-25 Bowman U Now #96 Sarah Strong Purple 7/25 SGC 10 Gem Mint UConn",
+   "price": 105.99,
+   "folder": "photos/2024-25-Bowman-U-Now/2024-25-Bowman-U-Now-96_Sarah-Strong_SGC-10_Purple_5626206"
+  },
+  {
+   "sku": "SGC-7494653",
+   "title": "2024-25 Panini Instant NIL #71 Azzi Fudd White Tiger 5/5 SGC 10 UConn",
+   "price": 209.99,
+   "folder": "photos/2024-25-Panini-Instant-NIL/2024-25-Panini-Instant-NIL-71_Azzi-Fudd_SGC-10_White-Tiger_7494653"
+  },
+  {
+   "sku": "PSA-119864211",
+   "title": "2024-25 Panini UConn College Contenders #5 Allie Ziebell Gold /10 PSA 9",
+   "price": 61.99,
+   "folder": "photos/2024-25-Panini-UConn/2024-25-Panini-UConn-5_Allie-Ziebell_PSA-9_Contenders-Gold_119864211"
+  },
+  {
+   "sku": "PSA-123728877",
+   "title": "2024 Bowman U Best #6 Allie Ziebell Orange Geometric /25 PSA 8 NM-MT UConn",
+   "price": 56.99,
+   "folder": "photos/2024-Bowman-U-Best/2024-Bowman-U-Best-6_Allie-Ziebell_PSA-8_Orange-Geometric_123728877"
+  },
+  {
+   "sku": "PSA-131002524",
+   "title": "2024 Bowman U Best #6 Allie Ziebell Orange Mini Diamond PSA 9 Mint UConn",
+   "price": 69.99,
+   "folder": "photos/2024-Bowman-U-Best/2024-Bowman-U-Best-6_Allie-Ziebell_PSA-9_Orange-Mini-Diamond_131002524"
+  },
+  {
+   "sku": "PSA-118411704",
+   "title": "2024-25 Bowman U Best Kayleigh Heckel Jumbo Patch Auto Orange Mini Diamond PSA 9",
+   "price": 99.99,
+   "folder": "photos/2024-Bowman-U-Best/2024-Bowman-U-Best-PJRA-KH_Kayleigh-Heckel_PSA-9_Jumbo-Relic-Auto_118411704"
+  },
+  {
+   "sku": "SGC-4747803",
+   "title": "2024 Topps Chrome McDonald's All American #10 Sarah Strong Purple /150 SGC 10",
+   "price": 78.99,
+   "folder": "photos/2024-Topps-Chrome-McDonalds-All-American/2024-Topps-Chrome-McDonalds-All-American-10_Sarah-Strong_SGC-10_Purple-Refractor_4747803"
+  },
+  {
+   "sku": "PSA-109313172",
+   "title": "2024 Topps Chrome McDonald's All American #74 Allie Ziebell Black /10 PSA 9",
+   "price": 83.99,
+   "folder": "photos/2024-Topps-Chrome-McDonalds-All-American/2024-Topps-Chrome-McDonalds-All-American-74_Allie-Ziebell_PSA-9_Black-Refractor_109313172"
+  },
+  {
+   "sku": "SGC-5493436",
+   "title": "2024 Topps Chrome McDonald's All American Event Auto EA-SS Sarah Strong SGC 9.5",
+   "price": 241.99,
+   "folder": "photos/2024-Topps-Chrome-McDonalds-All-American/2024-Topps-Chrome-McDonalds-All-American-EA-SS_Sarah-Strong_SGC-9.5_Event-Auto_5493436"
+  },
+  {
+   "sku": "PSA-143462585",
+   "title": "2025 Donruss WNBA Net Marvels #17 Georgia Amoore Rookie RC PSA 9 Mint Mystics",
+   "price": 25.99,
+   "folder": "photos/2025-Donruss-WNBA/2025-Donruss-WNBA-17_Georgia-Amoore_PSA-9_Net-Marvels_143462585"
+  }
+ ],
+ "shipping_profile": "(legacy columns)",
+ "schedule_gmt": null
+}
