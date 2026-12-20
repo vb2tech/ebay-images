@@ -58,5 +58,19 @@
   "include_extension_aspects": false,
   "description_footer": "You will receive the exact slab pictured. Photos show the actual item. Ships in a padded mailer with slab protection.",
   "best_offer_note": "Seller rule 2026-12-11: no Best Offer on cards; these are rare and the list price is the price.",
-  "returns_legacy": "ReturnsNotAccepted"
+  "returns_legacy": "ReturnsNotAccepted",
+  "condition_raw": "4000-Ungraded",
+  "raw_card_condition": "Near mint or better",
+  "raw_note": "2026-12-19: raw (ungraded) cards use the same pipeline: grader \"RAW\", no grade/cert, SKU RAW-<yymmdd>-<nn>, Condition 4000-Ungraded + CD:Card Condition (default Near mint or better), serial in item.serial.",
+  "required_item_raw": [
+    "series",
+    "issue",
+    "player",
+    "sport",
+    "league",
+    "team",
+    "manufacturer",
+    "season",
+    "grader"
+  ]
 }

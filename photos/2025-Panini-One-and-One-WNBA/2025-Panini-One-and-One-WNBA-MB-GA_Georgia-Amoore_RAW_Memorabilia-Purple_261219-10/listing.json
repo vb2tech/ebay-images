@@ -1,0 +1,83 @@
+{
+ "sku": "RAW-261219-10",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-19-raw-amoore-12",
+ "item": {
+  "sport": "Basketball",
+  "player": "Georgia Amoore",
+  "league": "WNBA",
+  "team": [
+   "Washington Mystics"
+  ],
+  "manufacturer": "Panini",
+  "season": "2025",
+  "year": "2025",
+  "grader": "RAW",
+  "grade": "RAW",
+  "card_condition": "Near mint or better",
+  "series": "2025 Panini One and One WNBA",
+  "set": "2025 Panini One and One WNBA",
+  "holder": "Panini One and One magnetic one-touch",
+  "issue": "MB-GA",
+  "parallel": "Purple",
+  "serial": "06/25",
+  "features": [
+   "Rookie",
+   "Memorabilia",
+   "Serial Numbered",
+   "Parallel/Variety"
+  ],
+  "autographed": false,
+  "variant_tag": "Memorabilia-Purple",
+  "card_name": "Georgia Amoore Memorabilia",
+  "key_notes": [
+   "Rookie Memorabilia card with a three-color patch, Purple parallel serial numbered 06/25",
+   "Washington Mystics"
+  ]
+ },
+ "listing": {
+  "title": "2025 Panini One and One Georgia Amoore RC Memorabilia Patch Purple 06/25 Mystics"
+ },
+ "photos": [
+  "RAW-261219-10-1.jpg",
+  "RAW-261219-10-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-19-raw-amoore-12"
+  }
+ ],
+ "photo_checks": {
+  "RAW-261219-10-1.jpg": {
+   "fp": "603e601f30bc301c34e83db135383d3ad768dd38d138d338d2b8d7f8dd98ce7e",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2025 Panini One and One WNBA",
+    "issue": "MB-GA",
+    "grade": "RAW",
+    "cert": "06/25"
+   }
+  },
+  "RAW-261219-10-2.jpg": {
+   "fp": "0036c828c038e050e890e890f160f804f9c0fbc069d06a514ff14ff156313bfd",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Panini One and One WNBA",
+    "issue": "MB-GA",
+    "grade": "RAW",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

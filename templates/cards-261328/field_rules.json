@@ -35,6 +35,10 @@
     {
       "date": "2026-12-12",
       "change": "Template downloaded 2026-12-12 adopted and proven: batch 2026-12-12_cards-261328_12 (12 cards) uploaded live with no errors. Shipping/returns on each listing (no business policies in template). Recipe: list-graded-cards skill."
+    },
+    {
+      "date": "2026-12-20",
+      "change": "CDA:Certification Number stays standard for 2750-Graded only (only_condition 2750); raw cards (4000-Ungraded, SKU RAW-<yymmdd>-<nn>) carry CD:Card Condition instead."
     }
   ],
   "fields": {
@@ -310,7 +314,8 @@
       "tier": "standard",
       "type": "descriptor_text",
       "max_len": 30,
-      "notes": "Slab cert number, digits only."
+      "notes": "Slab cert number, digits only. Graded slabs (2750) only; raw cards (4000-Ungraded) have no cert.",
+      "only_condition": "2750"
     },
     "CD:Card Condition - (ID: 40001)": {
       "tier": "conditional",
@@ -495,7 +500,7 @@
   "aspect_value_max_len": 65,
   "project_checks": {
     "title_mentions_grade": true,
-    "sku_pattern": "^(PSA|CGC|BGS|SGC|CSG|TAG|HGA|MNT)-[A-Za-z0-9.-]+$",
+    "sku_pattern": "^((PSA|CGC|BGS|SGC|CSG|TAG|HGA|MNT)-[A-Za-z0-9.-]+|RAW-\\d{6}-\\d{2})$",
     "unique": [
       "Custom label (SKU)",
       "CDA:Certification Number - (ID: 27503)"

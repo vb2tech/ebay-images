@@ -1,0 +1,85 @@
+{
+ "sku": "RAW-261219-03",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-19-raw-amoore-12",
+ "item": {
+  "sport": "Basketball",
+  "player": "Georgia Amoore",
+  "league": "WNBA",
+  "team": [
+   "Washington Mystics"
+  ],
+  "manufacturer": "Panini",
+  "season": "2025",
+  "year": "2025",
+  "grader": "RAW",
+  "grade": "RAW",
+  "card_condition": "Near mint or better",
+  "series": "2025 Panini One and One WNBA",
+  "set": "2025 Panini One and One WNBA",
+  "holder": "Panini One and One magnetic one-touch",
+  "issue": "MB-GA",
+  "parallel": "Blue",
+  "serial": "02/49",
+  "features": [
+   "Rookie",
+   "Memorabilia",
+   "Serial Numbered",
+   "Parallel/Variety"
+  ],
+  "autographed": false,
+  "variant_tag": "Memorabilia-Blue",
+  "card_name": "Georgia Amoore Memorabilia",
+  "key_notes": [
+   "Rookie Memorabilia jersey card, Blue parallel serial numbered 02/49",
+   "Washington Mystics"
+  ]
+ },
+ "listing": {
+  "title": "2025 Panini One and One Georgia Amoore RC Memorabilia Jersey Blue 02/49 Mystics"
+ },
+ "photos": [
+  "RAW-261219-03-1.jpg",
+  "RAW-261219-03-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [
+  "serial: photo blurry, ask seller"
+ ],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-19-raw-amoore-12"
+  }
+ ],
+ "photo_checks": {
+  "RAW-261219-03-1.jpg": {
+   "fp": "003e002ee058c03ce9d8e920ea307a5456705e7062796679377924f92b39b33d",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Panini One and One WNBA",
+    "issue": "MB-GA",
+    "grade": "RAW",
+    "cert": "UNREADABLE"
+   }
+  },
+  "RAW-261219-03-2.jpg": {
+   "fp": "8034c048c038e850e8d0e990f9607c8179c179c16c916f7127f1a631a7399dfb",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Panini One and One WNBA",
+    "issue": "MB-GA",
+    "grade": "RAW",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

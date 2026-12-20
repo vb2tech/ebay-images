@@ -90,11 +90,16 @@ def main():
             it["cert"] = str(it["cert"]).replace(" ", "")
         sku = e.get("sku") or (f"{it['grader']}-{it['cert']}" if it.get("cert")
                                else f"{it['grader']}-{L.slug(it['series']).upper()}{it['issue']}-{it['grade']}")
-        gaps = [k for k in required_item if not it.get(k)]
+        raw = L.is_raw(it)
+        if raw and not e.get("sku"):
+            problems.append(f"#{n}: raw card needs an explicit sku (RAW-<yymmdd>-<nn>)")
+            continue
+        need = G["defaults_data"].get("required_item_raw", required_item) if raw else required_item
+        gaps = [k for k in need if not it.get(k)]
         review = list(e.get("needs_review", []))
-        if not it.get("cert"):
+        if not it.get("cert") and not raw:
             review.append("cert: not read; SKU uses a placeholder, fix before upload")
-        if grades and it["grade"].rstrip("0").rstrip(".") not in {g.rstrip("0").rstrip(".") for g in grades}:
+        if grades and not raw and it["grade"].rstrip("0").rstrip(".") not in {g.rstrip("0").rstrip(".") for g in grades}:
             problems.append(f"#{n} {sku}: grade {it['grade']} isn't an eBay grade value")
         title = (e.get("listing") or {}).get("title", "")
         if len(title) > 80:

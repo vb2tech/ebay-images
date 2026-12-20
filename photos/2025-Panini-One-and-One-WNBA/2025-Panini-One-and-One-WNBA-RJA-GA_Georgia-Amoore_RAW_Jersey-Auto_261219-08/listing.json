@@ -1,0 +1,82 @@
+{
+ "sku": "RAW-261219-08",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-19-raw-amoore-12",
+ "item": {
+  "sport": "Basketball",
+  "player": "Georgia Amoore",
+  "league": "WNBA",
+  "team": [
+   "Washington Mystics"
+  ],
+  "manufacturer": "Panini",
+  "season": "2025",
+  "year": "2025",
+  "grader": "RAW",
+  "grade": "RAW",
+  "card_condition": "Near mint or better",
+  "series": "2025 Panini One and One WNBA",
+  "set": "2025 Panini One and One WNBA",
+  "holder": "Panini One and One magnetic one-touch",
+  "issue": "RJA-GA",
+  "parallel": "[Base]",
+  "serial": "52/99",
+  "features": [
+   "Rookie",
+   "Memorabilia",
+   "Serial Numbered"
+  ],
+  "autographed": true,
+  "variant_tag": "Jersey-Auto",
+  "card_name": "Georgia Amoore Rookie Jersey Autographs",
+  "key_notes": [
+   "Rookie Jersey Autographs, signed, serial numbered 52/99",
+   "Washington Mystics"
+  ]
+ },
+ "listing": {
+  "title": "2025 Panini One and One Georgia Amoore RC Rookie Jersey Auto 52/99 Mystics"
+ },
+ "photos": [
+  "RAW-261219-08-1.jpg",
+  "RAW-261219-08-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-19-raw-amoore-12"
+  }
+ ],
+ "photo_checks": {
+  "RAW-261219-08-1.jpg": {
+   "fp": "80bcc078e038e0b0f060f040e190e131653167316771677165f16e31273939f9",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2025 Panini One and One WNBA",
+    "issue": "RJA-GA",
+    "grade": "RAW",
+    "cert": "52/99"
+   }
+  },
+  "RAW-261219-08-2.jpg": {
+   "fp": "403c40366038705879f871f07c2038389198d398d9f8d9f8daf85b98cf9ccefd",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Panini One and One WNBA",
+    "issue": "RJA-GA",
+    "grade": "RAW",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

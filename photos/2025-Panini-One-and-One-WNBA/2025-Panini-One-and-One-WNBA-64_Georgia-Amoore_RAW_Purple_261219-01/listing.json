@@ -1,0 +1,83 @@
+{
+ "sku": "RAW-261219-01",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-19-raw-amoore-12",
+ "item": {
+  "sport": "Basketball",
+  "player": "Georgia Amoore",
+  "league": "WNBA",
+  "team": [
+   "Washington Mystics"
+  ],
+  "manufacturer": "Panini",
+  "season": "2025",
+  "year": "2025",
+  "grader": "RAW",
+  "grade": "RAW",
+  "card_condition": "Near mint or better",
+  "series": "2025 Panini One and One WNBA",
+  "set": "2025 Panini One and One WNBA",
+  "holder": "Panini One and One magnetic one-touch",
+  "issue": "64",
+  "parallel": "Purple",
+  "serial": "20/25",
+  "features": [
+   "Rookie",
+   "Base Set",
+   "Parallel/Variety",
+   "Serial Numbered"
+  ],
+  "autographed": false,
+  "variant_tag": "Purple",
+  "card_name": "Georgia Amoore",
+  "key_notes": [
+   "Rookie card (RC), Purple parallel serial numbered 20/25",
+   "Washington Mystics"
+  ]
+ },
+ "listing": {
+  "title": "2025 Panini One and One #64 Georgia Amoore RC Purple 20/25 Washington Mystics"
+ },
+ "photos": [
+  "RAW-261219-01-1.jpg",
+  "RAW-261219-01-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-19-raw-amoore-12"
+  }
+ ],
+ "photo_checks": {
+  "RAW-261219-01-1.jpg": {
+   "fp": "4019c02dc231f01174b1785178c97cd9b9c3b9c3bcc3bcc3b733bf339ffb9ffb",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2025 Panini One and One WNBA",
+    "issue": "64",
+    "grade": "RAW",
+    "cert": "20/25"
+   }
+  },
+  "RAW-261219-01-2.jpg": {
+   "fp": "407e4032745c7318710871b870983138d7e8d3b8d5b8d3f8d8f8df98cfbccffc",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Panini One and One WNBA",
+    "issue": "64",
+    "grade": "RAW",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

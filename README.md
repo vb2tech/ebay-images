@@ -17,7 +17,7 @@ photos/<Series>/<Series>-<issue>_<Grader>-<grade>[_<Variant>]_<cert>/<SKU>-<n>.j
 This repo also holds the tools that turn these photos into eBay bulk uploads: see [CLAUDE.md](CLAUDE.md).
 Each book folder gets a `listing.json` (item details, price, upload status). Field requirements per eBay template: [docs/templates/](docs/templates/).
 
-## Books (233)
+## Books (245)
 
 | Series | Issue | Grade | Cert | Status | Folder |
 |---|---|---|---|---|---|
@@ -152,6 +152,18 @@ Each book folder gets a `listing.json` (item details, price, upload status). Fie
 | 2024-25 Panini Instant NIL | 71 | SGC 10 | 7494653 | uploaded | [2024-25-Panini-Instant-NIL-71_Azzi-Fudd_SGC-10_White-Tiger_7494653](photos/2024-25-Panini-Instant-NIL/2024-25-Panini-Instant-NIL-71_Azzi-Fudd_SGC-10_White-Tiger_7494653/) |
 | 2024-25 Panini UConn | 5 | PSA 9 | 119864211 | uploaded | [2024-25-Panini-UConn-5_Allie-Ziebell_PSA-9_Contenders-Gold_119864211](photos/2024-25-Panini-UConn/2024-25-Panini-UConn-5_Allie-Ziebell_PSA-9_Contenders-Gold_119864211/) |
 | 2025 Donruss WNBA | 17 | PSA 9 | 143462585 | uploaded | [2025-Donruss-WNBA-17_Georgia-Amoore_PSA-9_Net-Marvels_143462585](photos/2025-Donruss-WNBA/2025-Donruss-WNBA-17_Georgia-Amoore_PSA-9_Net-Marvels_143462585/) |
+| 2025 Panini Impeccable WNBA | 98 | RAW RAW | (unreadable) | new | [2025-Panini-Impeccable-WNBA-98_Georgia-Amoore_RAW_261219-12](photos/2025-Panini-Impeccable-WNBA/2025-Panini-Impeccable-WNBA-98_Georgia-Amoore_RAW_261219-12/) |
+| 2025 Panini Impeccable WNBA | 98 | RAW RAW | (unreadable) | new | [2025-Panini-Impeccable-WNBA-98_Georgia-Amoore_RAW_Silver_261219-11](photos/2025-Panini-Impeccable-WNBA/2025-Panini-Impeccable-WNBA-98_Georgia-Amoore_RAW_Silver_261219-11/) |
+| 2025 Panini One and One WNBA | 64 | RAW RAW | (unreadable) | new | [2025-Panini-One-and-One-WNBA-64_Georgia-Amoore_RAW_Purple_261219-01](photos/2025-Panini-One-and-One-WNBA/2025-Panini-One-and-One-WNBA-64_Georgia-Amoore_RAW_Purple_261219-01/) |
+| 2025 Panini One and One WNBA | MB-GA | RAW RAW | (unreadable) | new | [2025-Panini-One-and-One-WNBA-MB-GA_Georgia-Amoore_RAW_Memorabilia-Blue_261219-02](photos/2025-Panini-One-and-One-WNBA/2025-Panini-One-and-One-WNBA-MB-GA_Georgia-Amoore_RAW_Memorabilia-Blue_261219-02/) |
+| 2025 Panini One and One WNBA | MB-GA | RAW RAW | (unreadable) | new | [2025-Panini-One-and-One-WNBA-MB-GA_Georgia-Amoore_RAW_Memorabilia-Blue_261219-03](photos/2025-Panini-One-and-One-WNBA/2025-Panini-One-and-One-WNBA-MB-GA_Georgia-Amoore_RAW_Memorabilia-Blue_261219-03/) |
+| 2025 Panini One and One WNBA | MB-GA | RAW RAW | (unreadable) | new | [2025-Panini-One-and-One-WNBA-MB-GA_Georgia-Amoore_RAW_Memorabilia-Blue_261219-09](photos/2025-Panini-One-and-One-WNBA/2025-Panini-One-and-One-WNBA-MB-GA_Georgia-Amoore_RAW_Memorabilia-Blue_261219-09/) |
+| 2025 Panini One and One WNBA | MB-GA | RAW RAW | (unreadable) | new | [2025-Panini-One-and-One-WNBA-MB-GA_Georgia-Amoore_RAW_Memorabilia-Purple_261219-10](photos/2025-Panini-One-and-One-WNBA/2025-Panini-One-and-One-WNBA-MB-GA_Georgia-Amoore_RAW_Memorabilia-Purple_261219-10/) |
+| 2025 Panini One and One WNBA | MB-GA | RAW RAW | (unreadable) | new | [2025-Panini-One-and-One-WNBA-MB-GA_Georgia-Amoore_RAW_Memorabilia_261219-04](photos/2025-Panini-One-and-One-WNBA/2025-Panini-One-and-One-WNBA-MB-GA_Georgia-Amoore_RAW_Memorabilia_261219-04/) |
+| 2025 Panini One and One WNBA | MB-GA | RAW RAW | (unreadable) | new | [2025-Panini-One-and-One-WNBA-MB-GA_Georgia-Amoore_RAW_Memorabilia_261219-05](photos/2025-Panini-One-and-One-WNBA/2025-Panini-One-and-One-WNBA-MB-GA_Georgia-Amoore_RAW_Memorabilia_261219-05/) |
+| 2025 Panini One and One WNBA | RJA-GA | RAW RAW | (unreadable) | new | [2025-Panini-One-and-One-WNBA-RJA-GA_Georgia-Amoore_RAW_Jersey-Auto_261219-06](photos/2025-Panini-One-and-One-WNBA/2025-Panini-One-and-One-WNBA-RJA-GA_Georgia-Amoore_RAW_Jersey-Auto_261219-06/) |
+| 2025 Panini One and One WNBA | RJA-GA | RAW RAW | (unreadable) | new | [2025-Panini-One-and-One-WNBA-RJA-GA_Georgia-Amoore_RAW_Jersey-Auto_261219-08](photos/2025-Panini-One-and-One-WNBA/2025-Panini-One-and-One-WNBA-RJA-GA_Georgia-Amoore_RAW_Jersey-Auto_261219-08/) |
+| 2025 Panini One and One WNBA | RJJ-GA | RAW RAW | (unreadable) | new | [2025-Panini-One-and-One-WNBA-RJJ-GA_Georgia-Amoore_RAW_Jumbo-Jersey-Auto_261219-07](photos/2025-Panini-One-and-One-WNBA/2025-Panini-One-and-One-WNBA-RJJ-GA_Georgia-Amoore_RAW_Jumbo-Jersey-Auto_261219-07/) |
 | Action Comics | 684 | CGC 8.5 | 4402566012 | uploaded | [Action-Comics-684_CGC-8.5_4402566012](photos/Action-Comics/Action-Comics-684_CGC-8.5_4402566012/) |
 | Alpha Flight | 11 | CGC 8.5 | 4395366015 | uploaded | [Alpha-Flight-11_CGC-8.5_4395366015](photos/Alpha-Flight/Alpha-Flight-11_CGC-8.5_4395366015/) |
 | Avengers | 221 | CGC 4.0 | (unreadable) | hold | [Avengers-221_CGC-4.0_Newsstand_AVENGERS221-4.0](photos/Avengers/Avengers-221_CGC-4.0_Newsstand_AVENGERS221-4.0/) |

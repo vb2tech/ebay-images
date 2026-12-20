@@ -1,0 +1,84 @@
+{
+ "sku": "RAW-261219-07",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-19-raw-amoore-12",
+ "item": {
+  "sport": "Basketball",
+  "player": "Georgia Amoore",
+  "league": "WNBA",
+  "team": [
+   "Washington Mystics"
+  ],
+  "manufacturer": "Panini",
+  "season": "2025",
+  "year": "2025",
+  "grader": "RAW",
+  "grade": "RAW",
+  "card_condition": "Near mint or better",
+  "series": "2025 Panini One and One WNBA",
+  "set": "2025 Panini One and One WNBA",
+  "holder": "Panini One and One magnetic one-touch",
+  "issue": "RJJ-GA",
+  "parallel": "[Base]",
+  "serial": "26/99",
+  "features": [
+   "Rookie",
+   "Memorabilia",
+   "Serial Numbered"
+  ],
+  "autographed": true,
+  "variant_tag": "Jumbo-Jersey-Auto",
+  "card_name": "Georgia Amoore Rookie Jumbo Jersey Autographs",
+  "key_notes": [
+   "Rookie Jumbo Jersey Autographs, signed, serial numbered 26/99",
+   "Washington Mystics"
+  ]
+ },
+ "listing": {
+  "title": "2025 Panini One and One Georgia Amoore RC Jumbo Jersey Auto 26/99 Mystics"
+ },
+ "photos": [
+  "RAW-261219-07-1.jpg",
+  "RAW-261219-07-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [
+  "serial: photo was upside down, ask seller"
+ ],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-19-raw-amoore-12"
+  }
+ ],
+ "photo_checks": {
+  "RAW-261219-07-1.jpg": {
+   "fp": "fe00e004370ce0c8ef48fe98f198f510b518e658ee68c608e22cea08fe088004",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Panini One and One WNBA",
+    "issue": "RJJ-GA",
+    "grade": "RAW",
+    "cert": "UNREADABLE"
+   }
+  },
+  "RAW-261219-07-2.jpg": {
+   "fp": "3ff03ff8cff0cbf4dfd0f5e8e5ace5ace79ce38ce7a8f66874e0f307edf8bfc0",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Panini One and One WNBA",
+    "issue": "RJJ-GA",
+    "grade": "RAW",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

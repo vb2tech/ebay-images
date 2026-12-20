@@ -1,0 +1,82 @@
+{
+ "sku": "RAW-261219-04",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-19-raw-amoore-12",
+ "item": {
+  "sport": "Basketball",
+  "player": "Georgia Amoore",
+  "league": "WNBA",
+  "team": [
+   "Washington Mystics"
+  ],
+  "manufacturer": "Panini",
+  "season": "2025",
+  "year": "2025",
+  "grader": "RAW",
+  "grade": "RAW",
+  "card_condition": "Near mint or better",
+  "series": "2025 Panini One and One WNBA",
+  "set": "2025 Panini One and One WNBA",
+  "holder": "Panini One and One magnetic one-touch",
+  "issue": "MB-GA",
+  "parallel": "[Base]",
+  "serial": "21/99",
+  "features": [
+   "Rookie",
+   "Memorabilia",
+   "Serial Numbered"
+  ],
+  "autographed": false,
+  "variant_tag": "Memorabilia",
+  "card_name": "Georgia Amoore Memorabilia",
+  "key_notes": [
+   "Rookie Memorabilia jersey card serial numbered 21/99",
+   "Washington Mystics"
+  ]
+ },
+ "listing": {
+  "title": "2025 Panini One and One Georgia Amoore RC Memorabilia Jersey 21/99 Mystics"
+ },
+ "photos": [
+  "RAW-261219-04-1.jpg",
+  "RAW-261219-04-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-19-raw-amoore-12"
+  }
+ ],
+ "photo_checks": {
+  "RAW-261219-04-1.jpg": {
+   "fp": "c03f6018601c641c7da87d387d50a354b730b330b730b770b6f0bb309fbd9ffd",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2025 Panini One and One WNBA",
+    "issue": "MB-GA",
+    "grade": "RAW",
+    "cert": "21/99"
+   }
+  },
+  "RAW-261219-04-2.jpg": {
+   "fp": "007b002bc053c033e0e3e9a3e923f2c3fd83f3c379e36da36fe36f62767239f2",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Panini One and One WNBA",
+    "issue": "MB-GA",
+    "grade": "RAW",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

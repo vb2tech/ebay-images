@@ -1,0 +1,81 @@
+{
+ "sku": "RAW-261219-12",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-19-raw-amoore-12",
+ "item": {
+  "sport": "Basketball",
+  "player": "Georgia Amoore",
+  "league": "WNBA",
+  "team": [
+   "Washington Mystics"
+  ],
+  "manufacturer": "Panini",
+  "season": "2025",
+  "year": "2025",
+  "grader": "RAW",
+  "grade": "RAW",
+  "card_condition": "Near mint or better",
+  "series": "2025 Panini Impeccable WNBA",
+  "set": "2025 Panini Impeccable WNBA",
+  "issue": "98",
+  "parallel": "[Base]",
+  "serial": "35/75",
+  "features": [
+   "Rookie",
+   "Base Set",
+   "Serial Numbered"
+  ],
+  "autographed": false,
+  "variant_tag": "",
+  "card_name": "Georgia Amoore",
+  "key_notes": [
+   "Rookie card (RC), base serial numbered 35/75",
+   "Washington Mystics"
+  ]
+ },
+ "listing": {
+  "title": "2025 Panini Impeccable WNBA #98 Georgia Amoore RC 35/75 Mystics Rookie Card"
+ },
+ "photos": [
+  "RAW-261219-12-1.jpg",
+  "RAW-261219-12-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-19-raw-amoore-12"
+  }
+ ],
+ "photo_checks": {
+  "RAW-261219-12-1.jpg": {
+   "fp": "8058803eb458b921eb61a6e1a271b3f1b159345935493d193ec9370b29fe3ffe",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2025 Panini Impeccable WNBA",
+    "issue": "98",
+    "grade": "RAW",
+    "cert": "35/75"
+   }
+  },
+  "RAW-261219-12-2.jpg": {
+   "fp": "0032000c6070681268926072653268f265da4bda7bda69d26db26d725ffe7ffe",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Panini Impeccable WNBA",
+    "issue": "98",
+    "grade": "RAW",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

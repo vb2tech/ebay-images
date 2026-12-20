@@ -1,0 +1,83 @@
+{
+ "sku": "RAW-261219-09",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-19-raw-amoore-12",
+ "item": {
+  "sport": "Basketball",
+  "player": "Georgia Amoore",
+  "league": "WNBA",
+  "team": [
+   "Washington Mystics"
+  ],
+  "manufacturer": "Panini",
+  "season": "2025",
+  "year": "2025",
+  "grader": "RAW",
+  "grade": "RAW",
+  "card_condition": "Near mint or better",
+  "series": "2025 Panini One and One WNBA",
+  "set": "2025 Panini One and One WNBA",
+  "holder": "Panini One and One magnetic one-touch",
+  "issue": "MB-GA",
+  "parallel": "Blue",
+  "serial": "24/49",
+  "features": [
+   "Rookie",
+   "Memorabilia",
+   "Serial Numbered",
+   "Parallel/Variety"
+  ],
+  "autographed": false,
+  "variant_tag": "Memorabilia-Blue",
+  "card_name": "Georgia Amoore Memorabilia",
+  "key_notes": [
+   "Rookie Memorabilia jersey card, Blue parallel serial numbered 24/49",
+   "Washington Mystics"
+  ]
+ },
+ "listing": {
+  "title": "2025 Panini One and One Georgia Amoore RC Memorabilia Jersey Blue 24/49 Mystics"
+ },
+ "photos": [
+  "RAW-261219-09-1.jpg",
+  "RAW-261219-09-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-19-raw-amoore-12"
+  }
+ ],
+ "photo_checks": {
+  "RAW-261219-09-1.jpg": {
+   "fp": "407cc02c6070603879d079707a707a247e20b270b770b770b4f0b3309b3cd4fc",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2025 Panini One and One WNBA",
+    "issue": "MB-GA",
+    "grade": "RAW",
+    "cert": "24/49"
+   }
+  },
+  "RAW-261219-09-2.jpg": {
+   "fp": "803c80348028e038e170f8d0f49079607e80bce0b9e0b6d0b570b7f0b3309b3d",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Panini One and One WNBA",
+    "issue": "MB-GA",
+    "grade": "RAW",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

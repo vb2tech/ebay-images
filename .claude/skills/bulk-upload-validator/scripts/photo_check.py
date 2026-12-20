@@ -102,6 +102,15 @@ def _digits(s):
 
 def compare(read, item):
     """-> (result, reason). result: match | match-no-cert | mismatch"""
+    if str(item.get("grader", "")).upper() == "RAW":   # raw card: no label; the serial number stands in for the cert
+        same_card = _digits(read.get("issue")) == _digits(item.get("issue")) or \
+            str(read.get("issue", "")).upper() == str(item.get("issue", "")).upper()
+        want_s, got_s = _digits(item.get("serial")), _digits(read.get("cert"))
+        if got_s and want_s:
+            return ("match", "") if got_s == want_s and same_card else \
+                ("mismatch", f"card shows #{read.get('issue')} {read.get('cert')}, listing is #{item.get('issue')} {item.get('serial')}")
+        return ("match-no-cert", "back of raw card: card number matches") if same_card else \
+            ("mismatch", f"card shows #{read.get('issue')}, listing is #{item.get('issue')}")
     want_cert = _digits(item.get("cert"))
     got_cert = _digits(read.get("cert"))
     grade_ok = _digits(read.get("grade")) == _digits(item.get("grade"))
@@ -193,7 +202,7 @@ def cmd_pending(a):
             state, detail = photo_state(d, p)
             if state != "verified":
                 work.append({"path": os.path.relpath(p, ROOT), "sku": d.get("sku"), "state": state, "detail": detail,
-                             "expect": {k: it.get(k) for k in ("series", "issue", "grade", "cert")}})
+                             "expect": {k: it.get(k) for k in ("series", "issue", "grade", "cert", "serial")}})
     if a.out:
         json.dump(work, open(a.out, "w"), indent=1)
     for w in work:

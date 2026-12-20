@@ -55,6 +55,10 @@ def variant_tag(it):
             return tag
     return ""
 
+def is_raw(it):
+    """Raw (ungraded) card: grader RAW, no grade label or cert; condition comes from it['card_condition']."""
+    return str(it.get("grader", "")).upper() == "RAW"
+
 def folder_for(item):
     it = item["item"]
     series = slug(it["series"])
@@ -62,7 +66,7 @@ def folder_for(item):
     parts = [f"{series}-{slug(str(it['issue']))}"]
     if it.get("player"):  # trading cards: <Set>-<card#>_<Player>_<Grader>-<grade>_<cert>
         parts.append(slug(it["player"]))
-    parts.append(f"{it['grader']}-{it['grade']}")
+    parts.append("RAW" if is_raw(it) else f"{it['grader']}-{it['grade']}")
     v = variant_tag(it)
     if v:
         parts.append(v)
@@ -181,6 +185,14 @@ def build_card_description(d, footer):
     it = d["item"]
     keys = "".join(f"<li>{e(k)}</li>" for k in it.get("key_notes", []))
     team = it["team"] if isinstance(it.get("team"), str) else ", ".join(it.get("team") or [])
+    if is_raw(it):
+        serial = f" &nbsp; <b>Serial #:</b> {e(it['serial'])}" if it.get("serial") else ""
+        return (f"<h2>{e(it['series'])} #{e(str(it['issue']))} {e(it['player'])}</h2>"
+                f"<p><b>Set:</b> {e(it.get('set') or it['series'])} &nbsp; <b>Card #:</b> {e(str(it['issue']))}{serial} &nbsp; <b>Team:</b> {e(team)}</p>"
+                f"<p><b>Condition:</b> Ungraded (raw), {e(it.get('card_condition', 'Near mint or better'))}"
+                + (f" &nbsp; <b>Holder:</b> {e(it['holder'])}" if it.get("holder") else "") + "</p>"
+                + (f"<ul>{keys}</ul>" if keys else "")
+                + f"<p>{e(it.get('footer') or 'You will receive the exact card pictured. Photos show the actual item. Ships protected in a top loader or its holder in a padded mailer.')}</p>")
     return (f"<h2>{e(it['series'])} #{e(str(it['issue']))} {e(it['player'])} &ndash; {e(it['grader'])} {e(str(it['grade']))}</h2>"
             f"<p><b>Set:</b> {e(it['series'])} &nbsp; <b>Card #:</b> {e(str(it['issue']))} &nbsp; <b>Team:</b> {e(team)}</p>"
             + (f"<p><b>Grader:</b> {e(it['grader'])} &nbsp; <b>Grade:</b> {e(str(it['grade']))}"

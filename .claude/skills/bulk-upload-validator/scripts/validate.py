@@ -274,6 +274,9 @@ def validate(path, rules, template=None, strict=False, repo=None, check_urls=Fal
                     pass  # formula not cached; checked below via name
                 else:
                     A("ERROR", k, "Required field is empty.")
+            elif t == "standard" and not v and r.get("only_condition") and \
+                    not g(vals, "Condition ID").startswith(str(r["only_condition"])):
+                pass  # e.g. cert is standard for graded slabs (2750) only; raw cards (4000) have none
             elif t == "standard" and not v:
                 A(sev_std, k, "Project-standard field is empty.", "Fill it (see this group's field guide in docs/templates/).")
             elif t == "recommended" and not v and k != "C:Superhero Team":
@@ -596,7 +599,7 @@ def validate(path, rules, template=None, strict=False, repo=None, check_urls=Fal
             seen["Custom label (SKU)"].append((sku, rown))
             pat = rules.get("project_checks", {}).get("sku_pattern")
             if pat and not re.match(pat, sku):
-                A("WARNING", "Custom label (SKU)", f"SKU '{sku}' doesn't follow <Grader>-<cert>.")
+                A("WARNING", "Custom label (SKU)", f"SKU '{sku}' doesn't follow <Grader>-<cert> (or RAW-<lot date>-<nn> for raw cards).")
 
         # --- project consistency (graded comics)
         cd_grade = next((g(vals, k) for k in idx if k.startswith("CD:Grade")), "")
