@@ -1,0 +1,78 @@
+{
+ "sku": "SGC-7494653",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-19-wnba-9c",
+ "item": {
+  "sport": "Basketball",
+  "autographed": false,
+  "parallel": "White Tiger",
+  "features": [
+   "Parallel/Variety",
+   "Serial Numbered"
+  ],
+  "player": "Azzi Fudd",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "team": [
+   "UConn Huskies"
+  ],
+  "manufacturer": "Panini",
+  "series": "2024-25 Panini Instant NIL",
+  "set": "2024-25 Panini Instant NIL",
+  "season": "2024-25",
+  "year": "2025",
+  "issue": "71",
+  "grader": "SGC",
+  "grade": "10",
+  "cert": "7494653",
+  "variant_tag": "White-Tiger",
+  "key_notes": [
+   "White Tiger parallel, serial numbered 5/5",
+   "UConn vs South Carolina (Feb. 16, 2025): 28 points; 2026 WNBA No. 1 overall pick"
+  ]
+ },
+ "listing": {
+  "title": "2024-25 Panini Instant NIL #71 Azzi Fudd White Tiger 5/5 SGC 10 UConn"
+ },
+ "photos": [
+  "SGC-7494653-1.jpg",
+  "SGC-7494653-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-19-wnba-9c"
+  }
+ ],
+ "photo_checks": {
+  "SGC-7494653-1.jpg": {
+   "fp": "633c653c5e1a5b72487268f2693259785238ed38b9e8a9f8aff4bb10abf4a7fc",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2024-25 Panini Instant NIL",
+    "issue": "71",
+    "grade": "10",
+    "cert": "7494653"
+   }
+  },
+  "SGC-7494653-2.jpg": {
+   "fp": "20b96025619970617ca578a578e159cbc7f3cfb2d3e2dfe2cff2cff2dff2dff6",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2024-25 Panini Instant NIL",
+    "issue": "71",
+    "grade": "10",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

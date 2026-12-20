@@ -1,0 +1,78 @@
+{
+ "sku": "SGC-5626206",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-19-wnba-9c",
+ "item": {
+  "sport": "Basketball",
+  "autographed": false,
+  "parallel": "Purple",
+  "features": [
+   "Parallel/Variety",
+   "Serial Numbered"
+  ],
+  "player": "Sarah Strong",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "team": [
+   "UConn Huskies"
+  ],
+  "manufacturer": "Bowman",
+  "series": "2024-25 Bowman U Now",
+  "set": "2024-25 Bowman University Now",
+  "season": "2024-25",
+  "year": "2025",
+  "issue": "96",
+  "grader": "SGC",
+  "grade": "10",
+  "cert": "5626206",
+  "variant_tag": "Purple",
+  "key_notes": [
+   "Purple parallel, serial numbered 07/25",
+   "March Madness debut (3.22.2025): 20 points, 12 rebounds, 5 assists"
+  ]
+ },
+ "listing": {
+  "title": "2024-25 Bowman U Now #96 Sarah Strong Purple 7/25 SGC 10 Gem Mint UConn"
+ },
+ "photos": [
+  "SGC-5626206-1.jpg",
+  "SGC-5626206-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-19-wnba-9c"
+  }
+ ],
+ "photo_checks": {
+  "SGC-5626206-1.jpg": {
+   "fp": "607469746d326db26ad27b9279967b9c6918e838cf78cffccb10cb7087fc9ffc",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2024-25 Bowman U Now",
+    "issue": "96",
+    "grade": "10",
+    "cert": "5626206"
+   }
+  },
+  "SGC-5626206-2.jpg": {
+   "fp": "3fffcffe8ffce3e4e1e4ec64ea64ed64ef64ef64e6c4afe4bfeccffa7ffefffe",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2024-25 Bowman U Now",
+    "issue": "96",
+    "grade": "10",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

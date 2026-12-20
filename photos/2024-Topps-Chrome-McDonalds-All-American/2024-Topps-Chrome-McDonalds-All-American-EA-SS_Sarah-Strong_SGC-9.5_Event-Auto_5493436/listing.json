@@ -1,0 +1,78 @@
+{
+ "sku": "SGC-5493436",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-19-wnba-9c",
+ "item": {
+  "sport": "Basketball",
+  "autographed": true,
+  "parallel": "[Base]",
+  "features": [
+   "Autographed",
+   "Insert"
+  ],
+  "player": "Sarah Strong",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "team": [
+   "UConn Huskies"
+  ],
+  "manufacturer": "Topps",
+  "series": "2024 Topps Chrome McDonald's All American",
+  "set": "2024 Topps Chrome McDonald's All American",
+  "season": "2024",
+  "year": "2024",
+  "issue": "EA-SS",
+  "grader": "SGC",
+  "grade": "9.5",
+  "cert": "5493436",
+  "variant_tag": "Event-Auto",
+  "key_notes": [
+   "Event Autographs, Topps certified autograph issue (on-card)",
+   "2024 McDonald's All American; now at UConn"
+  ]
+ },
+ "listing": {
+  "title": "2024 Topps Chrome McDonald's All American Event Auto EA-SS Sarah Strong SGC 9.5"
+ },
+ "photos": [
+  "SGC-5493436-1.jpg",
+  "SGC-5493436-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-19-wnba-9c"
+  }
+ ],
+ "photo_checks": {
+  "SGC-5493436-1.jpg": {
+   "fp": "1470617c59f472f074d079e07cc07cd07cf0dcc1ded1dbf1cff9cb35cffdd7fd",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2024 Topps Chrome McDonald's All American",
+    "issue": "EA-SS",
+    "grade": "9.5",
+    "cert": "5493436"
+   }
+  },
+  "SGC-5493436-2.jpg": {
+   "fp": "12a161dc69b45a707a5079b0793078507850f8f0daf0dbf1c7f9cff9c7f9d7bd",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2024 Topps Chrome McDonald's All American",
+    "issue": "EA-SS",
+    "grade": "9.5",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

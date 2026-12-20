@@ -1,0 +1,79 @@
+{
+ "sku": "PSA-69071726",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-19-wnba-9c",
+ "item": {
+  "sport": "Basketball",
+  "autographed": true,
+  "parallel": "[Base]",
+  "features": [
+   "Autographed",
+   "Insert",
+   "Serial Numbered"
+  ],
+  "player": "Skylar Diggins",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "team": [
+   "Notre Dame Fighting Irish"
+  ],
+  "manufacturer": "Upper Deck",
+  "series": "2013-14 Fleer Retro",
+  "set": "2013-14 Fleer Retro Basketball",
+  "season": "2013-14",
+  "year": "2014",
+  "issue": "16",
+  "grader": "PSA",
+  "grade": "9",
+  "cert": "69071726",
+  "variant_tag": "Prime-Time-Rookies-Auto",
+  "key_notes": [
+   "SkyBox Premium Prime Time Rookies autograph, hand-numbered 14/60 (card 16 of 21)",
+   "Certified autograph from Upper Deck (card back); Notre Dame Fighting Irish"
+  ]
+ },
+ "listing": {
+  "title": "2013-14 Fleer Retro SkyBox Prime Time Rookies Auto Skylar Diggins /60 PSA 9"
+ },
+ "photos": [
+  "PSA-69071726-1.jpg",
+  "PSA-69071726-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-19-wnba-9c"
+  }
+ ],
+ "photo_checks": {
+  "PSA-69071726-1.jpg": {
+   "fp": "200631f8313c391c393c392c38b8356835d8f5f0d1f0d0f8d35cdd58dfb8c3fc",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2013-14 Fleer Retro",
+    "issue": "16",
+    "grade": "9",
+    "cert": "69071726"
+   }
+  },
+  "PSA-69071726-2.jpg": {
+   "fp": "e33cc3d0c3d0f1a0f190f1b0f218fb1871f06ef06ef02ff8abd8a9b0a93c96fc",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2013-14 Fleer Retro",
+    "issue": "16",
+    "grade": "9",
+    "cert": "69071726"
+   }
+  }
+ }
+}

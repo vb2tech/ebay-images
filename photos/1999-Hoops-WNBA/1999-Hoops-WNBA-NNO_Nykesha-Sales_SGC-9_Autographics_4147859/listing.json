@@ -1,0 +1,78 @@
+{
+ "sku": "SGC-4147859",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-19-wnba-9c",
+ "item": {
+  "sport": "Basketball",
+  "autographed": true,
+  "parallel": "[Base]",
+  "features": [
+   "Autographed",
+   "Insert"
+  ],
+  "player": "Nykesha Sales",
+  "league": "WNBA",
+  "team": [
+   "Orlando Miracle"
+  ],
+  "manufacturer": "Fleer/SkyBox International",
+  "series": "1999 Hoops WNBA",
+  "set": "1999 SkyBox Hoops WNBA",
+  "season": "1999",
+  "year": "1999",
+  "issue": "NNO",
+  "grader": "SGC",
+  "grade": "9",
+  "cert": "4147859",
+  "variant_tag": "Autographics",
+  "key_notes": [
+   "Autographics certified autograph, SkyBox seal of authenticity embossed",
+   "Orlando Miracle; UConn legend"
+  ]
+ },
+ "listing": {
+  "title": "1999 SkyBox Hoops WNBA Autographics Nykesha Sales Auto SGC 9 Mint Miracle"
+ },
+ "photos": [
+  "SGC-4147859-1.jpg",
+  "SGC-4147859-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-19-wnba-9c"
+  }
+ ],
+ "photo_checks": {
+  "SGC-4147859-1.jpg": {
+   "fp": "21f0673c7b147b707af17a517af179f178d1da71d871cbf9cf91ce71c5fdcffd",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "1999 Hoops WNBA",
+    "issue": "NNO",
+    "grade": "9",
+    "cert": "4147859"
+   }
+  },
+  "SGC-4147859-2.jpg": {
+   "fp": "41d45b745af25cf27b4277d273707b307bb0dfd0dad0cbfccffccff8cffcd7fc",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "1999 Hoops WNBA",
+    "issue": "NNO",
+    "grade": "9",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

@@ -17,14 +17,16 @@ photos/<Series>/<Series>-<issue>_<Grader>-<grade>[_<Variant>]_<cert>/<SKU>-<n>.j
 This repo also holds the tools that turn these photos into eBay bulk uploads: see [CLAUDE.md](CLAUDE.md).
 Each book folder gets a `listing.json` (item details, price, upload status). Field requirements per eBay template: [docs/templates/](docs/templates/).
 
-## Books (211)
+## Books (220)
 
 | Series | Issue | Grade | Cert | Status | Folder |
 |---|---|---|---|---|---|
 | 1994 Upper Deck USA | 89 | PSA 9 | 97486979 | new | [1994-Upper-Deck-USA-89_Cheryl-Miller_PSA-9_Womens-Team_97486979](photos/1994-Upper-Deck-USA/1994-Upper-Deck-USA-89_Cheryl-Miller_PSA-9_Womens-Team_97486979/) |
 | 1997 Pinnacle Inside WNBA | 3 | PSA 10 | 27290490 | new | [1997-Pinnacle-Inside-WNBA-3_Rebecca-Lobo_PSA-10_27290490](photos/1997-Pinnacle-Inside-WNBA/1997-Pinnacle-Inside-WNBA-3_Rebecca-Lobo_PSA-10_27290490/) |
 | 1997 Pinnacle Inside WNBA | 8 | PSA 10 | 63168204 | new | [1997-Pinnacle-Inside-WNBA-8_Rebecca-Lobo_PSA-10_My-Town_63168204](photos/1997-Pinnacle-Inside-WNBA/1997-Pinnacle-Inside-WNBA-8_Rebecca-Lobo_PSA-10_My-Town_63168204/) |
+| 1999 Hoops WNBA | NNO | SGC 9 | 4147859 | new | [1999-Hoops-WNBA-NNO_Nykesha-Sales_SGC-9_Autographics_4147859](photos/1999-Hoops-WNBA/1999-Hoops-WNBA-NNO_Nykesha-Sales_SGC-9_Autographics_4147859/) |
 | 1999 Ultra WNBA | 104 | PSA 8 | 87004134 | new | [1999-Ultra-WNBA-104_Nykesha-Sales_PSA-8_87004134](photos/1999-Ultra-WNBA/1999-Ultra-WNBA-104_Nykesha-Sales_PSA-8_87004134/) |
+| 1999 Ultra WNBA | NNO | SGC 9.5 | 2667787 | new | [1999-Ultra-WNBA-NNO_Nykesha-Sales_SGC-9.5_Fresh-Ink-Auto10_2667787](photos/1999-Ultra-WNBA/1999-Ultra-WNBA-NNO_Nykesha-Sales_SGC-9.5_Fresh-Ink-Auto10_2667787/) |
 | 1999 Ultra WNBA | NNO | SGC 9.5 | 1726105 | new | [1999-Ultra-WNBA-NNO_Nykesha-Sales_SGC-9.5_Fresh-Ink_1726105](photos/1999-Ultra-WNBA/1999-Ultra-WNBA-NNO_Nykesha-Sales_SGC-9.5_Fresh-Ink_1726105/) |
 | 2005 Rittenhouse WNBA | NNO | SGC 9.5 | 3766495 | new | [2005-Rittenhouse-WNBA-NNO_Nykesha-Sales_SGC-9.5_Auto_3766495](photos/2005-Rittenhouse-WNBA/2005-Rittenhouse-WNBA-NNO_Nykesha-Sales_SGC-9.5_Auto_3766495/) |
 | 2007 Topps McDonald's All American | MM | PSA 10 | 23022318 | new | [2007-Topps-McDonalds-All-American-MM_Maya-Moore_PSA-10_23022318](photos/2007-Topps-McDonalds-All-American/2007-Topps-McDonalds-All-American-MM_Maya-Moore_PSA-10_23022318/) |
@@ -35,6 +37,7 @@ Each book folder gets a `listing.json` (item details, price, upload status). Fie
 | 2009 Rittenhouse WNBA | RC4 | PSA 7 | 79914264 | uploaded | [2009-Rittenhouse-WNBA-RC4_Renee-Montgomery_PSA-7_79914264](photos/2009-Rittenhouse-WNBA/2009-Rittenhouse-WNBA-RC4_Renee-Montgomery_PSA-7_79914264/) |
 | 2010 Rittenhouse WNBA | 9 | PSA 9 | 87377829 | exported | [2010-Rittenhouse-WNBA-9_Renee-Montgomery_PSA-9_87377829](photos/2010-Rittenhouse-WNBA/2010-Rittenhouse-WNBA-9_Renee-Montgomery_PSA-9_87377829/) |
 | 2013-14 Exquisite Collection Limited Logos | LL-SD | BGS 9 | 0015488962 | new | [2013-14-Exquisite-Collection-Limited-Logos-LL-SD_Skylar-Diggins_BGS-9_0015488962](photos/2013-14-Exquisite-Collection-Limited-Logos/2013-14-Exquisite-Collection-Limited-Logos-LL-SD_Skylar-Diggins_BGS-9_0015488962/) |
+| 2013-14 Fleer Retro | 16 | PSA 9 | 69071726 | new | [2013-14-Fleer-Retro-16_Skylar-Diggins_PSA-9_Prime-Time-Rookies-Auto_69071726](photos/2013-14-Fleer-Retro/2013-14-Fleer-Retro-16_Skylar-Diggins_PSA-9_Prime-Time-Rookies-Auto_69071726/) |
 | 2013-14 Fleer Retro | ARS-2 | PSA 9 | 69071715 | new | [2013-14-Fleer-Retro-ARS-2_Skylar-Diggins_PSA-9_All-Rookie-Auto_69071715](photos/2013-14-Fleer-Retro/2013-14-Fleer-Retro-ARS-2_Skylar-Diggins_PSA-9_All-Rookie-Auto_69071715/) |
 | 2014 Rittenhouse WNBA | 25 | PSA 7 | 96873816 | uploaded | [2014-Rittenhouse-WNBA-25_Renee-Montgomery_PSA-7_96873816](photos/2014-Rittenhouse-WNBA/2014-Rittenhouse-WNBA-25_Renee-Montgomery_PSA-7_96873816/) |
 | 2015 Rittenhouse WNBA | 18 | PSA 9 | 125661918 | uploaded | [2015-Rittenhouse-WNBA-18_Alyssa-Thomas_PSA-9_125661918](photos/2015-Rittenhouse-WNBA/2015-Rittenhouse-WNBA-18_Alyssa-Thomas_PSA-9_125661918/) |
@@ -75,6 +78,7 @@ Each book folder gets a `listing.json` (item details, price, upload status). Fie
 | 2020 Panini Prizm WNBA | 90 | PSA 10 | 95960324 | new | [2020-Panini-Prizm-WNBA-90_Satou-Sabally_PSA-10_95960324](photos/2020-Panini-Prizm-WNBA/2020-Panini-Prizm-WNBA-90_Satou-Sabally_PSA-10_95960324/) |
 | 2023 Leaf Special Release | RS-67 | SGC 10 | 5870147 | exported | [2023-Leaf-Special-Release-RS-67_Paige-Bueckers_SGC-10_Rookie-Silver_5870147](photos/2023-Leaf-Special-Release/2023-Leaf-Special-Release-RS-67_Paige-Bueckers_SGC-10_Rookie-Silver_5870147/) |
 | 2023 Leaf Special Release | RS-67 | SGC 9.5 | 0995574 | exported | [2023-Leaf-Special-Release-RS-67_Paige-Bueckers_SGC-9.5_Rookie-Silver_0995574](photos/2023-Leaf-Special-Release/2023-Leaf-Special-Release-RS-67_Paige-Bueckers_SGC-9.5_Rookie-Silver_0995574/) |
+| 2023 Panini Origins WNBA | OA-NKS | SGC 8 | 0567073 | new | [2023-Panini-Origins-WNBA-OA-NKS_Nykesha-Sales_SGC-8_Blue-Auto_0567073](photos/2023-Panini-Origins-WNBA/2023-Panini-Origins-WNBA-OA-NKS_Nykesha-Sales_SGC-8_Blue-Auto_0567073/) |
 | 2023-24 Bowman U Chrome | 90 | SGC 10 | 2231534 | exported | [2023-24-Bowman-U-Chrome-90_Paige-Bueckers_SGC-10_2231534](photos/2023-24-Bowman-U-Chrome/2023-24-Bowman-U-Chrome-90_Paige-Bueckers_SGC-10_2231534/) |
 | 2023-24 Bowman U Chrome | 90 | SGC 10 | 2956433 | new | [2023-24-Bowman-U-Chrome-90_Paige-Bueckers_SGC-10_2956433](photos/2023-24-Bowman-U-Chrome/2023-24-Bowman-U-Chrome-90_Paige-Bueckers_SGC-10_2956433/) |
 | 2023-24 Bowman U Chrome | 90 | SGC 10 | 3499850 | exported | [2023-24-Bowman-U-Chrome-90_Paige-Bueckers_SGC-10_3499850](photos/2023-24-Bowman-U-Chrome/2023-24-Bowman-U-Chrome-90_Paige-Bueckers_SGC-10_3499850/) |
@@ -82,6 +86,7 @@ Each book folder gets a `listing.json` (item details, price, upload status). Fie
 | 2023-24 Bowman U Chrome | BK-16 | SGC 9 | 9535681 | exported | [2023-24-Bowman-U-Chrome-BK-16_Paige-Bueckers_SGC-9_The-Big-Kahuna_9535681](photos/2023-24-Bowman-U-Chrome/2023-24-Bowman-U-Chrome-BK-16_Paige-Bueckers_SGC-9_The-Big-Kahuna_9535681/) |
 | 2023-24 ONIT UConn | 25 | PSA 10 | 97507819 | exported | [2023-24-ONIT-UConn-25_Paige-Bueckers_PSA-10_Icon-Series_97507819](photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-25_Paige-Bueckers_PSA-10_Icon-Series_97507819/) |
 | 2023-24 ONIT UConn | 25 | PSA 10 | 97507822 | exported | [2023-24-ONIT-UConn-25_Paige-Bueckers_PSA-10_Icon-Series_97507822](photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-25_Paige-Bueckers_PSA-10_Icon-Series_97507822/) |
+| 2023-24 ONIT UConn | 25 | SGC 10 | 7291271 | new | [2023-24-ONIT-UConn-25_Paige-Bueckers_SGC-10_Icon-Series_7291271](photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-25_Paige-Bueckers_SGC-10_Icon-Series_7291271/) |
 | 2023-24 ONIT UConn | 25 | SGC 8 | 4745787 | exported | [2023-24-ONIT-UConn-25_Paige-Bueckers_SGC-8_Icon-Series_4745787](photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-25_Paige-Bueckers_SGC-8_Icon-Series_4745787/) |
 | 2023-24 ONIT UConn | 25 | SGC 9.5 | 7292978 | exported | [2023-24-ONIT-UConn-25_Paige-Bueckers_SGC-9.5_Icon-Series_7292978](photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-25_Paige-Bueckers_SGC-9.5_Icon-Series_7292978/) |
 | 2023-24 ONIT UConn | 28 | SGC 10 | 2579451 | exported | [2023-24-ONIT-UConn-28_Azzi-Fudd_SGC-10_Icon-Series_2579451](photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-28_Azzi-Fudd_SGC-10_Icon-Series_2579451/) |
@@ -123,12 +128,16 @@ Each book folder gets a `listing.json` (item details, price, upload status). Fie
 | 2024 Panini Select WNBA | 72 | PSA 10 | 111199863 | exported | [2024-Panini-Select-WNBA-72_Caitlin-Clark_PSA-10_Concourse_111199863](photos/2024-Panini-Select-WNBA/2024-Panini-Select-WNBA-72_Caitlin-Clark_PSA-10_Concourse_111199863/) |
 | 2024 Prizm Draft Picks | 2 | PSA 10 | 110439281 | exported | [2024-Prizm-Draft-Picks-2_Paige-Bueckers_PSA-10_Rated-Prospect_110439281](photos/2024-Prizm-Draft-Picks/2024-Prizm-Draft-Picks-2_Paige-Bueckers_PSA-10_Rated-Prospect_110439281/) |
 | 2024 Topps Chrome McDonald's All American | 10 | SGC 10 | 4747803 | new | [2024-Topps-Chrome-McDonalds-All-American-10_Sarah-Strong_SGC-10_Purple-Refractor_4747803](photos/2024-Topps-Chrome-McDonalds-All-American/2024-Topps-Chrome-McDonalds-All-American-10_Sarah-Strong_SGC-10_Purple-Refractor_4747803/) |
+| 2024 Topps Chrome McDonald's All American | EA-SS | SGC 9.5 | 5493436 | new | [2024-Topps-Chrome-McDonalds-All-American-EA-SS_Sarah-Strong_SGC-9.5_Event-Auto_5493436](photos/2024-Topps-Chrome-McDonalds-All-American/2024-Topps-Chrome-McDonalds-All-American-EA-SS_Sarah-Strong_SGC-9.5_Event-Auto_5493436/) |
 | 2024-25 Bowman U Chrome | 37 | SGC 10 | 5966969 | exported | [2024-25-Bowman-U-Chrome-37_JuJu-Watkins_SGC-10_Green-Shimmer-Refractor_5966969](photos/2024-25-Bowman-U-Chrome/2024-25-Bowman-U-Chrome-37_JuJu-Watkins_SGC-10_Green-Shimmer-Refractor_5966969/) |
+| 2024-25 Bowman U Chrome | 37 | SGC 10 | 9236553 | new | [2024-25-Bowman-U-Chrome-37_JuJu-Watkins_SGC-10_Purple-Lava_9236553](photos/2024-25-Bowman-U-Chrome/2024-25-Bowman-U-Chrome-37_JuJu-Watkins_SGC-10_Purple-Lava_9236553/) |
 | 2024-25 Bowman U Chrome | CI-16 | SGC 10 | 9790495 | exported | [2024-25-Bowman-U-Chrome-CI-16_JuJu-Watkins_SGC-10_Campus-Icons-Blue-Refractor_9790495](photos/2024-25-Bowman-U-Chrome/2024-25-Bowman-U-Chrome-CI-16_JuJu-Watkins_SGC-10_Campus-Icons-Blue-Refractor_9790495/) |
 | 2024-25 Bowman U Chrome | WP-18 | SGC 10 | 9906721 | exported | [2024-25-Bowman-U-Chrome-WP-18_JuJu-Watkins_SGC-10_Warriors-of-the-Paint-Xfractor_9906721](photos/2024-25-Bowman-U-Chrome/2024-25-Bowman-U-Chrome-WP-18_JuJu-Watkins_SGC-10_Warriors-of-the-Paint-Xfractor_9906721/) |
+| 2024-25 Bowman U Now | 96 | SGC 10 | 5626206 | new | [2024-25-Bowman-U-Now-96_Sarah-Strong_SGC-10_Purple_5626206](photos/2024-25-Bowman-U-Now/2024-25-Bowman-U-Now-96_Sarah-Strong_SGC-10_Purple_5626206/) |
 | 2024-25 Panini Instant NIL | 71 | SGC 10 | 6787409 | exported | [2024-25-Panini-Instant-NIL-71_Azzi-Fudd_SGC-10_Auto-57of99_6787409](photos/2024-25-Panini-Instant-NIL/2024-25-Panini-Instant-NIL-71_Azzi-Fudd_SGC-10_Auto-57of99_6787409/) |
 | 2024-25 Panini Instant NIL | 71 | SGC 10 | 5875658 | exported | [2024-25-Panini-Instant-NIL-71_Azzi-Fudd_SGC-10_Auto-77of99_5875658](photos/2024-25-Panini-Instant-NIL/2024-25-Panini-Instant-NIL-71_Azzi-Fudd_SGC-10_Auto-77of99_5875658/) |
 | 2024-25 Panini Instant NIL | 71 | SGC 10 | 1094565 | exported | [2024-25-Panini-Instant-NIL-71_Azzi-Fudd_SGC-10_Auto-85of99_1094565](photos/2024-25-Panini-Instant-NIL/2024-25-Panini-Instant-NIL-71_Azzi-Fudd_SGC-10_Auto-85of99_1094565/) |
+| 2024-25 Panini Instant NIL | 71 | SGC 10 | 7494653 | new | [2024-25-Panini-Instant-NIL-71_Azzi-Fudd_SGC-10_White-Tiger_7494653](photos/2024-25-Panini-Instant-NIL/2024-25-Panini-Instant-NIL-71_Azzi-Fudd_SGC-10_White-Tiger_7494653/) |
 | 2025 Donruss WNBA | 17 | PSA 9 | 143462585 | new | [2025-Donruss-WNBA-17_Georgia-Amoore_PSA-9_Net-Marvels_143462585](photos/2025-Donruss-WNBA/2025-Donruss-WNBA-17_Georgia-Amoore_PSA-9_Net-Marvels_143462585/) |
 | Action Comics | 684 | CGC 8.5 | 4402566012 | uploaded | [Action-Comics-684_CGC-8.5_4402566012](photos/Action-Comics/Action-Comics-684_CGC-8.5_4402566012/) |
 | Alpha Flight | 11 | CGC 8.5 | 4395366015 | uploaded | [Alpha-Flight-11_CGC-8.5_4395366015](photos/Alpha-Flight/Alpha-Flight-11_CGC-8.5_4395366015/) |

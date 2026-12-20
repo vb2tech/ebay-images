@@ -1,0 +1,77 @@
+{
+ "sku": "SGC-9236553",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-19-wnba-9c",
+ "item": {
+  "sport": "Basketball",
+  "autographed": false,
+  "parallel": "Purple",
+  "features": [
+   "Parallel/Variety"
+  ],
+  "player": "JuJu Watkins",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "team": [
+   "USC Trojans"
+  ],
+  "manufacturer": "Bowman",
+  "series": "2024-25 Bowman U Chrome",
+  "set": "2024-25 Bowman University Chrome",
+  "season": "2024-25",
+  "year": "2025",
+  "issue": "37",
+  "grader": "SGC",
+  "grade": "10",
+  "cert": "9236553",
+  "variant_tag": "Purple-Lava",
+  "key_notes": [
+   "Purple Lava Refractor parallel",
+   "USC Trojans; set the NCAA Division I freshman scoring record"
+  ]
+ },
+ "listing": {
+  "title": "2024-25 Bowman U Chrome #37 JuJu Watkins Purple Lava Refractor SGC 10 USC"
+ },
+ "photos": [
+  "SGC-9236553-1.jpg",
+  "SGC-9236553-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-19-wnba-9c"
+  }
+ ],
+ "photo_checks": {
+  "SGC-9236553-1.jpg": {
+   "fp": "2138695c4ee47c947a107a947cd46cd86999acb18ff1aff98b71ab318ff99ffd",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2024-25 Bowman U Chrome",
+    "issue": "37",
+    "grade": "10",
+    "cert": "9236553"
+   }
+  },
+  "SGC-9236553-2.jpg": {
+   "fp": "7ffedfe69ff4e7c8eb80e8c4ecc4eb84e8a4eea4eda4fde4b7f4d7fd7ff0ff70",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2024-25 Bowman U Chrome",
+    "issue": "37",
+    "grade": "10",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}
