@@ -42,7 +42,7 @@
   "confidence": "medium",
   "basis": "PSA 10 same card listed $159.99; SGC 10 = 95%",
   "proposed_at": "2026-12-20",
-  "final": 88.99,
+  "final": 149.99,
   "approved_at": "2026-12-20"
  },
  "needs_review": [],
@@ -61,6 +61,11 @@
    "date": "2026-12-20",
    "event": "price_approved",
    "price": 88.99
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_approved",
+   "price": 149.99
   }
  ],
  "photo_checks": {

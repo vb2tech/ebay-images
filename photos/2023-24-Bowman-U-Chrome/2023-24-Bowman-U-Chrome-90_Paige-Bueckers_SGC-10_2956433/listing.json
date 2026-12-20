@@ -42,7 +42,7 @@
   "confidence": "high",
   "basis": "same card SGC 10 listed at $79.99 by seller (Dec batch)",
   "proposed_at": "2026-12-20",
-  "final": 76.99,
+  "final": 79.99,
   "approved_at": "2026-12-20"
  },
  "needs_review": [],
@@ -61,6 +61,11 @@
    "date": "2026-12-20",
    "event": "price_approved",
    "price": 76.99
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_approved",
+   "price": 79.99
   }
  ],
  "photo_checks": {

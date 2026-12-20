@@ -42,7 +42,7 @@
   "confidence": "low",
   "basis": "PSA 10 asks $33-$84.95",
   "proposed_at": "2026-12-20",
-  "final": 66.99,
+  "final": 89.99,
   "approved_at": "2026-12-20"
  },
  "needs_review": [],
@@ -61,6 +61,11 @@
    "date": "2026-12-20",
    "event": "price_approved",
    "price": 66.99
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_approved",
+   "price": 89.99
   }
  ],
  "photo_checks": {

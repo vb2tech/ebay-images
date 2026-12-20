@@ -44,7 +44,7 @@
   "confidence": "low",
   "basis": "no comps; jumbo patch auto",
   "proposed_at": "2026-12-20",
-  "final": 95.99,
+  "final": 99.99,
   "approved_at": "2026-12-20"
  },
  "needs_review": [],
@@ -63,6 +63,11 @@
    "date": "2026-12-20",
    "event": "price_approved",
    "price": 95.99
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_approved",
+   "price": 99.99
   }
  ],
  "photo_checks": {
