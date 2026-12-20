@@ -1,0 +1,90 @@
+{
+ "sku": "RAW-261220-17",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-20-raw-amoore-prizm-11",
+ "item": {
+  "sport": "Basketball",
+  "player": "Georgia Amoore",
+  "league": "WNBA",
+  "team": [
+   "Washington Mystics"
+  ],
+  "manufacturer": "Panini",
+  "season": "2025",
+  "year": "2025",
+  "grader": "RAW",
+  "grade": "RAW",
+  "card_condition": "Near mint or better",
+  "autographed": false,
+  "card_name": "Georgia Amoore",
+  "series": "2025 Panini Prizm WNBA",
+  "set": "2025 Panini Prizm WNBA",
+  "issue": "103",
+  "features": [
+   "Rookie",
+   "Base Set",
+   "Parallel/Variety"
+  ],
+  "parallel": "Ice",
+  "variant_tag": "Ice",
+  "key_notes": [
+   "Rookie card (RC), Ice parallel (unnumbered)",
+   "Washington Mystics"
+  ]
+ },
+ "listing": {
+  "title": "2025 Panini Prizm WNBA #103 Georgia Amoore RC Ice Mystics Rookie"
+ },
+ "photos": [
+  "RAW-261220-17-1.jpg",
+  "RAW-261220-17-2.jpg"
+ ],
+ "pricing": {
+  "proposed": 3.99,
+  "confidence": "low",
+  "basis": "unnumbered Ice #103",
+  "proposed_at": "2026-12-20"
+ },
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-20-raw-amoore-prizm-11"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 3.99
+  }
+ ],
+ "photo_checks": {
+  "RAW-261220-17-1.jpg": {
+   "fp": "0f8ef1b681bee3b6f3ead374e36cc9ecd9dcf674d379d9f9f0f1ccd1c9a17b8f",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Panini Prizm WNBA Georgia Amoore Ice",
+    "issue": "103",
+    "grade": "RAW",
+    "cert": ""
+   }
+  },
+  "RAW-261220-17-2.jpg": {
+   "fp": "0023e01cd0fcc00cc096ff38cfdcdbfcdf24e89cf2ccdb4558c56c8163e97b89",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Panini Prizm WNBA Georgia Amoore Ice",
+    "issue": "103",
+    "grade": "RAW",
+    "cert": ""
+   }
+  }
+ }
+}

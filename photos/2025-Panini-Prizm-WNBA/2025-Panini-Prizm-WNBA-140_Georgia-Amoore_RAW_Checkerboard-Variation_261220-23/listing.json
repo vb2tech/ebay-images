@@ -1,0 +1,93 @@
+{
+ "sku": "RAW-261220-23",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-20-raw-amoore-prizm-11",
+ "item": {
+  "sport": "Basketball",
+  "player": "Georgia Amoore",
+  "league": "WNBA",
+  "team": [
+   "Washington Mystics"
+  ],
+  "manufacturer": "Panini",
+  "season": "2025",
+  "year": "2025",
+  "grader": "RAW",
+  "grade": "RAW",
+  "card_condition": "Near mint or better",
+  "autographed": false,
+  "card_name": "Georgia Amoore",
+  "series": "2025 Panini Prizm WNBA",
+  "set": "2025 Panini Prizm WNBA",
+  "issue": "140",
+  "features": [
+   "Rookie",
+   "Base Set",
+   "Parallel/Variety",
+   "Variation"
+  ],
+  "parallel": "Checkerboard",
+  "variant_tag": "Checkerboard-Variation",
+  "key_notes": [
+   "Rookie card (RC), photo variation (V on back), Checkerboard parallel (unnumbered)",
+   "Washington Mystics"
+  ]
+ },
+ "listing": {
+  "title": "2025 Panini Prizm WNBA #140 Georgia Amoore RC Variation Checkerboard Mystics"
+ },
+ "photos": [
+  "RAW-261220-23-1.jpg",
+  "RAW-261220-23-2.jpg"
+ ],
+ "pricing": {
+  "proposed": 4.99,
+  "confidence": "low",
+  "basis": "unnumbered Checkerboard #140 photo variation",
+  "proposed_at": "2026-12-20"
+ },
+ "needs_review": [
+  "#140 photo variation: confirm (V on back)"
+ ],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-20-raw-amoore-prizm-11"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 4.99
+  }
+ ],
+ "photo_checks": {
+  "RAW-261220-23-1.jpg": {
+   "fp": "2405a632a09adcb2f0f0b3e0b364b974ab74c27cdaf9e9f9ddf1ddb1c469666f",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Panini Prizm WNBA Georgia Amoore Checkerboard",
+    "issue": "140",
+    "grade": "RAW",
+    "cert": ""
+   }
+  },
+  "RAW-261220-23-2.jpg": {
+   "fp": "e001e0fc90fc800eccd26259eb5cdfe4df24ead9f2cddae1d9e14da373c91fba",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Panini Prizm WNBA Georgia Amoore Checkerboard",
+    "issue": "140",
+    "grade": "RAW",
+    "cert": ""
+   }
+  }
+ }
+}

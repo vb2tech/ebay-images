@@ -1,0 +1,90 @@
+{
+ "sku": "RAW-261220-14",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-20-raw-amoore-prizm-11",
+ "item": {
+  "sport": "Basketball",
+  "player": "Georgia Amoore",
+  "league": "WNBA",
+  "team": [
+   "Washington Mystics"
+  ],
+  "manufacturer": "Panini",
+  "season": "2025",
+  "year": "2025",
+  "grader": "RAW",
+  "grade": "RAW",
+  "card_condition": "Near mint or better",
+  "autographed": false,
+  "card_name": "Georgia Amoore",
+  "series": "2025 Panini Prizm WNBA",
+  "set": "2025 Panini Prizm WNBA",
+  "issue": "103",
+  "features": [
+   "Rookie",
+   "Base Set",
+   "Parallel/Variety"
+  ],
+  "parallel": "Blue Velocity",
+  "variant_tag": "Blue-Velocity",
+  "key_notes": [
+   "Rookie card (RC), Blue Velocity parallel (unnumbered)",
+   "Washington Mystics"
+  ]
+ },
+ "listing": {
+  "title": "2025 Panini Prizm WNBA #103 Georgia Amoore RC Blue Velocity Mystics Rookie"
+ },
+ "photos": [
+  "RAW-261220-14-1.jpg",
+  "RAW-261220-14-2.jpg"
+ ],
+ "pricing": {
+  "proposed": 3.99,
+  "confidence": "low",
+  "basis": "unnumbered Blue Velocity #103; numbered Blue /199 sold $5-12.50",
+  "proposed_at": "2026-12-20"
+ },
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-20-raw-amoore-prizm-11"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 3.99
+  }
+ ],
+ "photo_checks": {
+  "RAW-261220-14-1.jpg": {
+   "fp": "001000c3f999f819f221f360f27873f861f966797379637978d978d16893079f",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Panini Prizm WNBA Georgia Amoore Blue Velocity",
+    "issue": "103",
+    "grade": "RAW",
+    "cert": ""
+   }
+  },
+  "RAW-261220-14-2.jpg": {
+   "fp": "0001e41cd0fcd00cc21677a8db5cdfe4df3472ccf344d9f458d44cd073e47f8d",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Panini Prizm WNBA Georgia Amoore Blue Velocity",
+    "issue": "103",
+    "grade": "RAW",
+    "cert": ""
+   }
+  }
+ }
+}

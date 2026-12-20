@@ -1,0 +1,88 @@
+{
+ "sku": "RAW-261220-16",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-20-raw-amoore-prizm-11",
+ "item": {
+  "sport": "Basketball",
+  "player": "Georgia Amoore",
+  "league": "WNBA",
+  "team": [
+   "Washington Mystics"
+  ],
+  "manufacturer": "Panini",
+  "season": "2025",
+  "year": "2025",
+  "grader": "RAW",
+  "grade": "RAW",
+  "card_condition": "Near mint or better",
+  "autographed": false,
+  "card_name": "Georgia Amoore",
+  "series": "2025 Panini Prizm WNBA",
+  "set": "2025 Panini Prizm WNBA",
+  "issue": "103",
+  "features": [
+   "Rookie",
+   "Base Set"
+  ],
+  "variant_tag": "Base",
+  "key_notes": [
+   "Rookie card (RC), base card",
+   "Washington Mystics"
+  ]
+ },
+ "listing": {
+  "title": "2025 Panini Prizm WNBA #103 Georgia Amoore RC Base Mystics Rookie"
+ },
+ "photos": [
+  "RAW-261220-16-1.jpg",
+  "RAW-261220-16-2.jpg"
+ ],
+ "pricing": {
+  "proposed": 1.99,
+  "confidence": "low",
+  "basis": "base #103 RC",
+  "proposed_at": "2026-12-20"
+ },
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-20-raw-amoore-prizm-11"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 1.99
+  }
+ ],
+ "photo_checks": {
+  "RAW-261220-16-1.jpg": {
+   "fp": "063ff80e8118f89ef01ef3ecf26cd3fcd1fcc67cd36cd1e8d9f9c8d168e57f85",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Panini Prizm WNBA Georgia Amoore",
+    "issue": "103",
+    "grade": "RAW",
+    "cert": ""
+   }
+  },
+  "RAW-261220-16-2.jpg": {
+   "fp": "0023e0dce0fca00c8196f009dfdcfbf4ff24d09cf2c4b344d9c5d881c5e9db89",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Panini Prizm WNBA Georgia Amoore",
+    "issue": "103",
+    "grade": "RAW",
+    "cert": ""
+   }
+  }
+ }
+}

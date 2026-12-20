@@ -1,0 +1,93 @@
+{
+ "sku": "RAW-261220-21",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-20-raw-amoore-prizm-11",
+ "item": {
+  "sport": "Basketball",
+  "player": "Georgia Amoore",
+  "league": "WNBA",
+  "team": [
+   "Washington Mystics"
+  ],
+  "manufacturer": "Panini",
+  "season": "2025",
+  "year": "2025",
+  "grader": "RAW",
+  "grade": "RAW",
+  "card_condition": "Near mint or better",
+  "autographed": false,
+  "card_name": "Georgia Amoore",
+  "series": "2025 Panini Prizm WNBA",
+  "set": "2025 Panini Prizm WNBA",
+  "issue": "140",
+  "features": [
+   "Rookie",
+   "Base Set",
+   "Parallel/Variety",
+   "Variation"
+  ],
+  "parallel": "Green",
+  "variant_tag": "Green-Variation",
+  "key_notes": [
+   "Rookie card (RC), photo variation (V on back), Green parallel (unnumbered)",
+   "Washington Mystics"
+  ]
+ },
+ "listing": {
+  "title": "2025 Panini Prizm WNBA #140 Georgia Amoore RC Variation Green Mystics Rookie"
+ },
+ "photos": [
+  "RAW-261220-21-1.jpg",
+  "RAW-261220-21-2.jpg"
+ ],
+ "pricing": {
+  "proposed": 4.99,
+  "confidence": "low",
+  "basis": "unnumbered Green #140 photo variation",
+  "proposed_at": "2026-12-20"
+ },
+ "needs_review": [
+  "#140 photo variation: confirm (V on back)"
+ ],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-20-raw-amoore-prizm-11"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 4.99
+  }
+ ],
+ "photo_checks": {
+  "RAW-261220-21-1.jpg": {
+   "fp": "001fe826a11cff92f0f6f2bcf1f8f978e978e178e978ed78f4d8f6b079345fdc",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Panini Prizm WNBA Georgia Amoore Green",
+    "issue": "140",
+    "grade": "RAW",
+    "cert": ""
+   }
+  },
+  "RAW-261220-21-2.jpg": {
+   "fp": "0805c01aa0fa200680cbd449db4ea7f6bf32da6ee2e2b2f2b8d29dd0e7e4df86",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Panini Prizm WNBA Georgia Amoore Green",
+    "issue": "140",
+    "grade": "RAW",
+    "cert": ""
+   }
+  }
+ }
+}

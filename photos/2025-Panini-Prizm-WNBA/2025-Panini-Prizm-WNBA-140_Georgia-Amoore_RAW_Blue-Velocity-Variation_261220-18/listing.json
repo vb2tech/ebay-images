@@ -1,0 +1,80 @@
+{
+ "sku": "RAW-261220-18",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-20-raw-amoore-prizm-11",
+ "item": {
+  "sport": "Basketball",
+  "player": "Georgia Amoore",
+  "league": "WNBA",
+  "team": [
+   "Washington Mystics"
+  ],
+  "manufacturer": "Panini",
+  "season": "2025",
+  "year": "2025",
+  "grader": "RAW",
+  "grade": "RAW",
+  "card_condition": "Near mint or better",
+  "autographed": false,
+  "card_name": "Georgia Amoore",
+  "series": "2025 Panini Prizm WNBA",
+  "set": "2025 Panini Prizm WNBA",
+  "issue": "140",
+  "features": [
+   "Rookie",
+   "Base Set",
+   "Parallel/Variety",
+   "Variation"
+  ],
+  "parallel": "Blue Velocity",
+  "variant_tag": "Blue-Velocity-Variation",
+  "key_notes": [
+   "Rookie card (RC), photo variation (V on back), Blue Velocity parallel (unnumbered)",
+   "Washington Mystics"
+  ]
+ },
+ "listing": {
+  "title": "2025 Panini Prizm WNBA #140 Georgia Amoore RC Variation Blue Velocity Mystics"
+ },
+ "photos": [
+  "RAW-261220-18-1.jpg"
+ ],
+ "pricing": {
+  "proposed": 4.99,
+  "confidence": "low",
+  "basis": "unnumbered Blue Velocity #140 photo variation",
+  "proposed_at": "2026-12-20"
+ },
+ "needs_review": [
+  "#140 photo variation: confirm (V on back)",
+  "no back photo sent; listed with front only"
+ ],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-20-raw-amoore-prizm-11"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 4.99
+  }
+ ],
+ "photo_checks": {
+  "RAW-261220-18-1.jpg": {
+   "fp": "003f89c3b919e899f069f3f9f1f9e9f9e9796b716171697175d934f13b434dee",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Panini Prizm WNBA Georgia Amoore Blue Velocity",
+    "issue": "140",
+    "grade": "RAW",
+    "cert": ""
+   }
+  }
+ }
+}
