@@ -1,0 +1,93 @@
+{
+ "sku": "RAW-261220-33",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-20-raw-amoore-silver140",
+ "item": {
+  "sport": "Basketball",
+  "player": "Georgia Amoore",
+  "league": "WNBA",
+  "team": [
+   "Washington Mystics"
+  ],
+  "manufacturer": "Panini",
+  "season": "2025",
+  "year": "2025",
+  "grader": "RAW",
+  "grade": "RAW",
+  "card_condition": "Near mint or better",
+  "autographed": false,
+  "card_name": "Georgia Amoore",
+  "series": "2025 Panini Prizm WNBA",
+  "set": "2025 Panini Prizm WNBA",
+  "issue": "140",
+  "parallel": "Silver",
+  "features": [
+   "Rookie",
+   "Base Set",
+   "Parallel/Variety",
+   "Variation"
+  ],
+  "variant_tag": "Silver-Variation",
+  "key_notes": [
+   "Rookie card (RC), photo variation (V on back), Silver Prizm parallel (unnumbered)",
+   "Washington Mystics"
+  ],
+  "footer": "Multi-quantity listing: identical copies of this card are available. You will receive one copy in the same near mint or better condition as the card pictured. Ships protected in a penny sleeve and top loader in a padded mailer."
+ },
+ "listing": {
+  "title": "2025 Panini Prizm WNBA #140 Georgia Amoore RC Variation Silver Prizm Mystics"
+ },
+ "photos": [
+  "RAW-261220-33-1.jpg",
+  "RAW-261220-33-2.jpg"
+ ],
+ "pricing": {
+  "proposed": 4.99,
+  "confidence": "low",
+  "basis": "matches seller-approved $5.49 for the other unnumbered #140 variation parallels",
+  "proposed_at": "2026-12-20"
+ },
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-20-raw-amoore-silver140"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 4.99
+  }
+ ],
+ "quantity": 10,
+ "photo_checks": {
+  "RAW-261220-33-1.jpg": {
+   "fp": "1c08f03a811ef636d0f4d1b49166b162cb78c270d270d9d0d5f1d574c364f385",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Panini Prizm WNBA Georgia Amoore Silver",
+    "issue": "140",
+    "grade": "RAW",
+    "cert": ""
+   }
+  },
+  "RAW-261220-33-2.jpg": {
+   "fp": "000560dad0fe800680ca680c6b4cd1f2df92e96cf962d172d9d0ccc1d6e4dbc4",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Panini Prizm WNBA Georgia Amoore",
+    "issue": "140",
+    "grade": "RAW",
+    "cert": ""
+   }
+  }
+ }
+}
