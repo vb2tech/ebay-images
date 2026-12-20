@@ -52,7 +52,7 @@
  ],
  "photo_checks": {
   "RAW-261219-12-1.jpg": {
-   "fp": "8058803eb458b921eb61a6e1a271b3f1b159345935493d193ec9370b29fe3ffe",
+   "fp": "d884a13aa33aad728cfa86b0c4f8c7dc876e812c9966d14ef916fd6a4ce4b614",
    "date": "2026-12-20",
    "method": "label-read",
    "result": "match",
@@ -65,7 +65,7 @@
    }
   },
   "RAW-261219-12-2.jpg": {
-   "fp": "0032000c6070681268926072653268f265da4bda7bda69d26db26d725ffe7ffe",
+   "fp": "8030900a90868164a23e8e96995cb96e89b6b6a6b366936690e4d9dcc8bcdfec",
    "date": "2026-12-20",
    "method": "label-read",
    "result": "match-no-cert",
