@@ -36,13 +36,23 @@
   "SGC-5083863-1.jpg",
   "SGC-5083863-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 58.99,
+  "confidence": "medium",
+  "basis": "grade 9.5 guide ~$48; BGS 9.5 sold $49.99",
+  "proposed_at": "2026-12-20"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-20",
    "event": "ingested",
    "lot": "lot-2026-12-19-wnba-10"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 58.99
   }
  ],
  "photo_checks": {

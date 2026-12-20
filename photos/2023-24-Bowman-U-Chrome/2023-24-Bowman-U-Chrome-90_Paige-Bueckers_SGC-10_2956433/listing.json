@@ -37,13 +37,23 @@
   "SGC-2956433-1.jpg",
   "SGC-2956433-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 79.99,
+  "confidence": "high",
+  "basis": "same card SGC 10 listed at $79.99 by seller (Dec batch)",
+  "proposed_at": "2026-12-20"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-20",
    "event": "ingested",
    "lot": "lot-2026-12-19-wnba-10b"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 79.99
   }
  ],
  "photo_checks": {

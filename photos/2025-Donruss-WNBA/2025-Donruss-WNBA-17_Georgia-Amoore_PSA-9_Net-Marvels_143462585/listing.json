@@ -38,13 +38,23 @@
   "PSA-143462585-1.jpg",
   "PSA-143462585-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 19.99,
+  "confidence": "low",
+  "basis": "Net Marvels base raw $3-$30; Amoore RR PSA 10 ask $45",
+  "proposed_at": "2026-12-20"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-20",
    "event": "ingested",
    "lot": "lot-2026-12-19-wnba-10b"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 19.99
   }
  ],
  "photo_checks": {

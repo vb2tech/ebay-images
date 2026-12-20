@@ -37,13 +37,23 @@
   "PSA-123728877-1.jpg",
   "PSA-123728877-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 24.99,
+  "confidence": "low",
+  "basis": "Orange Geo /25 raw $13-$57; Ziebell geo raw $18",
+  "proposed_at": "2026-12-20"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-20",
    "event": "ingested",
    "lot": "lot-2026-12-19-wnba-10"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 24.99
   }
  ],
  "photo_checks": {

@@ -51,12 +51,20 @@ def cmd_propose(a):
         print(f"{d['sku']}: proposed {pr['proposed']}")
 
 
+def _gnum(g):
+    """Grade as a number for sorting; non-numeric grades (e.g. Beckett 'Authentic') sort first."""
+    try:
+        return float(g)
+    except (TypeError, ValueError):
+        return -1.0
+
+
 def cmd_report(a):
     items = L.load_items(sku=a.sku) if a.sku else L.load_items(status=a.status)
     items = [d for d in items if (d.get("pricing") or {}).get("proposed")]
     if not items:
         sys.exit("No items with proposals to report.")
-    items.sort(key=lambda d: (d["item"]["series"], str(d["item"]["issue"]), float(d["item"]["grade"])))
+    items.sort(key=lambda d: (d["item"]["series"], str(d["item"]["issue"]), _gnum(d["item"]["grade"])))
     stamp = dt.datetime.now().strftime("%Y-%m-%d-%H%M")
     os.makedirs(os.path.join(L.ROOT, "pricing"), exist_ok=True)
     review = {"created": stamp, "items": {str(i + 1): d["sku"] for i, d in enumerate(items)}}

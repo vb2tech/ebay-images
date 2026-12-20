@@ -36,13 +36,23 @@
   "PSA-57685157-1.jpg",
   "PSA-57685157-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 95.99,
+  "confidence": "medium",
+  "basis": "PSA 10 guide $79.99; sales $59.99-$69.99",
+  "proposed_at": "2026-12-20"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-20",
    "event": "ingested",
    "lot": "lot-2026-12-19-wnba-10b"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 95.99
   }
  ],
  "photo_checks": {

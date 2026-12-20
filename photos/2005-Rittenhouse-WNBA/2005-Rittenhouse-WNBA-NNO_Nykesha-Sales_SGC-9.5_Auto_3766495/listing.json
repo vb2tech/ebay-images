@@ -38,13 +38,23 @@
   "SGC-3766495-1.jpg",
   "SGC-3766495-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 79.99,
+  "confidence": "low",
+  "basis": "2005 Rittenhouse autos: HOF PSA 10 ask $425; Sales lower",
+  "proposed_at": "2026-12-20"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-20",
    "event": "ingested",
    "lot": "lot-2026-12-19-wnba-10b"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 79.99
   }
  ],
  "photo_checks": {

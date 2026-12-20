@@ -36,13 +36,23 @@
   "PSA-95960324-1.jpg",
   "PSA-95960324-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 89.99,
+  "confidence": "low",
+  "basis": "base PSA 10 high sale ~$75",
+  "proposed_at": "2026-12-20"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-20",
    "event": "ingested",
    "lot": "lot-2026-12-19-wnba-10"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 89.99
   }
  ],
  "photo_checks": {

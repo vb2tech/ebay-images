@@ -38,13 +38,23 @@
   "BGS-0015488962-1.jpg",
   "BGS-0015488962-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 299.99,
+  "confidence": "low",
+  "basis": "no direct comps; /25 patch auto, Diggins autos $35-250",
+  "proposed_at": "2026-12-20"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-20",
    "event": "ingested",
    "lot": "lot-2026-12-19-wnba-10"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 299.99
   }
  ],
  "photo_checks": {

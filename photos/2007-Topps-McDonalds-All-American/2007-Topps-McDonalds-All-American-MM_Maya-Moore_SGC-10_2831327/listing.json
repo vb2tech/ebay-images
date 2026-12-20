@@ -36,13 +36,23 @@
   "SGC-2831327-1.jpg",
   "SGC-2831327-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 90.99,
+  "confidence": "medium",
+  "basis": "PSA 10 guide $79.99 x 95% x 1.2",
+  "proposed_at": "2026-12-20"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-20",
    "event": "ingested",
    "lot": "lot-2026-12-19-wnba-10b"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 90.99
   }
  ],
  "photo_checks": {

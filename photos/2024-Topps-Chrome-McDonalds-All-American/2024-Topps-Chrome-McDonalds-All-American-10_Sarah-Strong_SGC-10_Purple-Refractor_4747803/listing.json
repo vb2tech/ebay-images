@@ -38,13 +38,23 @@
   "SGC-4747803-1.jpg",
   "SGC-4747803-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 78.99,
+  "confidence": "medium",
+  "basis": "Purple /150 PSA 10 guide $68.84; SGC 10 = 95%",
+  "proposed_at": "2026-12-20"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-20",
    "event": "ingested",
    "lot": "lot-2026-12-19-wnba-10b"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 78.99
   }
  ],
  "photo_checks": {

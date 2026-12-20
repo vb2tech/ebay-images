@@ -38,13 +38,23 @@
   "BGS-00018625196-1.jpg",
   "BGS-00018625196-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 79.99,
+  "confidence": "low",
+  "basis": "BAS auto 10 Donruss cards of other players asked/sold ~$150",
+  "proposed_at": "2026-12-20"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-20",
    "event": "ingested",
    "lot": "lot-2026-12-19-wnba-10b"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 79.99
   }
  ],
  "photo_checks": {

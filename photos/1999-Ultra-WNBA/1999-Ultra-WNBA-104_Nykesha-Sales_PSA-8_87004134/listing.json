@@ -36,13 +36,23 @@
   "PSA-87004134-1.jpg",
   "PSA-87004134-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 14.99,
+  "confidence": "low",
+  "basis": "raw ~$0.50; few graded sales",
+  "proposed_at": "2026-12-20"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-20",
    "event": "ingested",
    "lot": "lot-2026-12-19-wnba-10"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 14.99
   }
  ],
  "photo_checks": {
