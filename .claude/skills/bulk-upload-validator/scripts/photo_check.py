@@ -15,6 +15,8 @@ How it works
     issue and grade must all match (accepted, flagged as 'match-no-cert').
   * The validator (validate.py --repo) calls row_issues() for every row, so a build fails if any photo
     is unverified, changed since it was verified, shows another slab, or is the same picture as a
+    (exception: back photos, -2.jpg, of two raw cards whose printed backs are identical, when the seller
+    confirmed it and each listing.json names the other SKU in "identical_back_ok")
     photo in another listing.
 
 Commands (from the repo root)
@@ -184,7 +186,10 @@ def row_issues(repo, sku, local_paths, strict=True):
             if distance(fp, other_fp) <= FP_REPEAT:
                 out.append(("WARNING", f"{fn} is the same picture as {other_fn} in this listing.", "Drop the repeat from listing.json 'photos'."))
         seen[fn] = fp
+        ok_backs = set(d.get("identical_back_ok") or [])   # seller-confirmed: raw cards whose printed backs are identical
         for osku, op, ofp in _fp_index(repo):
+            if osku in ok_backs and fn.endswith("-2.jpg") and op.endswith("-2.jpg"):
+                continue
             if osku != (d.get("sku")) and distance(fp, ofp) <= FP_SAME:
                 out.append(("ERROR", f"{fn} is the same picture as {os.path.relpath(op, repo)} ({osku}).",
                             "One of the two shows the wrong slab: read both labels and fix the misplaced file."))

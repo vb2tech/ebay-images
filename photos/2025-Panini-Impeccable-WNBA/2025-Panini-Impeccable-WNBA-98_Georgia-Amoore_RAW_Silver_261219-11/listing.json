@@ -59,6 +59,12 @@
    "date": "2026-12-20",
    "event": "price_proposed",
    "price": 99.99
+  },
+  {
+   "date": "2026-12-20",
+   "event": "identical_back_ok",
+   "with": "RAW-261219-12",
+   "note": "seller confirmed 2026-12-19: the two Impeccable #98 backs are the same printed design; front serials 18/40 and 35/75 tell the cards apart"
   }
  ],
  "photo_checks": {
@@ -88,5 +94,8 @@
     "cert": "UNREADABLE"
    }
   }
- }
+ },
+ "identical_back_ok": [
+  "RAW-261219-12"
+ ]
 }
