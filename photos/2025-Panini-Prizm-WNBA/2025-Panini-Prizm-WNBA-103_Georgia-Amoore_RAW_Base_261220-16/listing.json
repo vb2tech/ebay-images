@@ -1,7 +1,7 @@
 {
  "sku": "RAW-261220-16",
  "template": "cards-261328",
- "status": "new",
+ "status": "exported",
  "lot": "lot-2026-12-20-raw-amoore-prizm-11",
  "item": {
   "sport": "Basketball",
@@ -42,7 +42,9 @@
   "proposed": 1.99,
   "confidence": "low",
   "basis": "base #103 RC",
-  "proposed_at": "2026-12-20"
+  "proposed_at": "2026-12-20",
+  "final": 2.49,
+  "approved_at": "2026-12-20"
  },
  "needs_review": [],
  "history": [
@@ -55,6 +57,17 @@
    "date": "2026-12-20",
    "event": "price_proposed",
    "price": 1.99
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_approved",
+   "price": 2.49
+  },
+  {
+   "date": "2026-12-20",
+   "event": "exported",
+   "batch": "2026-12-20_cards-261328_raw-list19",
+   "action": "Add"
   }
  ],
  "photo_checks": {
@@ -84,5 +97,6 @@
     "cert": ""
    }
   }
- }
+ },
+ "quantity": 1
 }

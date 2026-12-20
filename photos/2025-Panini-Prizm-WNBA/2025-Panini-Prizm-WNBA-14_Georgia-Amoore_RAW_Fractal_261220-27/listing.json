@@ -1,7 +1,7 @@
 {
  "sku": "RAW-261220-27",
  "template": "cards-261328",
- "status": "new",
+ "status": "exported",
  "lot": "lot-2026-12-20-raw-amoore-mixed-8",
  "item": {
   "sport": "Basketball",
@@ -30,7 +30,8 @@
   "key_notes": [
    "Rookie card (RC), Fractal insert",
    "Washington Mystics"
-  ]
+  ],
+  "footer": "Multi-quantity listing: identical copies of this card are available. You will receive one copy in the same near mint or better condition as the card pictured. Ships protected in a penny sleeve and top loader in a padded mailer."
  },
  "listing": {
   "title": "2025 Panini Prizm WNBA Fractal #14 Georgia Amoore RC Insert Mystics Rookie"
@@ -43,7 +44,9 @@
   "proposed": 2.99,
   "confidence": "low",
   "basis": "Fractal #14 RC insert base",
-  "proposed_at": "2026-12-20"
+  "proposed_at": "2026-12-20",
+  "final": 3.49,
+  "approved_at": "2026-12-20"
  },
  "needs_review": [],
  "history": [
@@ -56,6 +59,17 @@
    "date": "2026-12-20",
    "event": "price_proposed",
    "price": 2.99
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_approved",
+   "price": 3.49
+  },
+  {
+   "date": "2026-12-20",
+   "event": "exported",
+   "batch": "2026-12-20_cards-261328_raw-list19",
+   "action": "Add"
   }
  ],
  "photo_checks": {
@@ -85,5 +99,6 @@
     "cert": ""
    }
   }
- }
+ },
+ "quantity": 10
 }

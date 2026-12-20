@@ -1,0 +1,49 @@
+# Bulk upload check: ✅ PASS
+
+**File:** `2026-12-20_cards-261328_raw-list19.csv`  
+**Listings:** 19  
+**Mode:** strict (project standard enforced)  
+**Errors:** 0 · **Warnings:** 0 · **Notes:** 0
+
+Ready to upload.
+
+## Field coverage
+
+| Column | Tier | Filled |
+|---|---|---|
+| Action | required | 19/19 |
+| Category ID | required | 19/19 |
+| Category name | required | 19/19 |
+| Condition ID | required | 19/19 |
+| Description | required | 19/19 |
+| Duration | required | 19/19 |
+| Format | required | 19/19 |
+| Item photo URL | required | 19/19 |
+| Location | required | 19/19 |
+| Quantity | required | 19/19 |
+| Start price | required | 19/19 |
+| Title | required | 19/19 |
+| CD:Card Condition - (ID: 40001) | conditional | 19/19 |
+| Max dispatch time | conditional | 19/19 |
+| Returns accepted option | conditional | 19/19 |
+| Shipping service 1 cost | conditional | 19/19 |
+| Shipping service 1 option | conditional | 19/19 |
+| Best Offer Enabled | standard | 19/19 |
+| C:Autographed | standard | 19/19 |
+| C:Card Number | standard | 19/19 |
+| C:Features | standard | 19/19 |
+| C:League | standard | 19/19 |
+| C:Manufacturer | standard | 19/19 |
+| C:Parallel/Variety | standard | 19/19 |
+| C:Player/Athlete | standard | 19/19 |
+| C:Season | standard | 19/19 |
+| C:Set | standard | 19/19 |
+| C:Sport | standard | 19/19 |
+| C:Team | standard | 19/19 |
+| C:Type | standard | 19/19 |
+| CDA:Certification Number - (ID: 27503) | standard | 0/19 |
+| Custom label (SKU) | standard | 19/19 |
+| C:Card Name | recommended | 19/19 |
+| Shipping service 1 priority | optional | 19/19 |
+
+**Ready to raise the bar:** these are filled on every row but aren't part of the project standard yet: `C:Card Name`. Move them to `standard` in this group's field_rules.json if we can fill them every time.

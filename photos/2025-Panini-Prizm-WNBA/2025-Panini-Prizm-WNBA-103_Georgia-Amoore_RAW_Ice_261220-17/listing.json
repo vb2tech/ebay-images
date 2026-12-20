@@ -1,7 +1,7 @@
 {
  "sku": "RAW-261220-17",
  "template": "cards-261328",
- "status": "new",
+ "status": "exported",
  "lot": "lot-2026-12-20-raw-amoore-prizm-11",
  "item": {
   "sport": "Basketball",
@@ -31,7 +31,8 @@
   "key_notes": [
    "Rookie card (RC), Ice parallel (unnumbered)",
    "Washington Mystics"
-  ]
+  ],
+  "footer": "Multi-quantity listing: identical copies of this card are available. You will receive one copy in the same near mint or better condition as the card pictured. Ships protected in a penny sleeve and top loader in a padded mailer."
  },
  "listing": {
   "title": "2025 Panini Prizm WNBA #103 Georgia Amoore RC Ice Mystics Rookie"
@@ -44,7 +45,9 @@
   "proposed": 3.99,
   "confidence": "low",
   "basis": "unnumbered Ice #103",
-  "proposed_at": "2026-12-20"
+  "proposed_at": "2026-12-20",
+  "final": 4.49,
+  "approved_at": "2026-12-20"
  },
  "needs_review": [],
  "history": [
@@ -57,6 +60,17 @@
    "date": "2026-12-20",
    "event": "price_proposed",
    "price": 3.99
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_approved",
+   "price": 4.49
+  },
+  {
+   "date": "2026-12-20",
+   "event": "exported",
+   "batch": "2026-12-20_cards-261328_raw-list19",
+   "action": "Add"
   }
  ],
  "photo_checks": {
@@ -86,5 +100,6 @@
     "cert": ""
    }
   }
- }
+ },
+ "quantity": 11
 }

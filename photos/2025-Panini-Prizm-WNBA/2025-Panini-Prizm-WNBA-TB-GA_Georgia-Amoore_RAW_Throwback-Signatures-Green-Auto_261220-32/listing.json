@@ -1,7 +1,7 @@
 {
  "sku": "RAW-261220-32",
  "template": "cards-261328",
- "status": "new",
+ "status": "exported",
  "lot": "lot-2026-12-20-raw-amoore-mixed-8",
  "item": {
   "sport": "Basketball",
@@ -45,7 +45,9 @@
   "proposed": 29.99,
   "confidence": "low",
   "basis": "Throwback Signatures Green Prizm auto RC, no serial seen",
-  "proposed_at": "2026-12-20"
+  "proposed_at": "2026-12-20",
+  "final": 30.49,
+  "approved_at": "2026-12-20"
  },
  "needs_review": [
   "auto parallel Green, no serial seen: confirm"
@@ -60,6 +62,17 @@
    "date": "2026-12-20",
    "event": "price_proposed",
    "price": 29.99
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_approved",
+   "price": 30.49
+  },
+  {
+   "date": "2026-12-20",
+   "event": "exported",
+   "batch": "2026-12-20_cards-261328_raw-list19",
+   "action": "Add"
   }
  ],
  "photo_checks": {
@@ -89,5 +102,6 @@
     "cert": ""
    }
   }
- }
+ },
+ "quantity": 1
 }
