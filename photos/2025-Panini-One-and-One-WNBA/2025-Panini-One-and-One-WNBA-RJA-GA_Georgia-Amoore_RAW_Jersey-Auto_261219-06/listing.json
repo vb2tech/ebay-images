@@ -48,9 +48,7 @@
   "basis": "no direct sales; Amoore Leaf Metal RC auto /69 asks $64.99; One and One RJA /99 of other rookies sell $20-$177",
   "proposed_at": "2026-12-20"
  },
- "needs_review": [
-  "serial: printed sideways, ask seller"
- ],
+ "needs_review": [],
  "history": [
   {
    "date": "2026-12-20",
@@ -61,6 +59,12 @@
    "date": "2026-12-20",
    "event": "price_proposed",
    "price": 69.99
+  },
+  {
+   "date": "2026-12-20",
+   "event": "serial_confirmed",
+   "serial": "09/99",
+   "source": "seller"
   }
  ],
  "photo_checks": {

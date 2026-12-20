@@ -21,7 +21,7 @@
   "holder": "Panini One and One magnetic one-touch",
   "issue": "RJJ-GA",
   "parallel": "[Base]",
-  "serial": "26/99",
+  "serial": "46/99",
   "features": [
    "Rookie",
    "Memorabilia",
@@ -31,12 +31,12 @@
   "variant_tag": "Jumbo-Jersey-Auto",
   "card_name": "Georgia Amoore Rookie Jumbo Jersey Autographs",
   "key_notes": [
-   "Rookie Jumbo Jersey Autographs, signed, serial numbered 26/99",
+   "Rookie Jumbo Jersey Autographs, signed, serial numbered 46/99",
    "Washington Mystics"
   ]
  },
  "listing": {
-  "title": "2025 Panini One and One Georgia Amoore RC Jumbo Jersey Auto 26/99 Mystics"
+  "title": "2025 Panini One and One Georgia Amoore RC Jumbo Jersey Auto 46/99 Mystics"
  },
  "photos": [
   "RAW-261219-07-1.jpg",
@@ -48,9 +48,7 @@
   "basis": "jumbo jersey auto /99; comps as #6 with jumbo premium",
   "proposed_at": "2026-12-20"
  },
- "needs_review": [
-  "serial: photo was upside down, ask seller"
- ],
+ "needs_review": [],
  "history": [
   {
    "date": "2026-12-20",
@@ -61,6 +59,19 @@
    "date": "2026-12-20",
    "event": "price_proposed",
    "price": 79.99
+  },
+  {
+   "date": "2026-12-20",
+   "event": "serial_corrected",
+   "from": "26/99",
+   "to": "46/99",
+   "source": "seller"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "serial_confirmed",
+   "serial": "46/99",
+   "source": "seller"
   }
  ],
  "photo_checks": {

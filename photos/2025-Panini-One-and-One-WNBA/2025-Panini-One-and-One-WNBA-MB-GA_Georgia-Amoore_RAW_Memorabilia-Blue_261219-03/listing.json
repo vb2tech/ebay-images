@@ -49,9 +49,7 @@
   "basis": "no direct sales; One and One RC jersey cards /49 list $30-$85",
   "proposed_at": "2026-12-20"
  },
- "needs_review": [
-  "serial: photo blurry, ask seller"
- ],
+ "needs_review": [],
  "history": [
   {
    "date": "2026-12-20",
@@ -62,6 +60,12 @@
    "date": "2026-12-20",
    "event": "price_proposed",
    "price": 39.99
+  },
+  {
+   "date": "2026-12-20",
+   "event": "serial_confirmed",
+   "serial": "02/49",
+   "source": "seller"
   }
  ],
  "photo_checks": {
