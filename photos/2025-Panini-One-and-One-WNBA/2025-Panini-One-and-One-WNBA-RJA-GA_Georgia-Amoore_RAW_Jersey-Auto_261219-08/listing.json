@@ -1,7 +1,7 @@
 {
  "sku": "RAW-261219-08",
  "template": "cards-261328",
- "status": "new",
+ "status": "exported",
  "lot": "lot-2026-12-19-raw-amoore-12",
  "item": {
   "sport": "Basketball",
@@ -46,7 +46,9 @@
   "proposed": 69.99,
   "confidence": "low",
   "basis": "as #6",
-  "proposed_at": "2026-12-20"
+  "proposed_at": "2026-12-20",
+  "final": 141.99,
+  "approved_at": "2026-12-20"
  },
  "needs_review": [],
  "history": [
@@ -59,6 +61,17 @@
    "date": "2026-12-20",
    "event": "price_proposed",
    "price": 69.99
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_approved",
+   "price": 141.99
+  },
+  {
+   "date": "2026-12-20",
+   "event": "exported",
+   "batch": "2026-12-19_cards-261328_raw12",
+   "action": "Add"
   }
  ],
  "photo_checks": {

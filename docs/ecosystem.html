@@ -107,12 +107,12 @@ footer{font-size:13px;color:var(--mute)}
   <div class="eyebrow">Ebay Listing creation · project map</div>
   <h1>eBay Listing Ecosystem</h1>
   <p class="lede">Photos of graded comics and sports cards go in; a validated eBay bulk upload file comes out. This page lists every skill, what each new chat can reach, where item data lives, and what's still open. It's updated whenever the pipeline changes.</p>
-  <div class="meta"><span>Version <span class="mono">0.24</span></span><span>Updated <span class="mono">2026-12-19</span></span><span>Repo <span class="mono">vb2tech/ebay-images</span></span></div>
+  <div class="meta"><span>Version <span class="mono">0.25</span></span><span>Updated <span class="mono">2026-12-19</span></span><span>Repo <span class="mono">vb2tech/ebay-images</span></span></div>
 </header>
 
 <div class="stats" aria-label="Current numbers">
   <div class="stat"><b>5</b><span>skills in the pipeline</span></div>
-  <div class="stat"><b>233</b><span>items in the repo (102 comics, 131 cards)</span></div>
+  <div class="stat"><b>245</b><span>items in the repo (102 comics, 143 cards)</span></div>
   <div class="stat"><b>232</b><span>on eBay (101 comic drafts, 131 cards live)</span></div>
   <div class="stat"><b>2</b><span>listing groups (comics, cards)</span></div>
 </div>
@@ -207,7 +207,7 @@ footer{font-size:13px;color:var(--mute)}
     <div class="track">
       <div class="state"><b>new</b><span class="count">0</span><span>in repo, no approved price</span></div><span class="sep">→</span>
       <div class="state"><b>priced</b><span class="count">0</span><span>price approved</span></div><span class="sep">→</span>
-      <div class="state"><b>exported</b><span class="count">0</span><span>in an upload file</span></div><span class="sep">→</span>
+      <div class="state"><b>exported</b><span class="count">12</span><span>in an upload file</span></div><span class="sep">→</span>
       <div class="state cur"><b>uploaded</b><span class="count">232</span><span>confirmed on eBay</span></div>
       <div class="state"><b>hold · sold</b><span class="count">1</span><span>set aside or gone</span></div>
     </div>
@@ -236,7 +236,7 @@ footer{font-size:13px;color:var(--mute)}
       <li><span class="chip warn">You</span><div>Save the <b>Create bulk upload</b> skill card.</div></li>
       <li><span class="chip idle">Claude</span><div>Teach the validator eBay's drafts CSV layout (it currently applies live-listing rules to it).</div></li>
       <li><span class="chip warn">You</span><div>Finish and publish the 101 comic drafts in Seller Hub → Listings → Drafts (location Hartford, CT and shipping weren't in the drafts file). Delete any older drafts of the 18 re-uploaded books, which show the wrong photos.</div></li>
-      <li><span class="chip warn">You</span><div>Send costs (and confirm serials #3, #5, #6, #7) for the 12 raw Georgia Amoore cards so they can be priced and exported.</div></li>
+      <li><span class="chip warn">You</span><div>Upload batch <code>2026-12-19_cards-261328_raw12</code> (12 raw Georgia Amoore rookies, $960.88; live on upload) and send eBay's results file.</div></li>
       <li><span class="chip warn">You</span><div>Send the <b>cert number</b> for Avengers #221 (CGC 4.0) so it can join the next batch.</div></li>
       <li><span class="chip ok">Answered</span><div>Item location is always <b>Hartford, CT</b> (set in <code>listing_defaults.json</code>).</div></li>
       <li><span class="chip ok">Answered</span><div>eBay does <b>not</b> accept <code>Draft</code> in this category template (BAF.Error.5).</div></li>
@@ -263,6 +263,7 @@ footer{font-size:13px;color:var(--mute)}
 <section class="slab" aria-labelledby="log-h">
   <div class="band"><h2 id="log-h">Changelog</h2><span class="tag">newest first</span></div>
   <div class="body log">
+    <div><time>2026-12-19</time><span>First <b>raw-card batch</b>: the seller confirmed serials (#7 is 46/99), sent costs and approved prices (higher of cost + 60% and the market proposal). Exported as <code>2026-12-19_cards-261328_raw12</code> (Add, goes live; 4000-Ungraded, Near mint or better): strict PASS, 0 errors, 0 warnings, 24 photos verified. The photo check now accepts seller-confirmed identical printed backs (<code>identical_back_ok</code>).</span></div>
     <div><time>2026-12-19</time><span>The seller uploaded the 7-card retry batch <code>2026-12-19_cards-261328_7retry</code> (Nykesha Sales titles now say "Connecticut Sun"): marked <b>uploaded</b>. All 131 graded cards are on eBay (232 items).</span></div>
     <div><time>2026-12-19</time><span><b>Raw (ungraded) cards</b> now use the same pipeline: grader <code>RAW</code>, SKU <code>RAW-&lt;yymmdd&gt;-&lt;nn&gt;</code>, condition <code>4000-Ungraded</code> with a Card Condition (default Near mint or better), serial number in place of a cert for the photo check. First lot: 12 raw Georgia Amoore rookies (2025 One and One, 2025 Impeccable) ingested, photos trimmed, prices proposed; waiting for costs.</span></div>
     <div><time>2026-12-19</time><span>eBay results for the 42-card batch: <b>35 live</b> (item numbers saved), <b>7 failed</b> with error 240 "listing multiple cards". All 7 were Nykesha Sales titles ending "CT Sun": eBay reads "CT" as a card count. Retitled with "Connecticut Sun" and rebuilt as batch <code>2026-12-19_cards-261328_7retry</code>: strict PASS, 0 warnings. The validator now fails count words (ct, lot, cards, set of, bundle, 2x) in card titles, and the list-graded-cards skill records the rule.</span></div>

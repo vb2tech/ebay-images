@@ -1,7 +1,7 @@
 {
  "sku": "RAW-261219-12",
  "template": "cards-261328",
- "status": "new",
+ "status": "exported",
  "lot": "lot-2026-12-19-raw-amoore-12",
  "item": {
   "sport": "Basketball",
@@ -45,7 +45,9 @@
   "proposed": 49.99,
   "confidence": "low",
   "basis": "Impeccable base RCs /75 of 2025 rookies list $12.99-$60",
-  "proposed_at": "2026-12-20"
+  "proposed_at": "2026-12-20",
+  "final": 49.99,
+  "approved_at": "2026-12-20"
  },
  "needs_review": [],
  "history": [
@@ -64,6 +66,17 @@
    "event": "identical_back_ok",
    "with": "RAW-261219-11",
    "note": "seller confirmed 2026-12-19: the two Impeccable #98 backs are the same printed design; front serials 18/40 and 35/75 tell the cards apart"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_approved",
+   "price": 49.99
+  },
+  {
+   "date": "2026-12-20",
+   "event": "exported",
+   "batch": "2026-12-19_cards-261328_raw12",
+   "action": "Add"
   }
  ],
  "photo_checks": {
