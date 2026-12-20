@@ -1,0 +1,95 @@
+{
+ "sku": "RAW-261220-28",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-20-raw-amoore-mixed-8",
+ "item": {
+  "sport": "Basketball",
+  "player": "Georgia Amoore",
+  "league": "WNBA",
+  "team": [
+   "Washington Mystics"
+  ],
+  "manufacturer": "Panini",
+  "season": "2025",
+  "year": "2025",
+  "grader": "RAW",
+  "grade": "RAW",
+  "card_condition": "Near mint or better",
+  "autographed": false,
+  "card_name": "Georgia Amoore",
+  "series": "2025 Donruss WNBA",
+  "set": "2025 Donruss WNBA",
+  "issue": "17",
+  "insert": "Net Marvels",
+  "parallel": "Purple Laser",
+  "serial": "47/49",
+  "features": [
+   "Rookie",
+   "Insert",
+   "Parallel/Variety",
+   "Serial Numbered"
+  ],
+  "variant_tag": "Net-Marvels-Purple-Laser",
+  "key_notes": [
+   "Rookie card (RC), Net Marvels insert, Purple Laser parallel serial numbered 47/49",
+   "Washington Mystics"
+  ]
+ },
+ "listing": {
+  "title": "2025 Donruss WNBA Net Marvels #17 Georgia Amoore RC Purple Laser 47/49 Mystics"
+ },
+ "photos": [
+  "RAW-261220-28-1.jpg",
+  "RAW-261220-28-2.jpg"
+ ],
+ "pricing": {
+  "proposed": 9.99,
+  "confidence": "low",
+  "basis": "Net Marvels #17 Purple Laser /49",
+  "proposed_at": "2026-12-20"
+ },
+ "needs_review": [
+  "parallel name Purple Laser /49: confirm"
+ ],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-20-raw-amoore-mixed-8"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 9.99
+  }
+ ],
+ "photo_checks": {
+  "RAW-261220-28-1.jpg": {
+   "fp": "0039c18ae8c4e089d193eb32c9c3f5cdf4b4ace0e5646158c3ccf2b164b9a7fb",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2025 Donruss WNBA Georgia Amoore Net Marvels Purple Laser",
+    "issue": "17",
+    "grade": "RAW",
+    "cert": "47/49"
+   }
+  },
+  "RAW-261220-28-2.jpg": {
+   "fp": "d02ad02aca00caa8c698c268e550bf86ad8cb4ec95589358af78aed0e03cafe9",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Donruss WNBA Georgia Amoore Net Marvels Purple Laser",
+    "issue": "17",
+    "grade": "RAW",
+    "cert": ""
+   }
+  }
+ }
+}

@@ -17,7 +17,7 @@ photos/<Series>/<Series>-<issue>_<Grader>-<grade>[_<Variant>]_<cert>/<SKU>-<n>.j
 This repo also holds the tools that turn these photos into eBay bulk uploads: see [CLAUDE.md](CLAUDE.md).
 Each book folder gets a `listing.json` (item details, price, upload status). Field requirements per eBay template: [docs/templates/](docs/templates/).
 
-## Books (269)
+## Books (277)
 
 | Series | Issue | Grade | Cert | Status | Folder |
 |---|---|---|---|---|---|
@@ -152,6 +152,7 @@ Each book folder gets a `listing.json` (item details, price, upload status). Fie
 | 2024-25 Panini Instant NIL | 71 | SGC 10 | 7494653 | uploaded | [2024-25-Panini-Instant-NIL-71_Azzi-Fudd_SGC-10_White-Tiger_7494653](photos/2024-25-Panini-Instant-NIL/2024-25-Panini-Instant-NIL-71_Azzi-Fudd_SGC-10_White-Tiger_7494653/) |
 | 2024-25 Panini UConn | 5 | PSA 9 | 119864211 | uploaded | [2024-25-Panini-UConn-5_Allie-Ziebell_PSA-9_Contenders-Gold_119864211](photos/2024-25-Panini-UConn/2024-25-Panini-UConn-5_Allie-Ziebell_PSA-9_Contenders-Gold_119864211/) |
 | 2025 Donruss WNBA | 17 | PSA 9 | 143462585 | uploaded | [2025-Donruss-WNBA-17_Georgia-Amoore_PSA-9_Net-Marvels_143462585](photos/2025-Donruss-WNBA/2025-Donruss-WNBA-17_Georgia-Amoore_PSA-9_Net-Marvels_143462585/) |
+| 2025 Donruss WNBA | 17 | RAW RAW | (unreadable) | new | [2025-Donruss-WNBA-17_Georgia-Amoore_RAW_Net-Marvels-Purple-Laser_261220-28](photos/2025-Donruss-WNBA/2025-Donruss-WNBA-17_Georgia-Amoore_RAW_Net-Marvels-Purple-Laser_261220-28/) |
 | 2025 Donruss WNBA | 17 | RAW RAW | (unreadable) | new | [2025-Donruss-WNBA-17_Georgia-Amoore_RAW_Net-Marvels_261220-24](photos/2025-Donruss-WNBA/2025-Donruss-WNBA-17_Georgia-Amoore_RAW_Net-Marvels_261220-24/) |
 | 2025 Panini Impeccable WNBA | 98 | RAW RAW | (unreadable) | exported | [2025-Panini-Impeccable-WNBA-98_Georgia-Amoore_RAW_261219-12](photos/2025-Panini-Impeccable-WNBA/2025-Panini-Impeccable-WNBA-98_Georgia-Amoore_RAW_261219-12/) |
 | 2025 Panini Impeccable WNBA | 98 | RAW RAW | (unreadable) | exported | [2025-Panini-Impeccable-WNBA-98_Georgia-Amoore_RAW_Silver_261219-11](photos/2025-Panini-Impeccable-WNBA/2025-Panini-Impeccable-WNBA-98_Georgia-Amoore_RAW_Silver_261219-11/) |
@@ -169,6 +170,7 @@ Each book folder gets a `listing.json` (item details, price, upload status). Fie
 | 2025 Panini Prizm WNBA | 103 | RAW RAW | (unreadable) | exported | [2025-Panini-Prizm-WNBA-103_Georgia-Amoore_RAW_Blue-Pulsar_261220-01](photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-103_Georgia-Amoore_RAW_Blue-Pulsar_261220-01/) |
 | 2025 Panini Prizm WNBA | 103 | RAW RAW | (unreadable) | exported | [2025-Panini-Prizm-WNBA-103_Georgia-Amoore_RAW_Blue-Pulsar_261220-02](photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-103_Georgia-Amoore_RAW_Blue-Pulsar_261220-02/) |
 | 2025 Panini Prizm WNBA | 103 | RAW RAW | (unreadable) | new | [2025-Panini-Prizm-WNBA-103_Georgia-Amoore_RAW_Blue-Velocity_261220-14](photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-103_Georgia-Amoore_RAW_Blue-Velocity_261220-14/) |
+| 2025 Panini Prizm WNBA | 103 | RAW RAW | (unreadable) | new | [2025-Panini-Prizm-WNBA-103_Georgia-Amoore_RAW_Checkerboard_261220-30](photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-103_Georgia-Amoore_RAW_Checkerboard_261220-30/) |
 | 2025 Panini Prizm WNBA | 103 | RAW RAW | (unreadable) | new | [2025-Panini-Prizm-WNBA-103_Georgia-Amoore_RAW_Green_261220-15](photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-103_Georgia-Amoore_RAW_Green_261220-15/) |
 | 2025 Panini Prizm WNBA | 103 | RAW RAW | (unreadable) | new | [2025-Panini-Prizm-WNBA-103_Georgia-Amoore_RAW_Ice_261220-17](photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-103_Georgia-Amoore_RAW_Ice_261220-17/) |
 | 2025 Panini Prizm WNBA | 103 | RAW RAW | (unreadable) | exported | [2025-Panini-Prizm-WNBA-103_Georgia-Amoore_RAW_Red-Pandora_261220-08](photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-103_Georgia-Amoore_RAW_Red-Pandora_261220-08/) |
@@ -176,9 +178,12 @@ Each book folder gets a `listing.json` (item details, price, upload status). Fie
 | 2025 Panini Prizm WNBA | 103 | RAW RAW | (unreadable) | exported | [2025-Panini-Prizm-WNBA-103_Georgia-Amoore_RAW_Red-Pandora_261220-12](photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-103_Georgia-Amoore_RAW_Red-Pandora_261220-12/) |
 | 2025 Panini Prizm WNBA | 103 | RAW RAW | (unreadable) | exported | [2025-Panini-Prizm-WNBA-103_Georgia-Amoore_RAW_Red-Pulsar_261220-03](photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-103_Georgia-Amoore_RAW_Red-Pulsar_261220-03/) |
 | 2025 Panini Prizm WNBA | 103 | RAW RAW | (unreadable) | exported | [2025-Panini-Prizm-WNBA-103_Georgia-Amoore_RAW_Red-Pulsar_261220-10](photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-103_Georgia-Amoore_RAW_Red-Pulsar_261220-10/) |
+| 2025 Panini Prizm WNBA | 103 | RAW RAW | (unreadable) | new | [2025-Panini-Prizm-WNBA-103_Georgia-Amoore_RAW_Silver_261220-25](photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-103_Georgia-Amoore_RAW_Silver_261220-25/) |
 | 2025 Panini Prizm WNBA | 103 | RAW RAW | (unreadable) | new | [2025-Panini-Prizm-WNBA-103_Georgia-Amoore_RAW_WNBA-Logo-Prizm_261220-13](photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-103_Georgia-Amoore_RAW_WNBA-Logo-Prizm_261220-13/) |
+| 2025 Panini Prizm WNBA | 14 | RAW RAW | (unreadable) | new | [2025-Panini-Prizm-WNBA-14_Georgia-Amoore_RAW_Fractal_261220-27](photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-14_Georgia-Amoore_RAW_Fractal_261220-27/) |
 | 2025 Panini Prizm WNBA | 140 | RAW RAW | (unreadable) | new | [2025-Panini-Prizm-WNBA-140_Georgia-Amoore_RAW_Base-Variation_261220-19](photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-140_Georgia-Amoore_RAW_Base-Variation_261220-19/) |
 | 2025 Panini Prizm WNBA | 140 | RAW RAW | (unreadable) | new | [2025-Panini-Prizm-WNBA-140_Georgia-Amoore_RAW_Blue-Velocity-Variation_261220-18](photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-140_Georgia-Amoore_RAW_Blue-Velocity-Variation_261220-18/) |
+| 2025 Panini Prizm WNBA | 140 | RAW RAW | (unreadable) | new | [2025-Panini-Prizm-WNBA-140_Georgia-Amoore_RAW_Checkerboard-Variation-2_261220-29](photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-140_Georgia-Amoore_RAW_Checkerboard-Variation-2_261220-29/) |
 | 2025 Panini Prizm WNBA | 140 | RAW RAW | (unreadable) | new | [2025-Panini-Prizm-WNBA-140_Georgia-Amoore_RAW_Checkerboard-Variation_261220-23](photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-140_Georgia-Amoore_RAW_Checkerboard-Variation_261220-23/) |
 | 2025 Panini Prizm WNBA | 140 | RAW RAW | (unreadable) | new | [2025-Panini-Prizm-WNBA-140_Georgia-Amoore_RAW_Green-Variation_261220-21](photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-140_Georgia-Amoore_RAW_Green-Variation_261220-21/) |
 | 2025 Panini Prizm WNBA | 140 | RAW RAW | (unreadable) | new | [2025-Panini-Prizm-WNBA-140_Georgia-Amoore_RAW_Ice-Variation_261220-20](photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-140_Georgia-Amoore_RAW_Ice-Variation_261220-20/) |
@@ -188,6 +193,9 @@ Each book folder gets a `listing.json` (item details, price, upload status). Fie
 | 2025 Panini Prizm WNBA | 140 | RAW RAW | (unreadable) | exported | [2025-Panini-Prizm-WNBA-140_Georgia-Amoore_RAW_Red-Pandora-Variation_261220-11](photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-140_Georgia-Amoore_RAW_Red-Pandora-Variation_261220-11/) |
 | 2025 Panini Prizm WNBA | 140 | RAW RAW | (unreadable) | exported | [2025-Panini-Prizm-WNBA-140_Georgia-Amoore_RAW_Red-Pulsar-Variation_261220-04](photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-140_Georgia-Amoore_RAW_Red-Pulsar-Variation_261220-04/) |
 | 2025 Panini Prizm WNBA | 140 | RAW RAW | (unreadable) | new | [2025-Panini-Prizm-WNBA-140_Georgia-Amoore_RAW_WNBA-Logo-Prizm-Variation_261220-22](photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-140_Georgia-Amoore_RAW_WNBA-Logo-Prizm-Variation_261220-22/) |
+| 2025 Panini Prizm WNBA | 3 | RAW RAW | (unreadable) | new | [2025-Panini-Prizm-WNBA-3_Georgia-Amoore_RAW_Groovy_261220-26](photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-3_Georgia-Amoore_RAW_Groovy_261220-26/) |
+| 2025 Panini Prizm WNBA | 8 | RAW RAW | (unreadable) | new | [2025-Panini-Prizm-WNBA-8_Georgia-Amoore_RAW_Abstract_261220-31](photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-8_Georgia-Amoore_RAW_Abstract_261220-31/) |
+| 2025 Panini Prizm WNBA | TB-GA | RAW RAW | (unreadable) | new | [2025-Panini-Prizm-WNBA-TB-GA_Georgia-Amoore_RAW_Throwback-Signatures-Green-Auto_261220-32](photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-TB-GA_Georgia-Amoore_RAW_Throwback-Signatures-Green-Auto_261220-32/) |
 | Action Comics | 684 | CGC 8.5 | 4402566012 | uploaded | [Action-Comics-684_CGC-8.5_4402566012](photos/Action-Comics/Action-Comics-684_CGC-8.5_4402566012/) |
 | Alpha Flight | 11 | CGC 8.5 | 4395366015 | uploaded | [Alpha-Flight-11_CGC-8.5_4395366015](photos/Alpha-Flight/Alpha-Flight-11_CGC-8.5_4395366015/) |
 | Avengers | 221 | CGC 4.0 | (unreadable) | hold | [Avengers-221_CGC-4.0_Newsstand_AVENGERS221-4.0](photos/Avengers/Avengers-221_CGC-4.0_Newsstand_AVENGERS221-4.0/) |

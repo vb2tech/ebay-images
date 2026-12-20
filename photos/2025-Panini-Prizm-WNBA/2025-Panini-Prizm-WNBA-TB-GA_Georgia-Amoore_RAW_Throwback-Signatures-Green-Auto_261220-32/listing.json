@@ -1,0 +1,93 @@
+{
+ "sku": "RAW-261220-32",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-20-raw-amoore-mixed-8",
+ "item": {
+  "sport": "Basketball",
+  "player": "Georgia Amoore",
+  "league": "WNBA",
+  "team": [
+   "Washington Mystics"
+  ],
+  "manufacturer": "Panini",
+  "season": "2025",
+  "year": "2025",
+  "grader": "RAW",
+  "grade": "RAW",
+  "card_condition": "Near mint or better",
+  "autographed": true,
+  "card_name": "Georgia Amoore",
+  "series": "2025 Panini Prizm WNBA",
+  "set": "2025 Panini Prizm WNBA",
+  "issue": "TB-GA",
+  "insert": "Throwback Signatures",
+  "parallel": "Green",
+  "features": [
+   "Rookie",
+   "Autograph",
+   "Parallel/Variety"
+  ],
+  "variant_tag": "Throwback-Signatures-Green-Auto",
+  "key_notes": [
+   "Rookie card (RC), on-card autograph guaranteed by Panini, Throwback Signatures Green Prizm (no serial number)",
+   "Washington Mystics"
+  ]
+ },
+ "listing": {
+  "title": "2025 Panini Prizm WNBA Throwback Signatures Georgia Amoore RC Auto Green Prizm"
+ },
+ "photos": [
+  "RAW-261220-32-1.jpg",
+  "RAW-261220-32-2.jpg"
+ ],
+ "pricing": {
+  "proposed": 29.99,
+  "confidence": "low",
+  "basis": "Throwback Signatures Green Prizm auto RC, no serial seen",
+  "proposed_at": "2026-12-20"
+ },
+ "needs_review": [
+  "auto parallel Green, no serial seen: confirm"
+ ],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-20-raw-amoore-mixed-8"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 29.99
+  }
+ ],
+ "photo_checks": {
+  "RAW-261220-32-1.jpg": {
+   "fp": "0801e55cc51aa09aa1bab260b2d2b0d2b193f332f272f1f2f9d2f5b4f4ec49fe",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Panini Prizm WNBA Georgia Amoore Throwback Signatures Green",
+    "issue": "TB-GA",
+    "grade": "RAW",
+    "cert": ""
+   }
+  },
+  "RAW-261220-32-2.jpg": {
+   "fp": "0019c42490bc90dc935c915cdb4cca4cc99cdb74da6cc9ccc9c4ccdcc338dded",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Panini Prizm WNBA Georgia Amoore Throwback Signatures Green",
+    "issue": "TB-GA",
+    "grade": "RAW",
+    "cert": ""
+   }
+  }
+ }
+}

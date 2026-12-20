@@ -1,0 +1,89 @@
+{
+ "sku": "RAW-261220-27",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-20-raw-amoore-mixed-8",
+ "item": {
+  "sport": "Basketball",
+  "player": "Georgia Amoore",
+  "league": "WNBA",
+  "team": [
+   "Washington Mystics"
+  ],
+  "manufacturer": "Panini",
+  "season": "2025",
+  "year": "2025",
+  "grader": "RAW",
+  "grade": "RAW",
+  "card_condition": "Near mint or better",
+  "autographed": false,
+  "card_name": "Georgia Amoore",
+  "series": "2025 Panini Prizm WNBA",
+  "set": "2025 Panini Prizm WNBA",
+  "issue": "14",
+  "insert": "Fractal",
+  "features": [
+   "Rookie",
+   "Insert"
+  ],
+  "variant_tag": "Fractal",
+  "key_notes": [
+   "Rookie card (RC), Fractal insert",
+   "Washington Mystics"
+  ]
+ },
+ "listing": {
+  "title": "2025 Panini Prizm WNBA Fractal #14 Georgia Amoore RC Insert Mystics Rookie"
+ },
+ "photos": [
+  "RAW-261220-27-1.jpg",
+  "RAW-261220-27-2.jpg"
+ ],
+ "pricing": {
+  "proposed": 2.99,
+  "confidence": "low",
+  "basis": "Fractal #14 RC insert base",
+  "proposed_at": "2026-12-20"
+ },
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-20-raw-amoore-mixed-8"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 2.99
+  }
+ ],
+ "photo_checks": {
+  "RAW-261220-27-1.jpg": {
+   "fp": "804b811890d0c2f2d274e12ce334e93ce92cfb24ef2ce62ce72cc2bccc3ce39c",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Panini Prizm WNBA Georgia Amoore Fractal",
+    "issue": "14",
+    "grade": "RAW",
+    "cert": ""
+   }
+  },
+  "RAW-261220-27-2.jpg": {
+   "fp": "00cbdf1a983cf0c8db13e373eb2fff706f797b71f77af772773262cc702c6fbd",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Panini Prizm WNBA Georgia Amoore Fractal",
+    "issue": "14",
+    "grade": "RAW",
+    "cert": ""
+   }
+  }
+ }
+}

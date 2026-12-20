@@ -1,0 +1,90 @@
+{
+ "sku": "RAW-261220-30",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-20-raw-amoore-mixed-8",
+ "item": {
+  "sport": "Basketball",
+  "player": "Georgia Amoore",
+  "league": "WNBA",
+  "team": [
+   "Washington Mystics"
+  ],
+  "manufacturer": "Panini",
+  "season": "2025",
+  "year": "2025",
+  "grader": "RAW",
+  "grade": "RAW",
+  "card_condition": "Near mint or better",
+  "autographed": false,
+  "card_name": "Georgia Amoore",
+  "series": "2025 Panini Prizm WNBA",
+  "set": "2025 Panini Prizm WNBA",
+  "issue": "103",
+  "parallel": "Checkerboard",
+  "features": [
+   "Rookie",
+   "Base Set",
+   "Parallel/Variety"
+  ],
+  "variant_tag": "Checkerboard",
+  "key_notes": [
+   "Rookie card (RC), Checkerboard parallel (unnumbered)",
+   "Washington Mystics"
+  ]
+ },
+ "listing": {
+  "title": "2025 Panini Prizm WNBA #103 Georgia Amoore RC Checkerboard Mystics Rookie"
+ },
+ "photos": [
+  "RAW-261220-30-1.jpg",
+  "RAW-261220-30-2.jpg"
+ ],
+ "pricing": {
+  "proposed": 3.99,
+  "confidence": "low",
+  "basis": "unnumbered Checkerboard #103",
+  "proposed_at": "2026-12-20"
+ },
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-20-raw-amoore-mixed-8"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 3.99
+  }
+ ],
+ "photo_checks": {
+  "RAW-261220-30-1.jpg": {
+   "fp": "01b3fe38c21aedb27360e96cd166e966f064e37cd9b4d9fcd578487c60d26587",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Panini Prizm WNBA Georgia Amoore Checkerboard",
+    "issue": "103",
+    "grade": "RAW",
+    "cert": ""
+   }
+  },
+  "RAW-261220-30-2.jpg": {
+   "fp": "0023e09cd0fcd00cc196e208d35cd3e4df24f0ccf344d9d4d8c0cc98d3c4db8f",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Panini Prizm WNBA Georgia Amoore Checkerboard",
+    "issue": "103",
+    "grade": "RAW",
+    "cert": ""
+   }
+  }
+ }
+}

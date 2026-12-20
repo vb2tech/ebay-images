@@ -1,0 +1,90 @@
+{
+ "sku": "RAW-261220-31",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-20-raw-amoore-mixed-8",
+ "item": {
+  "sport": "Basketball",
+  "player": "Georgia Amoore",
+  "league": "WNBA",
+  "team": [
+   "Washington Mystics"
+  ],
+  "manufacturer": "Panini",
+  "season": "2025",
+  "year": "2025",
+  "grader": "RAW",
+  "grade": "RAW",
+  "card_condition": "Near mint or better",
+  "autographed": false,
+  "card_name": "Georgia Amoore",
+  "series": "2025 Panini Prizm WNBA",
+  "set": "2025 Panini Prizm WNBA",
+  "issue": "8",
+  "insert": "Abstract",
+  "features": [
+   "Rookie",
+   "Insert",
+   "Short Print"
+  ],
+  "variant_tag": "Abstract",
+  "key_notes": [
+   "Rookie card (RC), Abstract insert (retail-exclusive SSP)",
+   "Washington Mystics"
+  ]
+ },
+ "listing": {
+  "title": "2025 Panini Prizm WNBA Abstract #8 Georgia Amoore RC SSP Insert Mystics"
+ },
+ "photos": [
+  "RAW-261220-31-1.jpg",
+  "RAW-261220-31-2.jpg"
+ ],
+ "pricing": {
+  "proposed": 9.99,
+  "confidence": "low",
+  "basis": "Abstract #8 retail SSP insert",
+  "proposed_at": "2026-12-20"
+ },
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-20-raw-amoore-mixed-8"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 9.99
+  }
+ ],
+ "photo_checks": {
+  "RAW-261220-31-1.jpg": {
+   "fp": "0838ac51cc19f4dcd8d868d4e49cf21cc972c9c4cdccf564d94cad2ce4acc5ed",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Panini Prizm WNBA Georgia Amoore Abstract",
+    "issue": "8",
+    "grade": "RAW",
+    "cert": ""
+   }
+  },
+  "RAW-261220-31-2.jpg": {
+   "fp": "4a134f080e0ab2fcc644ca1cc278e90af5a8bcca9b56a732d3e2e9b6e174e2f4",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Panini Prizm WNBA Georgia Amoore Abstract",
+    "issue": "8",
+    "grade": "RAW",
+    "cert": ""
+   }
+  }
+ }
+}

@@ -1,0 +1,89 @@
+{
+ "sku": "RAW-261220-26",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-20-raw-amoore-mixed-8",
+ "item": {
+  "sport": "Basketball",
+  "player": "Georgia Amoore",
+  "league": "WNBA",
+  "team": [
+   "Washington Mystics"
+  ],
+  "manufacturer": "Panini",
+  "season": "2025",
+  "year": "2025",
+  "grader": "RAW",
+  "grade": "RAW",
+  "card_condition": "Near mint or better",
+  "autographed": false,
+  "card_name": "Georgia Amoore",
+  "series": "2025 Panini Prizm WNBA",
+  "set": "2025 Panini Prizm WNBA",
+  "issue": "3",
+  "insert": "Groovy",
+  "features": [
+   "Rookie",
+   "Insert"
+  ],
+  "variant_tag": "Groovy",
+  "key_notes": [
+   "Rookie card (RC), Groovy insert",
+   "Washington Mystics"
+  ]
+ },
+ "listing": {
+  "title": "2025 Panini Prizm WNBA Groovy #3 Georgia Amoore RC Insert Mystics Rookie"
+ },
+ "photos": [
+  "RAW-261220-26-1.jpg",
+  "RAW-261220-26-2.jpg"
+ ],
+ "pricing": {
+  "proposed": 2.99,
+  "confidence": "low",
+  "basis": "Groovy #3 RC insert base",
+  "proposed_at": "2026-12-20"
+ },
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-20-raw-amoore-mixed-8"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "price_proposed",
+   "price": 2.99
+  }
+ ],
+ "photo_checks": {
+  "RAW-261220-26-1.jpg": {
+   "fp": "0139c00ef062986694b69134997499d4c9d4d954d974d554ddc4d374d7347df9",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Panini Prizm WNBA Georgia Amoore Groovy",
+    "issue": "3",
+    "grade": "RAW",
+    "cert": ""
+   }
+  },
+  "RAW-261220-26-2.jpg": {
+   "fp": "c004a07a90f2d268c5bca4928c4ebdd4bd549d549d54ccd4d494cc9ccc9cd7fd",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Panini Prizm WNBA Georgia Amoore Groovy",
+    "issue": "3",
+    "grade": "RAW",
+    "cert": ""
+   }
+  }
+ }
+}
