@@ -1,0 +1,78 @@
+{
+ "sku": "PSA-69071715",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-19-wnba-10b",
+ "item": {
+  "sport": "Basketball",
+  "autographed": true,
+  "parallel": "[Base]",
+  "features": [
+   "Autographed",
+   "Insert"
+  ],
+  "player": "Skylar Diggins",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "team": [
+   "Notre Dame Fighting Irish"
+  ],
+  "manufacturer": "Upper Deck",
+  "series": "2013-14 Fleer Retro",
+  "set": "2013-14 Fleer Retro Basketball",
+  "season": "2013-14",
+  "year": "2014",
+  "issue": "ARS-2",
+  "grader": "PSA",
+  "grade": "9",
+  "cert": "69071715",
+  "variant_tag": "All-Rookie-Auto",
+  "key_notes": [
+   "Ultra All Rookie Series autograph, certified by Upper Deck (card back)",
+   "Notre Dame Fighting Irish"
+  ]
+ },
+ "listing": {
+  "title": "2013-14 Fleer Retro Ultra All Rookie Series Auto #ARS-2 Skylar Diggins PSA 9"
+ },
+ "photos": [
+  "PSA-69071715-1.jpg",
+  "PSA-69071715-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-19-wnba-10b"
+  }
+ ],
+ "photo_checks": {
+  "PSA-69071715-1.jpg": {
+   "fp": "0073c673e943edc3e4e3e263f373f31bcb13db33d2d353b34df375a36ee32ffb",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2013-14 Fleer Retro",
+    "issue": "ARS-2",
+    "grade": "9",
+    "cert": "69071715"
+   }
+  },
+  "PSA-69071715-2.jpg": {
+   "fp": "e100f800c048de09e8f0d9a0d908fb88cc48ea48cb48dcc8dc00f004e000d000",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2013-14 Fleer Retro",
+    "issue": "ARS-2",
+    "grade": "9",
+    "cert": "69071715"
+   }
+  }
+ }
+}

@@ -1,0 +1,78 @@
+{
+ "sku": "BGS-00018625196",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-19-wnba-10b",
+ "item": {
+  "sport": "Basketball",
+  "autographed": true,
+  "parallel": "[Base]",
+  "features": [
+   "Autographed",
+   "Base Set"
+  ],
+  "player": "Gabby Williams",
+  "league": "WNBA",
+  "team": [
+   "Chicago Sky"
+  ],
+  "manufacturer": "Panini",
+  "series": "2019 Donruss WNBA",
+  "set": "2019 Panini Donruss WNBA",
+  "season": "2019",
+  "year": "2019",
+  "issue": "40",
+  "grader": "BGS",
+  "grade": "Authentic",
+  "cert": "00018625196",
+  "variant_tag": "BAS-Auto-10",
+  "key_notes": [
+   "Beckett Authentic slab: autograph authenticated and graded 10 by Beckett (BAS); the card itself is not graded",
+   "Hand-signed in blue ink; UConn alum, Chicago Sky"
+  ]
+ },
+ "listing": {
+  "title": "2019 Donruss WNBA #40 Gabby Williams Auto Beckett BAS Authentic 10 Chicago Sky"
+ },
+ "photos": [
+  "BGS-00018625196-1.jpg",
+  "BGS-00018625196-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-19-wnba-10b"
+  }
+ ],
+ "photo_checks": {
+  "BGS-00018625196-1.jpg": {
+   "fp": "603b4259613979317a117a5178d978d97a69f939fb69f9d9f7f9f5f9d799cefd",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2019 Donruss WNBA",
+    "issue": "40",
+    "grade": "Authentic",
+    "cert": "00018625196"
+   }
+  },
+  "BGS-00018625196-2.jpg": {
+   "fp": "6836202b6039313938e13891383138f13ed17d7178f17af177f173d97bd16bfd",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2019 Donruss WNBA",
+    "issue": "40",
+    "grade": "Authentic",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "sku": "SGC-1726105",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-19-wnba-10b",
+ "item": {
+  "sport": "Basketball",
+  "autographed": true,
+  "parallel": "[Base]",
+  "features": [
+   "Autographed",
+   "Insert",
+   "Serial Numbered"
+  ],
+  "player": "Nykesha Sales",
+  "league": "WNBA",
+  "team": [
+   "Orlando Miracle"
+  ],
+  "manufacturer": "Fleer",
+  "series": "1999 Ultra WNBA",
+  "set": "1999 Fleer Ultra WNBA",
+  "season": "1999",
+  "year": "1999",
+  "issue": "NNO",
+  "grader": "SGC",
+  "grade": "9.5",
+  "cert": "1726105",
+  "variant_tag": "Fresh-Ink",
+  "key_notes": [
+   "Fresh Ink certified autograph, serial numbered 079/400",
+   "Fleer/SkyBox certificate of authenticity on back"
+  ]
+ },
+ "listing": {
+  "title": "1999 Fleer Ultra WNBA Fresh Ink Nykesha Sales Auto /400 SGC 9.5 Orlando Miracle"
+ },
+ "photos": [
+  "SGC-1726105-1.jpg",
+  "SGC-1726105-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-19-wnba-10b"
+  }
+ ],
+ "photo_checks": {
+  "SGC-1726105-1.jpg": {
+   "fp": "4132426a449b449b788359e37163786378c3d8e3dce3dce3cff3cb23cb7bc7fb",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "1999 Ultra WNBA",
+    "issue": "NNO",
+    "grade": "9.5",
+    "cert": "1726105"
+   }
+  },
+  "SGC-1726105-2.jpg": {
+   "fp": "fc00f004c804c010bd30dc12dc02dc60dc40dc42f842d802f016f82410008000",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "1999 Ultra WNBA",
+    "issue": "NNO",
+    "grade": "9.5",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

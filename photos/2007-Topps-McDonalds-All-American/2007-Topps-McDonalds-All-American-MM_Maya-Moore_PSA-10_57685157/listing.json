@@ -1,0 +1,76 @@
+{
+ "sku": "PSA-57685157",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-19-wnba-10b",
+ "item": {
+  "sport": "Basketball",
+  "autographed": false,
+  "parallel": "[Base]",
+  "features": [
+   "Insert"
+  ],
+  "player": "Maya Moore",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "team": [
+   "UConn Huskies"
+  ],
+  "manufacturer": "Topps",
+  "series": "2007 Topps McDonald's All American",
+  "set": "2007 Topps McDonald's All American",
+  "season": "2007",
+  "year": "2007",
+  "issue": "MM",
+  "key_notes": [
+   "McDonald's All American high school card, issued before her UConn career (card back: heads to UConn)",
+   "4x WNBA champion with the Minnesota Lynx; Naismith Hall of Fame 2024"
+  ],
+  "grader": "PSA",
+  "grade": "10",
+  "cert": "57685157"
+ },
+ "listing": {
+  "title": "2007 Topps McDonald's All American #MM Maya Moore PSA 10 Gem Mint UConn Lynx"
+ },
+ "photos": [
+  "PSA-57685157-1.jpg",
+  "PSA-57685157-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-19-wnba-10b"
+  }
+ ],
+ "photo_checks": {
+  "PSA-57685157-1.jpg": {
+   "fp": "c070c279e931cc91e9c1ebb1c651c671ce71cf71cb714bf157f16db17a7157f1",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2007 Topps McDonald's All American",
+    "issue": "MM",
+    "grade": "10",
+    "cert": "57685157"
+   }
+  },
+  "PSA-57685157-2.jpg": {
+   "fp": "fffafff8bfe36ffc77e4f1c4ffe4f7e076e4f3a0f3f4f3b4f3e06fc0fffffff0",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2007 Topps McDonald's All American",
+    "issue": "MM",
+    "grade": "10",
+    "cert": "57685157"
+   }
+  }
+ }
+}

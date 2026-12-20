@@ -1,0 +1,78 @@
+{
+ "sku": "PSA-143462585",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-19-wnba-10b",
+ "item": {
+  "sport": "Basketball",
+  "autographed": false,
+  "parallel": "[Base]",
+  "features": [
+   "Insert",
+   "Rookie"
+  ],
+  "player": "Georgia Amoore",
+  "league": "WNBA",
+  "team": [
+   "Washington Mystics"
+  ],
+  "manufacturer": "Panini",
+  "series": "2025 Donruss WNBA",
+  "set": "2025 Panini Donruss WNBA",
+  "season": "2025",
+  "year": "2025",
+  "issue": "17",
+  "grader": "PSA",
+  "grade": "9",
+  "cert": "143462585",
+  "variant_tag": "Net-Marvels",
+  "key_notes": [
+   "Net Marvels insert, rookie card (RC logo)",
+   "2025 first-round pick, Washington Mystics"
+  ]
+ },
+ "listing": {
+  "title": "2025 Donruss WNBA Net Marvels #17 Georgia Amoore Rookie RC PSA 9 Mint Mystics"
+ },
+ "photos": [
+  "PSA-143462585-1.jpg",
+  "PSA-143462585-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-19-wnba-10b"
+  }
+ ],
+ "photo_checks": {
+  "PSA-143462585-1.jpg": {
+   "fp": "4009e03162f375137031695169916c9164d1eb73a9f3a9f3a4b1bcb1bb7197f9",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2025 Donruss WNBA",
+    "issue": "17",
+    "grade": "9",
+    "cert": "143462585"
+   }
+  },
+  "PSA-143462585-2.jpg": {
+   "fp": "60794025617972617e01782179497719b679b561b3f1b4f1f691dd71dd69d6f9",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2025 Donruss WNBA",
+    "issue": "17",
+    "grade": "9",
+    "cert": "143462585"
+   }
+  }
+ }
+}

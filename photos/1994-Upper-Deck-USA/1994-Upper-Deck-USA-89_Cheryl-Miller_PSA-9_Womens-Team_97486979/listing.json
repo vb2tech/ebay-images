@@ -1,0 +1,77 @@
+{
+ "sku": "PSA-97486979",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-19-wnba-10",
+ "item": {
+  "sport": "Basketball",
+  "autographed": false,
+  "parallel": "[Base]",
+  "features": [
+   "Base Set"
+  ],
+  "player": "Cheryl Miller",
+  "league": "USA Basketball",
+  "team": [
+   "United States"
+  ],
+  "manufacturer": "Upper Deck",
+  "series": "1994 Upper Deck USA",
+  "set": "1994 Upper Deck USA Basketball",
+  "season": "1994",
+  "year": "1994",
+  "issue": "89",
+  "grader": "PSA",
+  "grade": "9",
+  "cert": "97486979",
+  "variant_tag": "Womens-Team",
+  "key_notes": [
+   "USA All-Time Greats, Women's Team; led USA to 1984 Olympic gold",
+   "USC legend, Naismith Hall of Fame"
+  ]
+ },
+ "listing": {
+  "title": "1994 Upper Deck USA Women's Team #89 Cheryl Miller PSA 9 Mint Olympics USC"
+ },
+ "photos": [
+  "PSA-97486979-1.jpg",
+  "PSA-97486979-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-19-wnba-10"
+  }
+ ],
+ "photo_checks": {
+  "PSA-97486979-1.jpg": {
+   "fp": "802dc273eee3e4a3f6a3e923e93363336333653363f3a373acb3bc23aff297fa",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "1994 Upper Deck USA",
+    "issue": "89",
+    "grade": "9",
+    "cert": "97486979"
+   }
+  },
+  "PSA-97486979-2.jpg": {
+   "fp": "802dc211e231f321e063f2cbf193f2a370636173697369f36f3372c37272adfa",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "1994 Upper Deck USA",
+    "issue": "89",
+    "grade": "9",
+    "cert": "97486979"
+   }
+  }
+ }
+}

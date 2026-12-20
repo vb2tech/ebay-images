@@ -1,0 +1,76 @@
+{
+ "sku": "PSA-95960324",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-19-wnba-10",
+ "item": {
+  "sport": "Basketball",
+  "autographed": false,
+  "parallel": "[Base]",
+  "features": [
+   "Rookie",
+   "Base Set"
+  ],
+  "player": "Satou Sabally",
+  "league": "WNBA",
+  "team": [
+   "Dallas Wings"
+  ],
+  "manufacturer": "Panini",
+  "series": "2020 Panini Prizm WNBA",
+  "set": "2020 Panini Prizm WNBA",
+  "season": "2020",
+  "year": "2020",
+  "issue": "90",
+  "grader": "PSA",
+  "grade": "10",
+  "cert": "95960324",
+  "key_notes": [
+   "Rookie card (RC); No. 2 overall pick in the 2020 WNBA Draft"
+  ]
+ },
+ "listing": {
+  "title": "2020 Panini Prizm WNBA #90 Satou Sabally Rookie RC PSA 10 Gem Mint Dallas Wings"
+ },
+ "photos": [
+  "PSA-95960324-1.jpg",
+  "PSA-95960324-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-19-wnba-10"
+  }
+ ],
+ "photo_checks": {
+  "PSA-95960324-1.jpg": {
+   "fp": "8006ea3860796339792970b971b979d1f961b8f1a6d1a2f1acb1bcb1b573d6fb",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2020 Panini Prizm WNBA",
+    "issue": "90",
+    "grade": "10",
+    "cert": "95960324"
+   }
+  },
+  "PSA-95960324-2.jpg": {
+   "fp": "82718639e1e1d991f231e0a1e061b989d381f0c3d9934db34f3352e352d32d33",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2020 Panini Prizm WNBA",
+    "issue": "90",
+    "grade": "10",
+    "cert": "95960324"
+   }
+  }
+ }
+}

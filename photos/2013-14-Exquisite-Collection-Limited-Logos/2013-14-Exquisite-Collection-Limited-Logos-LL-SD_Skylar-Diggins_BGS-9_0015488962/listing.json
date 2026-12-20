@@ -1,0 +1,78 @@
+{
+ "sku": "BGS-0015488962",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-19-wnba-10",
+ "item": {
+  "sport": "Basketball",
+  "autographed": true,
+  "parallel": "[Base]",
+  "features": [
+   "Autographed",
+   "Memorabilia",
+   "Serial Numbered"
+  ],
+  "player": "Skylar Diggins",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "team": [
+   "Notre Dame Fighting Irish"
+  ],
+  "manufacturer": "Upper Deck",
+  "series": "2013-14 Exquisite Collection Limited Logos",
+  "set": "2013-14 Upper Deck Exquisite Collection",
+  "season": "2013-14",
+  "year": "2014",
+  "issue": "LL-SD",
+  "grader": "BGS",
+  "grade": "9",
+  "cert": "0015488962",
+  "key_notes": [
+   "Autographed player-worn patch card, serial numbered 12/25",
+   "Notre Dame Fighting Irish; BGS subgrades centering 9.5, corners 8.5, edges 9, surface 9.5"
+  ]
+ },
+ "listing": {
+  "title": "2013-14 Exquisite Limited Logos Skylar Diggins Patch Auto /25 BGS 9 Notre Dame"
+ },
+ "photos": [
+  "BGS-0015488962-1.jpg",
+  "BGS-0015488962-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-19-wnba-10"
+  }
+ ],
+ "photo_checks": {
+  "BGS-0015488962-1.jpg": {
+   "fp": "4039403942797121706170617b89ef93ecf3ebd3f663f363edf2fdd2d3f2cbf6",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2013-14 Exquisite Collection Limited Logos",
+    "issue": "LL-SD",
+    "grade": "9",
+    "cert": "0015488962"
+   }
+  },
+  "BGS-0015488962-2.jpg": {
+   "fp": "805dc279e061e221f1a3e1a3c13bc51b4fb34f7367e367e3ebf3efe2aff297fa",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2013-14 Exquisite Collection Limited Logos",
+    "issue": "LL-SD",
+    "grade": "9",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

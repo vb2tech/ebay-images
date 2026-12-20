@@ -1,0 +1,78 @@
+{
+ "sku": "SGC-4747803",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-19-wnba-10b",
+ "item": {
+  "sport": "Basketball",
+  "autographed": false,
+  "parallel": "Purple Refractor",
+  "features": [
+   "Parallel/Variety",
+   "Serial Numbered"
+  ],
+  "player": "Sarah Strong",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "team": [
+   "UConn Huskies"
+  ],
+  "manufacturer": "Topps",
+  "series": "2024 Topps Chrome McDonald's All American",
+  "set": "2024 Topps Chrome McDonald's All American",
+  "season": "2024",
+  "year": "2024",
+  "issue": "10",
+  "grader": "SGC",
+  "grade": "10",
+  "cert": "4747803",
+  "variant_tag": "Purple-Refractor",
+  "key_notes": [
+   "Purple Refractor parallel, serial numbered 101/150",
+   "2024 McDonald's All American Game co-MVP; No. 1 recruit, UConn"
+  ]
+ },
+ "listing": {
+  "title": "2024 Topps Chrome McDonald's All American #10 Sarah Strong Purple /150 SGC 10"
+ },
+ "photos": [
+  "SGC-4747803-1.jpg",
+  "SGC-4747803-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-19-wnba-10b"
+  }
+ ],
+ "photo_checks": {
+  "SGC-4747803-1.jpg": {
+   "fp": "4076406ac052c05bf34af04af16a516ad05ad7c2d7e2d3f29ff2d642de728bf2",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2024 Topps Chrome McDonald's All American",
+    "issue": "10",
+    "grade": "10",
+    "cert": "4747803"
+   }
+  },
+  "SGC-4747803-2.jpg": {
+   "fp": "405d4069407954a570a57165712570a5d8e1dbe1dfe1df71cff9cff9cff9ddf9",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2024 Topps Chrome McDonald's All American",
+    "issue": "10",
+    "grade": "10",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

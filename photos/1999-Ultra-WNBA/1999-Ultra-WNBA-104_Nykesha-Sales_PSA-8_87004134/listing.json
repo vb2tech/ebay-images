@@ -1,0 +1,76 @@
+{
+ "sku": "PSA-87004134",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-19-wnba-10",
+ "item": {
+  "sport": "Basketball",
+  "autographed": false,
+  "parallel": "[Base]",
+  "features": [
+   "Rookie",
+   "Base Set"
+  ],
+  "player": "Nykesha Sales",
+  "league": "WNBA",
+  "team": [
+   "Orlando Miracle"
+  ],
+  "manufacturer": "Fleer",
+  "series": "1999 Ultra WNBA",
+  "set": "1999 Fleer Ultra WNBA",
+  "season": "1999",
+  "year": "1999",
+  "issue": "104",
+  "grader": "PSA",
+  "grade": "8",
+  "cert": "87004134",
+  "key_notes": [
+   "Rookie card (Rookies subset); UConn's career scoring leader at the time (card back)"
+  ]
+ },
+ "listing": {
+  "title": "1999 Fleer Ultra WNBA #104 Nykesha Sales Rookie RC PSA 8 NM-MT Orlando Miracle"
+ },
+ "photos": [
+  "PSA-87004134-1.jpg",
+  "PSA-87004134-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-19-wnba-10"
+  }
+ ],
+ "photo_checks": {
+  "PSA-87004134-1.jpg": {
+   "fp": "000dc271cc13e643e663c963c0f3e1b3d9a3dae3d5c3dc7355f279627ce20ff6",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "1999 Ultra WNBA",
+    "issue": "104",
+    "grade": "8",
+    "cert": "87004134"
+   }
+  },
+  "PSA-87004134-2.jpg": {
+   "fp": "c271c231e2a1e323e243f283d28bc1935db349f351e345b372f352d22f72bff2",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "1999 Ultra WNBA",
+    "issue": "104",
+    "grade": "8",
+    "cert": "87004134"
+   }
+  }
+ }
+}

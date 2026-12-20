@@ -1,0 +1,78 @@
+{
+ "sku": "PSA-97777300",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-19-wnba-10b",
+ "item": {
+  "sport": "Basketball",
+  "autographed": true,
+  "parallel": "[Base]",
+  "features": [
+   "Autographed",
+   "Insert"
+  ],
+  "player": "Jackie Young",
+  "league": "WNBA",
+  "team": [
+   "Las Vegas Aces"
+  ],
+  "manufacturer": "Panini",
+  "series": "2019 Donruss WNBA",
+  "set": "2019 Panini Donruss WNBA",
+  "season": "2019",
+  "year": "2019",
+  "issue": "JYG",
+  "grader": "PSA",
+  "grade": "9",
+  "cert": "97777300",
+  "variant_tag": "Signature-Series",
+  "key_notes": [
+   "Signature Series on-card autograph from her rookie year (No. 1 overall pick, 2019)",
+   "Las Vegas Aces, 3x WNBA champion"
+  ]
+ },
+ "listing": {
+  "title": "2019 Donruss WNBA Signature Series #JYG Jackie Young Auto PSA 9 Mint Aces"
+ },
+ "photos": [
+  "PSA-97777300-1.jpg",
+  "PSA-97777300-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-19-wnba-10b"
+  }
+ ],
+ "photo_checks": {
+  "PSA-97777300-1.jpg": {
+   "fp": "400d6171771177b17961717170b1703170f1b4d1b591b3f1b6f1bc7191f9dffd",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2019 Donruss WNBA",
+    "issue": "JYG",
+    "grade": "9",
+    "cert": "97777300"
+   }
+  },
+  "PSA-97777300-2.jpg": {
+   "fp": "40ad61797b617c81671172b17431757174f1b491a7f1a3f1a9b9a961ab3996f9",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2019 Donruss WNBA",
+    "issue": "JYG",
+    "grade": "9",
+    "cert": "97777300"
+   }
+  }
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "sku": "PSA-27290490",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-19-wnba-10",
+ "item": {
+  "sport": "Basketball",
+  "autographed": false,
+  "parallel": "[Base]",
+  "features": [
+   "Rookie",
+   "Base Set"
+  ],
+  "player": "Rebecca Lobo",
+  "league": "WNBA",
+  "team": [
+   "New York Liberty"
+  ],
+  "manufacturer": "Pinnacle",
+  "series": "1997 Pinnacle Inside WNBA",
+  "set": "1997 Pinnacle Inside WNBA",
+  "season": "1997",
+  "year": "1997",
+  "issue": "3",
+  "grader": "PSA",
+  "grade": "10",
+  "cert": "27290490",
+  "key_notes": [
+   "Official Pinnacle WNBA Rookie Card, inaugural 1997 season",
+   "UConn 1995 national champion"
+  ]
+ },
+ "listing": {
+  "title": "1997 Pinnacle Inside WNBA #3 Rebecca Lobo Rookie RC PSA 10 Gem Mint NY Liberty"
+ },
+ "photos": [
+  "PSA-27290490-1.jpg",
+  "PSA-27290490-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-19-wnba-10"
+  }
+ ],
+ "photo_checks": {
+  "PSA-27290490-1.jpg": {
+   "fp": "406d60396b31716172b970b973397533a1b3a7d3b7e3b3f3bf33bd63d3f3dffa",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "1997 Pinnacle Inside WNBA",
+    "issue": "3",
+    "grade": "10",
+    "cert": "27290490"
+   }
+  },
+  "PSA-27290490-2.jpg": {
+   "fp": "802dc051e253f1e3e163ec63e4e3f1e373e373636fe3e7e3ef33e9e2a9f297f2",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "1997 Pinnacle Inside WNBA",
+    "issue": "3",
+    "grade": "10",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
+}

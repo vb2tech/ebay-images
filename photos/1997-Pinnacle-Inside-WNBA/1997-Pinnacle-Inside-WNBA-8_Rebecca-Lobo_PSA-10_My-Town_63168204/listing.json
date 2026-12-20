@@ -1,0 +1,77 @@
+{
+ "sku": "PSA-63168204",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-19-wnba-10",
+ "item": {
+  "sport": "Basketball",
+  "autographed": false,
+  "parallel": "[Base]",
+  "features": [
+   "Insert"
+  ],
+  "player": "Rebecca Lobo",
+  "league": "WNBA",
+  "team": [
+   "New York Liberty"
+  ],
+  "manufacturer": "Pinnacle",
+  "series": "1997 Pinnacle Inside WNBA",
+  "set": "1997 Pinnacle Inside WNBA",
+  "season": "1997",
+  "year": "1997",
+  "issue": "8",
+  "grader": "PSA",
+  "grade": "10",
+  "cert": "63168204",
+  "variant_tag": "My-Town",
+  "key_notes": [
+   "My Town! insert, card 8 of 8; inaugural WNBA season",
+   "UConn 1995 national champion"
+  ]
+ },
+ "listing": {
+  "title": "1997 Pinnacle Inside WNBA My Town! #8 Rebecca Lobo PSA 10 Gem Mint NY Liberty"
+ },
+ "photos": [
+  "PSA-63168204-1.jpg",
+  "PSA-63168204-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-19-wnba-10"
+  }
+ ],
+ "photo_checks": {
+  "PSA-63168204-1.jpg": {
+   "fp": "c07bc07b6cb3703260326d527c526c62e7c6a7c6acc6afe6b526b66697f6d7f4",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "1997 Pinnacle Inside WNBA",
+    "issue": "8",
+    "grade": "10",
+    "cert": "63168204"
+   }
+  },
+  "PSA-63168204-2.jpg": {
+   "fp": "c0939893cc33c4f3c0b3d933c8b3c8b3cf22d8e2cde2cfe2dd62d6c656e66bf6",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "1997 Pinnacle Inside WNBA",
+    "issue": "8",
+    "grade": "10",
+    "cert": "63168204"
+   }
+  }
+ }
+}

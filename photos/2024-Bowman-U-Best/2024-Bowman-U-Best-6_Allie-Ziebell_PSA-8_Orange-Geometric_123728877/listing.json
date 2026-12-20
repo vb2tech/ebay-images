@@ -1,0 +1,77 @@
+{
+ "sku": "PSA-123728877",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-19-wnba-10",
+ "item": {
+  "sport": "Basketball",
+  "autographed": false,
+  "parallel": "Orange Geometric",
+  "features": [
+   "Parallel/Variety",
+   "Serial Numbered"
+  ],
+  "player": "Allie Ziebell",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "team": [
+   "UConn Huskies"
+  ],
+  "manufacturer": "Bowman",
+  "series": "2024 Bowman U Best",
+  "set": "2024-25 Bowman's Best University",
+  "season": "2024-25",
+  "year": "2024",
+  "issue": "6",
+  "grader": "PSA",
+  "grade": "8",
+  "cert": "123728877",
+  "variant_tag": "Orange-Geometric",
+  "key_notes": [
+   "Orange Geometric parallel, serial numbered to 25"
+  ]
+ },
+ "listing": {
+  "title": "2024 Bowman U Best #6 Allie Ziebell Orange Geometric /25 PSA 8 NM-MT UConn"
+ },
+ "photos": [
+  "PSA-123728877-1.jpg",
+  "PSA-123728877-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-20",
+   "event": "ingested",
+   "lot": "lot-2026-12-19-wnba-10"
+  }
+ ],
+ "photo_checks": {
+  "PSA-123728877-1.jpg": {
+   "fp": "000bc2f3c513e5c3dc93dd03d513f4334ce344e34de34dd36db27da27b622bf2",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2024 Bowman U Best",
+    "issue": "6",
+    "grade": "8",
+    "cert": "123728877"
+   }
+  },
+  "PSA-123728877-2.jpg": {
+   "fp": "810de079e3d9ef99f8c9794179a17421f5a1b541bfd1aed1a1b1ab63ab7b95fb",
+   "date": "2026-12-20",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2024 Bowman U Best",
+    "issue": "6",
+    "grade": "8",
+    "cert": "123728877"
+   }
+  }
+ }
+}
