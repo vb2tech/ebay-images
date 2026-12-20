@@ -107,13 +107,13 @@ footer{font-size:13px;color:var(--mute)}
   <div class="eyebrow">Ebay Listing creation · project map</div>
   <h1>eBay Listing Ecosystem</h1>
   <p class="lede">Photos of graded comics and sports cards go in; a validated eBay bulk upload file comes out. This page lists every skill, what each new chat can reach, where item data lives, and what's still open. It's updated whenever the pipeline changes.</p>
-  <div class="meta"><span>Version <span class="mono">0.18</span></span><span>Updated <span class="mono">2026-12-19</span></span><span>Repo <span class="mono">vb2tech/ebay-images</span></span></div>
+  <div class="meta"><span>Version <span class="mono">0.19</span></span><span>Updated <span class="mono">2026-12-19</span></span><span>Repo <span class="mono">vb2tech/ebay-images</span></span></div>
 </header>
 
 <div class="stats" aria-label="Current numbers">
   <div class="stat"><b>5</b><span>skills in the pipeline</span></div>
   <div class="stat"><b>233</b><span>items in the repo (102 comics, 131 cards)</span></div>
-  <div class="stat"><b>136</b><span>on eBay (101 comic drafts, 35 cards live)</span></div>
+  <div class="stat"><b>166</b><span>on eBay (101 comic drafts, 65 cards live)</span></div>
   <div class="stat"><b>2</b><span>listing groups (comics, cards)</span></div>
 </div>
 
@@ -207,8 +207,8 @@ footer{font-size:13px;color:var(--mute)}
     <div class="track">
       <div class="state"><b>new</b><span class="count">0</span><span>in repo, no approved price</span></div><span class="sep">→</span>
       <div class="state"><b>priced</b><span class="count">0</span><span>price approved</span></div><span class="sep">→</span>
-      <div class="state"><b>exported</b><span class="count">96</span><span>in an upload file</span></div><span class="sep">→</span>
-      <div class="state cur"><b>uploaded</b><span class="count">136</span><span>confirmed on eBay</span></div>
+      <div class="state"><b>exported</b><span class="count">66</span><span>in an upload file</span></div><span class="sep">→</span>
+      <div class="state cur"><b>uploaded</b><span class="count">166</span><span>confirmed on eBay</span></div>
       <div class="state"><b>hold · sold</b><span class="count">1</span><span>set aside or gone</span></div>
     </div>
     <p class="mute">The 102 existing books got their details and prices from the project's <code>books.json</code> on 2026-11-01. Batch <code>2026-11-01_comics-259104_101</code> (101 books) was rejected by eBay because the category template doesn't accept the <code>Draft</code> action, so the 101 were rebuilt as a drafts CSV in batch <code>2026-11-01_comics-259104_101b</code> and uploaded as drafts, with 18 of them re-uploaded with corrected photos in batch <code>2026-11-04_comics-259104_18</code> (both confirmed 2026-12-11); Avengers #221 (CGC 4.0) is on hold until its cert number is read from the slab. On 2026-12-11, 13 graded Rittenhouse WNBA cards were added and exported in batch <code>2026-12-11_cards-261328_13</code>.</p>
@@ -238,7 +238,6 @@ footer{font-size:13px;color:var(--mute)}
       <li><span class="chip warn">You</span><div>Finish and publish the 101 comic drafts in Seller Hub → Listings → Drafts (location Hartford, CT and shipping weren't in the drafts file). Delete any older drafts of the 18 re-uploaded books, which show the wrong photos.</div></li>
       <li><span class="chip warn">You</span><div>Upload batch <code>2026-12-12_cards-261328_23</code> (23 WNBA cards, goes live on upload; replaces the 22-card file) and send eBay's results file.</div></li>
       <li><span class="chip warn">You</span><div>Upload batch <code>2026-12-13_cards-261328_bueckers23</code> (23 Bueckers/Fudd cards, live on upload) and send eBay's results file. Purchase costs for these 23 aren't on file, so the cost + 30% floor wasn't checked.</div></li>
-      <li><span class="chip warn">You</span><div>Upload batch <code>2026-12-17_cards-261328_30</code> (30 cards; replaces the 19- and 11-card files; live on upload) and send eBay's results file.</div></li>
       <li><span class="chip warn">You</span><div>Upload batch <code>2026-12-19_cards-261328_42</code> (42 WNBA cards at your Final Approved prices, $5,036.58; live on upload) and send eBay's results file.</div></li>
       <li><span class="chip warn">You</span><div>Send the <b>cert number</b> for Avengers #221 (CGC 4.0) so it can join the next batch.</div></li>
       <li><span class="chip ok">Answered</span><div>Item location is always <b>Hartford, CT</b> (set in <code>listing_defaults.json</code>).</div></li>
@@ -266,6 +265,7 @@ footer{font-size:13px;color:var(--mute)}
 <section class="slab" aria-labelledby="log-h">
   <div class="band"><h2 id="log-h">Changelog</h2><span class="tag">newest first</span></div>
   <div class="body log">
+    <div><time>2026-12-19</time><span>The seller uploaded batch <code>2026-12-17_cards-261328_30</code> on 2026-12-18: all 30 cards marked <b>uploaded</b> (166 items on eBay).</span></div>
     <div><time>2026-12-19</time><span><b>42 more WNBA cards</b> (6 lots: Cheryl Miller, Lobo, Sales, Maya Moore, Diggins, Gabby Williams BAS, Collier, Jackie Young, Sabally, Strong, Ziebell, Heckel, Bueckers, Watkins, Fudd, Amoore). New seller pricing rule: list at the <b>higher of cost + 60% and the market proposal</b> (floor still cost + 30%); the seller then set final prices on an approval sheet. All 84 photos trimmed with <code>slab_crop.py</code> (pad 40, edges in <code>docs/photo-crops/2026-12-19_wnba-42_edges.json</code>), labels re-read (0 problems). The pricing report now sorts non-numeric grades (Beckett "Authentic"). Exported as batch <code>2026-12-19_cards-261328_42</code> (Add, goes live): PASS, 0 errors, 2 warnings (identical titles for the three Moore PSA 10s and two Collier SGC 9s).</span></div>
     <div><time>2026-12-17</time><span>At the seller's request, the 19-card batch and the 11-card batch were merged into one file, <code>2026-12-17_cards-261328_30</code> (30 cards, Add, goes live): PASS, 0 errors, 60 photos verified. It replaces <code>2026-12-16_cards-261328_19</code> and <code>2026-12-17_cards-261328_11</code>; upload only the 30-card file.</span></div>
     <div><time>2026-12-17</time><span><b>11 more cards</b> (2 lots: Bueckers ONIT PSA 10s, Clark Prizm SGC 9.5 and Instant PSA 9, Mühl, Leaf RS-67, three Azzi Fudd Instant NIL autos /99, two Angel Reese Prizm #147). Four certs were read from clearer re-shoots. 22 photos trimmed, labels re-read (0 problems). New seller pricing rule: <b>cost + 60%</b> from now on (floor still cost + 30%). Exported as batch <code>2026-12-17_cards-261328_11</code> (Add, goes live): PASS, 0 errors, 0 warnings.</span></div>

@@ -1,7 +1,7 @@
 {
  "sku": "SGC-0747238",
  "template": "cards-261328",
- "status": "exported",
+ "status": "uploaded",
  "lot": "lot-2026-12-16-wnba-19",
  "item": {
   "sport": "Basketball",
@@ -97,6 +97,12 @@
    "event": "exported",
    "batch": "2026-12-17_cards-261328_30",
    "action": "Add"
+  },
+  {
+   "date": "2026-12-20",
+   "event": "uploaded",
+   "batch": "2026-12-17_cards-261328_30",
+   "note": "seller reports uploaded 2026-12-18 (live, Add); no results file shared"
   }
  ],
  "photo_checks": {
