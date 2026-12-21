@@ -36,10 +36,17 @@ python3 -I .claude/skills/create-bulk-upload/scripts/build_bulk_upload.py [--gro
 - Only on PASS / PASS WITH WARNINGS are items marked `exported`. On FAIL nothing is marked: fix the item data or defaults and rebuild. Never hand over a failing file as ready.
 - Items in different listing groups go in separate files (one per group's template).
 
+## Preview page (standard step, every batch that passes)
+The seller reviews each batch on a preview page before uploading: every listing with its photos, title, price, quantity, condition, description and item specifics, plus batch totals and status. Build it for every batch that passes (Add, Draft or Revise), and again whenever a batch is rebuilt.
+1. `python3 -I tools/build_preview.py --batch <id>` → writes `/home/claude/previews/<id>/` (index.html, img/, publish.json). Resized photos stay out of the repo.
+2. Create the artifact with the Artifact tool's publish-from-files tool, using the `files` list in `publish.json`, title `<id> preview`, icon `cards`. If the batch manifest already has `preview_url` (a rebuilt batch), republish to that artifact instead of making a new one.
+3. File it in the seller's artifact folder **"eBay listing previews"** (`list_folders` to get its id; create it with that exact name only if it's missing), then `python3 -I tools/build_preview.py --batch <id> --record-url <url>` so the link is kept in `uploads/<id>/manifest.json`.
+4. When a batch replaces an earlier one (e.g. raw-list20 replacing raw-list19), say so in the reply; the old preview stays in the folder as history.
+
 ## Deliver
 1. Push the batch folder and status changes:
    `git add -A uploads photos index.csv README.md && git commit -m "Batch <id>" && git fetch origin main && git rebase origin/main && git push origin HEAD:main`
-2. Send the upload file (the `_drafts.csv` for Draft batches, else the .xlsx) with SendUserFile (`display: attach`) plus the verdict line and any warnings in a sentence or two. Remind them: Seller Hub → Reports → Uploads → Upload template, then download the results file.
+2. Send the upload file (the `_drafts.csv` for Draft batches, else the .xlsx) with SendUserFile (`display: attach`) plus the verdict line and any warnings in a sentence or two. The preview artifact's card shows in the chat; mention it in one line. Remind them: Seller Hub → Reports → Uploads → Upload template, then download the results file.
 
 ## After the user uploads
 - "It went up" → `python3 -I .claude/skills/create-bulk-upload/scripts/mark_uploaded.py --batch <id>` (add `--failed SKU ...` for rows that failed).

@@ -6,7 +6,7 @@ The photos are served to eBay from `https://raw.githubusercontent.com/vb2tech/eb
 ## Pipeline (skills in `.claude/skills/`)
 1. **upload-lot-photos**: photos from chat → one folder per item + `listing.json` (status `new`).
 2. **pricing-proposal**: research sold comps → numbered review report → user approves → `pricing.final`, status `priced`.
-3. **create-bulk-upload**: every `priced` item → eBay template .xlsx in `uploads/<batch>/`, validated, status `exported`; after the user uploads, `uploaded`.
+3. **create-bulk-upload**: every `priced` item → eBay template .xlsx in `uploads/<batch>/`, validated, status `exported`; a preview page per batch (`tools/build_preview.py`, filed in the seller's "eBay listing previews" artifact folder, link saved as `preview_url` in the manifest); after the user uploads, `uploaded`.
 4. **bulk-upload-validator**: checks any filled upload file (ours or hand-made) and reports PASS / WARN / FAIL.
 5. **list-graded-cards**: the proven end-to-end recipe for graded sports cards (group `cards-261328`, Dec 12 template), including photo trimming with `tools/slab_crop.py`.
 

@@ -80,6 +80,7 @@ If the seller asks for a review step, `--schedule +7d` adds a start date (Add on
 - Open it with LibreOffice headless (`soffice --headless --convert-to csv`) to prove it parses.
 
 ## 6. Hand over
+- Build the batch's preview page and file it in the "eBay listing previews" artifact folder, exactly as in create-bulk-upload's "Preview page" section (`tools/build_preview.py`). Every batch gets one, graded or raw.
 - Copy to `/mnt/user-data/outputs/eBay-category-listing-template <what> <date>.xlsx` and send it.
 - Tell the seller: it goes **live on upload** (Seller Hub → Reports → Uploads → Upload template); upload only this one file; wait 5 minutes if photos were just pushed; send eBay's results file afterwards.
 

@@ -107,7 +107,7 @@ footer{font-size:13px;color:var(--mute)}
   <div class="eyebrow">Ebay Listing creation · project map</div>
   <h1>eBay Listing Ecosystem</h1>
   <p class="lede">Photos of graded comics and sports cards go in; a validated eBay bulk upload file comes out. This page lists every skill, what each new chat can reach, where item data lives, and what's still open. It's updated whenever the pipeline changes.</p>
-  <div class="meta"><span>Version <span class="mono">0.27</span></span><span>Updated <span class="mono">2026-12-20</span></span><span>Repo <span class="mono">vb2tech/ebay-images</span></span></div>
+  <div class="meta"><span>Version <span class="mono">0.28</span></span><span>Updated <span class="mono">2026-12-21</span></span><span>Repo <span class="mono">vb2tech/ebay-images</span></span></div>
 </header>
 
 <div class="stats" aria-label="Current numbers">
@@ -124,7 +124,7 @@ footer{font-size:13px;color:var(--mute)}
       <div class="step ext"><span class="n">IN</span><h3>Photos in chat</h3><p>Drop slab photos, front and back, in any chat in this project.</p></div>
       <div class="step"><span class="n">1</span><h3>Upload lot photos</h3><p>One folder per slab in the repo with a <code>listing.json</code>.</p><span class="arrow">status → new</span></div>
       <div class="step"><span class="n">2</span><h3>Pricing proposal</h3><p>Sold comps, a numbered review page, your approval in chat.</p><span class="arrow">new → priced</span></div>
-      <div class="step"><span class="n">3</span><h3>Create bulk upload</h3><p>Fills eBay's template with every priced item and runs the validator.</p><span class="arrow">priced → exported</span></div>
+      <div class="step"><span class="n">3</span><h3>Create bulk upload</h3><p>Fills eBay's template with every priced item, runs the validator and builds a preview page of the batch.</p><span class="arrow">priced → exported</span></div>
       <div class="step ext"><span class="n">OUT</span><h3>Seller Hub</h3><p>You upload the .xlsx, then say it went up or share eBay's results file.</p><span class="arrow">exported → uploaded</span></div>
     </div>
     <p class="loop">The <b>bulk upload validator</b> runs inside step 3 and on its own for any file. Rows eBay rejects go back to <code>priced</code> and are retried in the next batch.</p>
@@ -156,9 +156,9 @@ footer{font-size:13px;color:var(--mute)}
       <div class="top"><h3>Create bulk upload</h3><span class="chip warn">Card not saved yet</span></div>
       <div class="name">create-bulk-upload</div>
       <dl>
-        <dt>Does</dt><dd>Builds the eBay .xlsx for every priced item not yet uploaded, validates it strictly, marks items exported; later marks them uploaded.</dd>
-        <dt>Produces</dt><dd><code>uploads/&lt;batch&gt;/</code>: the file, <code>validation.md</code>, <code>manifest.json</code>.</dd>
-        <dt>Say</dt><dd class="say"><span>make the upload file</span><span>batch went up</span><span>here are eBay's results</span></dd>
+        <dt>Does</dt><dd>Builds the eBay .xlsx for every priced item not yet uploaded, validates it strictly, marks items exported, and builds a preview page of every listing (photos, title, price, quantity, condition, description); later marks them uploaded.</dd>
+        <dt>Produces</dt><dd><code>uploads/&lt;batch&gt;/</code>: the file, <code>validation.md</code>, <code>manifest.json</code> (with <code>preview_url</code>). The preview is filed in the artifact folder "eBay listing previews" (<code>tools/build_preview.py</code>).</dd>
+        <dt>Say</dt><dd class="say"><span>make the upload file</span><span>show me the preview</span><span>batch went up</span><span>here are eBay's results</span></dd>
       </dl>
     </article>
     <article class="skill">
@@ -264,6 +264,7 @@ footer{font-size:13px;color:var(--mute)}
 <section class="slab" aria-labelledby="log-h">
   <div class="band"><h2 id="log-h">Changelog</h2><span class="tag">newest first</span></div>
   <div class="body log">
+    <div><time>2026-12-21</time><span><b>Preview page is now a standard step</b>: every batch that passes gets a preview of all its listings (photos, title, price, quantity, condition, description, item specifics, totals and status), built by <code>tools/build_preview.py</code> and filed in the artifact folder <b>eBay listing previews</b>; its link is saved as <code>preview_url</code> in the batch manifest. Previews made for the two batches waiting for upload: <code>raw-list20</code> and <code>raw12</code>.</span></div>
     <div><time>2026-12-20</time><span>Raw list rebuilt before upload as <code>2026-12-20_cards-261328_raw-list20</code> (replaces raw-list19, which was not uploaded): added RAW-261220-33 #140 Variation Silver Prizm (qty 10, $5.49) and raised #25 #103 Silver Prizm to qty 10 (the seller's 9 extra copies; one listing, since eBay does not allow identical duplicate listings). 20 listings, 225 cards: strict PASS, 0 errors, 0 warnings.</span></div>
     <div><time>2026-12-20</time><span>New raw list priced by the seller (quantities 1 to 35 per listing, 207 cards across 19 listings; #13 set to $6.99) and exported as <code>2026-12-20_cards-261328_raw-list19</code> (Add, goes live; 4000-Ungraded): strict PASS, 0 errors, 0 warnings. Multi-quantity listings carry an 'identical copies, you receive one like pictured' footer. Two more lines waiting for photos: #103 Silver Prizm (qty 9) and #140 Variation Silver Prizm (qty 10).</span></div>
     <div><time>2026-12-20</time><span>The seller uploaded batch <code>2026-12-20_cards-261328_raw12prizm</code> (12 serial-numbered Amoore Prizm rookies): marked <b>uploaded</b> (244 items on eBay). The new raw list is waiting for quantities and costs (fill-in sheet sent).</span></div>
