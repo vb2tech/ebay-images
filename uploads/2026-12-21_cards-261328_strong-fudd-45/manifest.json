@@ -1,0 +1,284 @@
+{
+ "batch": "2026-12-21_cards-261328_strong-fudd-45",
+ "group": "cards-261328",
+ "action": "Add",
+ "file": "uploads/2026-12-21_cards-261328_strong-fudd-45/2026-12-21_cards-261328_strong-fudd-45.xlsx",
+ "validated_xlsx": "uploads/2026-12-21_cards-261328_strong-fudd-45/2026-12-21_cards-261328_strong-fudd-45.xlsx",
+ "verdict": "PASS WITH WARNINGS",
+ "plain_csv": "uploads/2026-12-21_cards-261328_strong-fudd-45/2026-12-21_cards-261328_strong-fudd-45.csv",
+ "items": [
+  {
+   "sku": "SGC-9160935",
+   "title": "2023-24 ONIT UConn #28 Azzi Fudd Icon Series SGC 9.5 MT+ Dallas Wings",
+   "price": 54.99,
+   "folder": "photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-28_Azzi-Fudd_SGC-9.5_Icon-Series_9160935"
+  },
+  {
+   "sku": "SGC-6529725",
+   "title": "2023-24 ONIT UConn #34 Azzi Fudd College Colors SGC 9 Mint Dallas Wings",
+   "price": 44.99,
+   "folder": "photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-34_Azzi-Fudd_SGC-9_College-Colors_6529725"
+  },
+  {
+   "sku": "SGC-7898067",
+   "title": "2023-24 ONIT UConn #37 Azzi Fudd Sticker Series SGC 9 Mint Dallas Wings",
+   "price": 44.99,
+   "folder": "photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-37_Azzi-Fudd_SGC-9_Sticker-Series_7898067"
+  },
+  {
+   "sku": "SGC-2251105",
+   "title": "2024-25 Bowman U Chrome #62 Sarah Strong 1st Bowman SGC 10 Gem Mint UConn",
+   "price": 59.99,
+   "folder": "photos/2024-25-Bowman-U-Chrome/2024-25-Bowman-U-Chrome-62_Sarah-Strong_SGC-10_2251105"
+  },
+  {
+   "sku": "SGC-8237457",
+   "title": "2024-25 Bowman U Chrome #62 Sarah Strong 1st Bowman SGC 10 Gem Mint UConn",
+   "price": 59.99,
+   "folder": "photos/2024-25-Bowman-U-Chrome/2024-25-Bowman-U-Chrome-62_Sarah-Strong_SGC-10_8237457"
+  },
+  {
+   "sku": "SGC-8957123",
+   "title": "2024-25 Bowman U Chrome #62 Sarah Strong Orange Reptilian Refractor /25 SGC 10",
+   "price": 304.99,
+   "folder": "photos/2024-25-Bowman-U-Chrome/2024-25-Bowman-U-Chrome-62_Sarah-Strong_SGC-10_Orange-Reptilian-Refractor_8957123"
+  },
+  {
+   "sku": "SGC-6911415",
+   "title": "2024-25 Bowman U Chrome #62 Sarah Strong 1st Purple Lava Refractor SGC 8.5",
+   "price": 39.99,
+   "folder": "photos/2024-25-Bowman-U-Chrome/2024-25-Bowman-U-Chrome-62_Sarah-Strong_SGC-8.5_Purple-Lava-Refractor_6911415"
+  },
+  {
+   "sku": "SGC-1499940",
+   "title": "2024-25 Bowman U Chrome #62 Sarah Strong 1st Bowman SGC 9.5 MT+ UConn",
+   "price": 39.99,
+   "folder": "photos/2024-25-Bowman-U-Chrome/2024-25-Bowman-U-Chrome-62_Sarah-Strong_SGC-9.5_1499940"
+  },
+  {
+   "sku": "SGC-3968097",
+   "title": "2024-25 Bowman U Chrome #62 Sarah Strong 1st Bowman SGC 9.5 MT+ UConn",
+   "price": 39.99,
+   "folder": "photos/2024-25-Bowman-U-Chrome/2024-25-Bowman-U-Chrome-62_Sarah-Strong_SGC-9.5_3968097"
+  },
+  {
+   "sku": "SGC-5871749",
+   "title": "2024-25 Bowman U Chrome #62 Sarah Strong 1st Bowman SGC 9.5 MT+ UConn",
+   "price": 39.99,
+   "folder": "photos/2024-25-Bowman-U-Chrome/2024-25-Bowman-U-Chrome-62_Sarah-Strong_SGC-9.5_5871749"
+  },
+  {
+   "sku": "SGC-1975035",
+   "title": "2024-25 Bowman U Chrome #62 Sarah Strong Green Shimmer Refractor SGC 9.5",
+   "price": 49.99,
+   "folder": "photos/2024-25-Bowman-U-Chrome/2024-25-Bowman-U-Chrome-62_Sarah-Strong_SGC-9.5_Green-Shimmer-Refractor_1975035"
+  },
+  {
+   "sku": "SGC-2768554",
+   "title": "2024-25 Bowman U Chrome Big Kahuna Auto BKA-SS Sarah Strong SGC 9.5 Auto 10",
+   "price": 474.99,
+   "folder": "photos/2024-25-Bowman-U-Chrome/2024-25-Bowman-U-Chrome-BKA-SS_Sarah-Strong_SGC-9.5_Big-Kahuna-Auto_2768554"
+  },
+  {
+   "sku": "SGC-4411391",
+   "title": "2024-25 Bowman U Chrome BP-16 Sarah Strong Boundless Potential Refractor SGC 9.5",
+   "price": 44.99,
+   "folder": "photos/2024-25-Bowman-U-Chrome/2024-25-Bowman-U-Chrome-BP-16_Sarah-Strong_SGC-9.5_Boundless-Potential-Refractor_4411391"
+  },
+  {
+   "sku": "SGC-6907103",
+   "title": "2024-25 Bowman U Chrome College Application Auto CAA-SS Sarah Strong SGC 10/10",
+   "price": 314.99,
+   "folder": "photos/2024-25-Bowman-U-Chrome/2024-25-Bowman-U-Chrome-CAA-SS_Sarah-Strong_SGC-10_College-Application-Auto_6907103"
+  },
+  {
+   "sku": "SGC-2073225",
+   "title": "2024-25 Bowman U Chrome Flash FL-24 Sarah Strong Black Gold Stealth 19/24 SGC 10",
+   "price": 134.99,
+   "folder": "photos/2024-25-Bowman-U-Chrome/2024-25-Bowman-U-Chrome-FL-24_Sarah-Strong_SGC-10_Flash-Black-Gold-Stealth_2073225"
+  },
+  {
+   "sku": "SGC-9444092",
+   "title": "2024-25 Bowman U Chrome Flash FL-24 Sarah Strong Black Gold Stealth 5/24 SGC 10",
+   "price": 134.99,
+   "folder": "photos/2024-25-Bowman-U-Chrome/2024-25-Bowman-U-Chrome-FL-24_Sarah-Strong_SGC-10_Flash-Black-Gold-Stealth_9444092"
+  },
+  {
+   "sku": "SGC-7067279",
+   "title": "2024-25 Bowman U Chrome Flash FL-24 Sarah Strong Blue Refractor 138/150 SGC 7",
+   "price": 39.99,
+   "folder": "photos/2024-25-Bowman-U-Chrome/2024-25-Bowman-U-Chrome-FL-24_Sarah-Strong_SGC-7_Flash-Blue-Refractor_7067279"
+  },
+  {
+   "sku": "SGC-4937416",
+   "title": "2024-25 Bowman U Now #96 Sarah Strong Purple 25/25 SGC 10 Gem Mint UConn",
+   "price": 134.99,
+   "folder": "photos/2024-25-Bowman-U-Now/2024-25-Bowman-U-Now-96_Sarah-Strong_SGC-10_Purple_4937416"
+  },
+  {
+   "sku": "SGC-9034727",
+   "title": "2024-25 Bowman U Now #96 Sarah Strong Red 10/10 SGC 9.5 MT+ UConn",
+   "price": 264.99,
+   "folder": "photos/2024-25-Bowman-U-Now/2024-25-Bowman-U-Now-96_Sarah-Strong_SGC-9.5_Red_9034727"
+  },
+  {
+   "sku": "SGC-5290596",
+   "title": "2024-25 ONIT UConn Icon Series IC-3 Sarah Strong SGC 9 Mint Huskies",
+   "price": 44.99,
+   "folder": "photos/2024-25-ONIT-UConn/2024-25-ONIT-UConn-IC-3_Sarah-Strong_SGC-9_Icon-Series_5290596"
+  },
+  {
+   "sku": "SGC-6970987",
+   "title": "2024-25 Panini Instant NIL #71 Azzi Fudd White Tiger 3/5 SGC 9.5 UConn",
+   "price": 194.99,
+   "folder": "photos/2024-25-Panini-Instant-NIL/2024-25-Panini-Instant-NIL-71_Azzi-Fudd_SGC-9.5_White-Tiger_6970987"
+  },
+  {
+   "sku": "SGC-4811710",
+   "title": "2024 Panini NIL UConn Azzi Fudd SGC 9.5 MT+ Huskies NNO",
+   "price": 49.99,
+   "folder": "photos/2024-Panini-NIL-UConn/2024-Panini-NIL-UConn-NNO_Azzi-Fudd_SGC-9.5_4811710"
+  },
+  {
+   "sku": "SGC-3937662",
+   "title": "2024 Panini NIL UConn Sarah Strong Ball in Hand SGC 9.5 MT+ Huskies NNO",
+   "price": 69.99,
+   "folder": "photos/2024-Panini-NIL-UConn/2024-Panini-NIL-UConn-NNO_Sarah-Strong_SGC-9.5_Ball-In-Hand_3937662"
+  },
+  {
+   "sku": "SGC-9518296",
+   "title": "2024 Panini NIL UConn Sarah Strong Ball in Hand SGC 9.5 MT+ Huskies NNO",
+   "price": 69.99,
+   "folder": "photos/2024-Panini-NIL-UConn/2024-Panini-NIL-UConn-NNO_Sarah-Strong_SGC-9.5_Ball-In-Hand_9518296"
+  },
+  {
+   "sku": "SGC-4246988",
+   "title": "2024 Panini NIL UConn Sarah Strong SGC 9 Mint Huskies NNO",
+   "price": 44.99,
+   "folder": "photos/2024-Panini-NIL-UConn/2024-Panini-NIL-UConn-NNO_Sarah-Strong_SGC-9_4246988"
+  },
+  {
+   "sku": "SGC-9345757",
+   "title": "2024 Panini NIL UConn Sarah Strong SGC 9 Mint Huskies NNO",
+   "price": 44.99,
+   "folder": "photos/2024-Panini-NIL-UConn/2024-Panini-NIL-UConn-NNO_Sarah-Strong_SGC-9_9345757"
+  },
+  {
+   "sku": "SGC-9142781",
+   "title": "2024 Topps Chrome McDonald's All American #10 Sarah Strong SGC 6 EX-NM",
+   "price": 19.99,
+   "folder": "photos/2024-Topps-Chrome-McDonalds-All-American/2024-Topps-Chrome-McDonalds-All-American-10_Sarah-Strong_SGC-6_9142781"
+  },
+  {
+   "sku": "SGC-4354887",
+   "title": "2024 Topps Chrome McDonald's All American #10 Sarah Strong SGC 8.5 NM-MT+",
+   "price": 34.99,
+   "folder": "photos/2024-Topps-Chrome-McDonalds-All-American/2024-Topps-Chrome-McDonalds-All-American-10_Sarah-Strong_SGC-8.5_4354887"
+  },
+  {
+   "sku": "SGC-9237283",
+   "title": "2024 Topps Chrome McDonald's All American #10 Sarah Strong Blue Raywave SGC 8.5",
+   "price": 49.99,
+   "folder": "photos/2024-Topps-Chrome-McDonalds-All-American/2024-Topps-Chrome-McDonalds-All-American-10_Sarah-Strong_SGC-8.5_Blue-Raywave-Refractor_9237283"
+  },
+  {
+   "sku": "SGC-2632071",
+   "title": "2024 Topps Chrome McDonald's All American #10 Sarah Strong Gold /50 SGC 9.5",
+   "price": 104.99,
+   "folder": "photos/2024-Topps-Chrome-McDonalds-All-American/2024-Topps-Chrome-McDonalds-All-American-10_Sarah-Strong_SGC-9.5_Gold-Refractor_2632071"
+  },
+  {
+   "sku": "SGC-4071017",
+   "title": "2024 Topps Chrome McDonald's All American #10 Sarah Strong SGC 9 Mint",
+   "price": 39.99,
+   "folder": "photos/2024-Topps-Chrome-McDonalds-All-American/2024-Topps-Chrome-McDonalds-All-American-10_Sarah-Strong_SGC-9_4071017"
+  },
+  {
+   "sku": "SGC-9813956",
+   "title": "2024 Topps Chrome McDonald's All American #10 Sarah Strong McFlurry SGC 9 Mint",
+   "price": 54.99,
+   "folder": "photos/2024-Topps-Chrome-McDonalds-All-American/2024-Topps-Chrome-McDonalds-All-American-10_Sarah-Strong_SGC-9_McFlurry-Refractor_9813956"
+  },
+  {
+   "sku": "SGC-2707421",
+   "title": "2024 Topps Chrome McDonald's All American #10 Sarah Strong Raywave SGC 9 Mint",
+   "price": 44.99,
+   "folder": "photos/2024-Topps-Chrome-McDonalds-All-American/2024-Topps-Chrome-McDonalds-All-American-10_Sarah-Strong_SGC-9_Raywave-Refractor_2707421"
+  },
+  {
+   "sku": "SGC-4298263",
+   "title": "2024 Topps Chrome McDonald's All American #10 Sarah Strong Raywave SGC 9 Mint",
+   "price": 44.99,
+   "folder": "photos/2024-Topps-Chrome-McDonalds-All-American/2024-Topps-Chrome-McDonalds-All-American-10_Sarah-Strong_SGC-9_Raywave-Refractor_4298263"
+  },
+  {
+   "sku": "PSA-110068475",
+   "title": "2024 Topps Chrome McDonald's AA #60 Sarah Strong Auto Logo Refractor /75 PSA 10",
+   "price": 499.99,
+   "folder": "photos/2024-Topps-Chrome-McDonalds-All-American/2024-Topps-Chrome-McDonalds-All-American-60_Sarah-Strong_PSA-10_Auto-McDonalds-Logo-Refractor_110068475"
+  },
+  {
+   "sku": "SGC-3325993",
+   "title": "2024 Topps Chrome McDonald's All American #60 Sarah Strong McFlurry SGC 10",
+   "price": 108.99,
+   "folder": "photos/2024-Topps-Chrome-McDonalds-All-American/2024-Topps-Chrome-McDonalds-All-American-60_Sarah-Strong_SGC-10_McFlurry-Refractor_3325993"
+  },
+  {
+   "sku": "SGC-1449440",
+   "title": "2024 Topps Chrome McDonald's All American #60 Sarah Strong Raywave SGC 10",
+   "price": 74.99,
+   "folder": "photos/2024-Topps-Chrome-McDonalds-All-American/2024-Topps-Chrome-McDonalds-All-American-60_Sarah-Strong_SGC-10_Raywave-Refractor_1449440"
+  },
+  {
+   "sku": "SGC-2411876",
+   "title": "2024 Topps Chrome McDonald's All American #60 Sarah Strong Raywave SGC 10",
+   "price": 74.99,
+   "folder": "photos/2024-Topps-Chrome-McDonalds-All-American/2024-Topps-Chrome-McDonalds-All-American-60_Sarah-Strong_SGC-10_Raywave-Refractor_2411876"
+  },
+  {
+   "sku": "SGC-1955352",
+   "title": "2024 Topps Chrome McDonald's All American #60 Sarah Strong Raywave SGC 6 EX-NM",
+   "price": 19.99,
+   "folder": "photos/2024-Topps-Chrome-McDonalds-All-American/2024-Topps-Chrome-McDonalds-All-American-60_Sarah-Strong_SGC-6_Raywave-Refractor_1955352"
+  },
+  {
+   "sku": "SGC-0311291",
+   "title": "2024 Topps Chrome McDonald's All American #60 Sarah Strong Refractor SGC 8.5",
+   "price": 39.99,
+   "folder": "photos/2024-Topps-Chrome-McDonalds-All-American/2024-Topps-Chrome-McDonalds-All-American-60_Sarah-Strong_SGC-8.5_Refractor_0311291"
+  },
+  {
+   "sku": "SGC-5144815",
+   "title": "2024 Topps Chrome McDonald's All American #60 Sarah Strong SGC 9.5 MT+",
+   "price": 49.99,
+   "folder": "photos/2024-Topps-Chrome-McDonalds-All-American/2024-Topps-Chrome-McDonalds-All-American-60_Sarah-Strong_SGC-9.5_5144815"
+  },
+  {
+   "sku": "SGC-1991636",
+   "title": "2024 Topps Chrome McDonald's All American #60 Sarah Strong Raywave SGC 9.5",
+   "price": 54.99,
+   "folder": "photos/2024-Topps-Chrome-McDonalds-All-American/2024-Topps-Chrome-McDonalds-All-American-60_Sarah-Strong_SGC-9.5_Raywave-Refractor_1991636"
+  },
+  {
+   "sku": "SGC-3206814",
+   "title": "2024 Topps Chrome McDonald's All American #60 Sarah Strong Refractor SGC 9.5",
+   "price": 49.99,
+   "folder": "photos/2024-Topps-Chrome-McDonalds-All-American/2024-Topps-Chrome-McDonalds-All-American-60_Sarah-Strong_SGC-9.5_Refractor_3206814"
+  },
+  {
+   "sku": "SGC-1791643",
+   "title": "2024 Topps Chrome McDonald's All American #60 Sarah Strong Blue Raywave SGC 9",
+   "price": 54.99,
+   "folder": "photos/2024-Topps-Chrome-McDonalds-All-American/2024-Topps-Chrome-McDonalds-All-American-60_Sarah-Strong_SGC-9_Blue-Raywave-Refractor_1791643"
+  },
+  {
+   "sku": "SGC-8207702",
+   "title": "2024 Topps Chrome McDonald's AA SMS-SAR Sarah Strong Auto Gold /50 SGC 10/10",
+   "price": 379.99,
+   "folder": "photos/2024-Topps-Chrome-McDonalds-All-American/2024-Topps-Chrome-McDonalds-All-American-SMS-SAR_Sarah-Strong_SGC-10_Auto-Gold-Refractor_8207702"
+  }
+ ],
+ "shipping_profile": "(legacy columns)",
+ "schedule_gmt": null,
+ "preview_url": "https://claude.ai/artifact/1radLnBXbFgenf82CGEof1"
+}

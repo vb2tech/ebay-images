@@ -1,7 +1,7 @@
 {
  "sku": "SGC-4937416",
  "template": "cards-261328",
- "status": "priced",
+ "status": "exported",
  "lot": "lot-2026-12-21-strong-fudd-39",
  "item": {
   "sport": "Basketball",
@@ -67,6 +67,12 @@
    "date": "2026-12-21",
    "event": "price_approved",
    "price": 134.99
+  },
+  {
+   "date": "2026-12-21",
+   "event": "exported",
+   "batch": "2026-12-21_cards-261328_strong-fudd-45",
+   "action": "Add"
   }
  ],
  "photo_checks": {

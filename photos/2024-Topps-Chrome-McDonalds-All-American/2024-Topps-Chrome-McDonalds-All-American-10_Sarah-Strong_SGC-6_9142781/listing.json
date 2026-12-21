@@ -1,13 +1,15 @@
 {
  "sku": "SGC-9142781",
  "template": "cards-261328",
- "status": "priced",
+ "status": "exported",
  "lot": "lot-2026-12-21-strong-fudd-39",
  "item": {
   "sport": "Basketball",
   "autographed": false,
   "parallel": "[Base]",
-  "features": [],
+  "features": [
+   "Base Set"
+  ],
   "player": "Sarah Strong",
   "league": "National Collegiate Athletic Association (NCAA)",
   "team": [
@@ -68,6 +70,12 @@
    "date": "2026-12-21",
    "event": "price_approved",
    "price": 19.99
+  },
+  {
+   "date": "2026-12-21",
+   "event": "exported",
+   "batch": "2026-12-21_cards-261328_strong-fudd-45",
+   "action": "Add"
   }
  ],
  "photo_checks": {
