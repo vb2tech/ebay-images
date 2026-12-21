@@ -17,7 +17,7 @@ photos/<Series>/<Series>-<issue>_<Grader>-<grade>[_<Variant>]_<cert>/<SKU>-<n>.j
 This repo also holds the tools that turn these photos into eBay bulk uploads: see [CLAUDE.md](CLAUDE.md).
 Each book folder gets a `listing.json` (item details, price, upload status). Field requirements per eBay template: [docs/templates/](docs/templates/).
 
-## Books (321)
+## Books (322)
 
 | Series | Issue | Grade | Cert | Status | Folder |
 |---|---|---|---|---|---|
@@ -101,6 +101,7 @@ Each book folder gets a `listing.json` (item details, price, upload status). Fie
 | 2023-24 ONIT UConn | 28 | SGC 10 | 2579451 | uploaded | [2023-24-ONIT-UConn-28_Azzi-Fudd_SGC-10_Icon-Series_2579451](photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-28_Azzi-Fudd_SGC-10_Icon-Series_2579451/) |
 | 2023-24 ONIT UConn | 28 | SGC 9.5 | 9160935 | new | [2023-24-ONIT-UConn-28_Azzi-Fudd_SGC-9.5_Icon-Series_9160935](photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-28_Azzi-Fudd_SGC-9.5_Icon-Series_9160935/) |
 | 2023-24 ONIT UConn | 34 | SGC 9 | 6529725 | new | [2023-24-ONIT-UConn-34_Azzi-Fudd_SGC-9_College-Colors_6529725](photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-34_Azzi-Fudd_SGC-9_College-Colors_6529725/) |
+| 2023-24 ONIT UConn | 37 | SGC 9 | 7898067 | new | [2023-24-ONIT-UConn-37_Azzi-Fudd_SGC-9_Sticker-Series_7898067](photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-37_Azzi-Fudd_SGC-9_Sticker-Series_7898067/) |
 | 2023-24 ONIT UConn | 41 | SGC 8.5 | 8288831 | uploaded | [2023-24-ONIT-UConn-41_Aaliyah-Edwards_SGC-8.5_Holo-Silver_8288831](photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-41_Aaliyah-Edwards_SGC-8.5_Holo-Silver_8288831/) |
 | 2023-24 ONIT UConn | 42 | SGC 8.5 | 8092015 | uploaded | [2023-24-ONIT-UConn-42_Paige-Bueckers_SGC-8.5_Holo-Silver_8092015](photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-42_Paige-Bueckers_SGC-8.5_Holo-Silver_8092015/) |
 | 2023-24 ONIT UConn | 42 | SGC 9 | 1090421 | uploaded | [2023-24-ONIT-UConn-42_Paige-Bueckers_SGC-9_Holo-Silver_1090421](photos/2023-24-ONIT-UConn/2023-24-ONIT-UConn-42_Paige-Bueckers_SGC-9_Holo-Silver_1090421/) |

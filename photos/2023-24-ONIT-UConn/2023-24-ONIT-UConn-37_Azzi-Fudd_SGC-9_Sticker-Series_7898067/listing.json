@@ -1,0 +1,60 @@
+{
+ "sku": "SGC-7898067",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-21-strong-fudd-39",
+ "item": {
+  "sport": "Basketball",
+  "autographed": false,
+  "parallel": "[Base]",
+  "features": [
+   "Insert",
+   "Sticker"
+  ],
+  "player": "Azzi Fudd",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "team": [
+   "UConn Huskies"
+  ],
+  "manufacturer": "ONIT Athlete",
+  "series": "2023-24 ONIT UConn",
+  "set": "2023-24 ONIT UConn Women's Basketball",
+  "season": "2023-24",
+  "year": "2024",
+  "issue": "37",
+  "grader": "SGC",
+  "grade": "9",
+  "cert": "7898067",
+  "variant_tag": "Sticker-Series",
+  "key_notes": [
+   "Sticker Series design (label reads #37 Azzi Fudd Sticker Series)",
+   "College card from her UConn Huskies career; 2026 WNBA No. 1 overall pick, Dallas Wings"
+  ]
+ },
+ "listing": {
+  "title": "2023-24 ONIT UConn #37 Azzi Fudd Sticker Series SGC 9 Mint Dallas Wings"
+ },
+ "photos": [
+  "SGC-7898067-1.jpg",
+  "SGC-7898067-2.jpg"
+ ],
+ "pricing": {
+  "proposed": 29.99,
+  "confidence": "low",
+  "basis": "no Sticker Series SGC 9 comps found; matched to the ONIT #34 Fudd College Colors SGC 9 ($29.99 proposed) (eBay sold/live, Dec 21 2026; 130point not reached)",
+  "proposed_at": "2026-12-21"
+ },
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-21",
+   "event": "ingested",
+   "lot": "lot-2026-12-21-strong-fudd-39"
+  },
+  {
+   "date": "2026-12-21",
+   "event": "price_proposed",
+   "price": 29.99
+  }
+ ]
+}
