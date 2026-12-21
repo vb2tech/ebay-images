@@ -1,0 +1,134 @@
+{
+ "batch": "2026-12-21_cards-261328_raw-list20",
+ "group": "cards-261328",
+ "action": "Add",
+ "file": "uploads/2026-12-21_cards-261328_raw-list20/2026-12-21_cards-261328_raw-list20.xlsx",
+ "validated_xlsx": "uploads/2026-12-21_cards-261328_raw-list20/2026-12-21_cards-261328_raw-list20.xlsx",
+ "verdict": "PASS",
+ "plain_csv": "uploads/2026-12-21_cards-261328_raw-list20/2026-12-21_cards-261328_raw-list20.csv",
+ "items": [
+  {
+   "sku": "RAW-261220-28",
+   "title": "2025 Donruss WNBA Net Marvels #17 Georgia Amoore RC Purple Laser 47/49 Mystics",
+   "price": 10.49,
+   "folder": "photos/2025-Donruss-WNBA/2025-Donruss-WNBA-17_Georgia-Amoore_RAW_Net-Marvels-Purple-Laser_261220-28"
+  },
+  {
+   "sku": "RAW-261220-24",
+   "title": "2025 Donruss WNBA Net Marvels #17 Georgia Amoore RC Rookie Insert Mystics",
+   "price": 3.49,
+   "folder": "photos/2025-Donruss-WNBA/2025-Donruss-WNBA-17_Georgia-Amoore_RAW_Net-Marvels_261220-24"
+  },
+  {
+   "sku": "RAW-261220-16",
+   "title": "2025 Panini Prizm WNBA #103 Georgia Amoore RC Base Mystics Rookie",
+   "price": 2.49,
+   "folder": "photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-103_Georgia-Amoore_RAW_Base_261220-16"
+  },
+  {
+   "sku": "RAW-261220-14",
+   "title": "2025 Panini Prizm WNBA #103 Georgia Amoore RC Blue Velocity Mystics Rookie",
+   "price": 4.49,
+   "folder": "photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-103_Georgia-Amoore_RAW_Blue-Velocity_261220-14"
+  },
+  {
+   "sku": "RAW-261220-30",
+   "title": "2025 Panini Prizm WNBA #103 Georgia Amoore RC Checkerboard Mystics Rookie",
+   "price": 4.49,
+   "folder": "photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-103_Georgia-Amoore_RAW_Checkerboard_261220-30"
+  },
+  {
+   "sku": "RAW-261220-15",
+   "title": "2025 Panini Prizm WNBA #103 Georgia Amoore RC Green Mystics Rookie",
+   "price": 4.49,
+   "folder": "photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-103_Georgia-Amoore_RAW_Green_261220-15"
+  },
+  {
+   "sku": "RAW-261220-17",
+   "title": "2025 Panini Prizm WNBA #103 Georgia Amoore RC Ice Mystics Rookie",
+   "price": 4.49,
+   "folder": "photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-103_Georgia-Amoore_RAW_Ice_261220-17"
+  },
+  {
+   "sku": "RAW-261220-25",
+   "title": "2025 Panini Prizm WNBA #103 Georgia Amoore RC Silver Prizm Mystics Rookie",
+   "price": 5.49,
+   "folder": "photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-103_Georgia-Amoore_RAW_Silver_261220-25"
+  },
+  {
+   "sku": "RAW-261220-13",
+   "title": "2025 Panini Prizm WNBA #103 Georgia Amoore RC WNBA Logo Prizm Mystics",
+   "price": 6.99,
+   "folder": "photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-103_Georgia-Amoore_RAW_WNBA-Logo-Prizm_261220-13"
+  },
+  {
+   "sku": "RAW-261220-19",
+   "title": "2025 Panini Prizm WNBA #140 Georgia Amoore RC Variation Base Mystics Rookie",
+   "price": 3.49,
+   "folder": "photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-140_Georgia-Amoore_RAW_Base-Variation_261220-19"
+  },
+  {
+   "sku": "RAW-261220-18",
+   "title": "2025 Panini Prizm WNBA #140 Georgia Amoore RC Variation Blue Velocity Mystics",
+   "price": 5.49,
+   "folder": "photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-140_Georgia-Amoore_RAW_Blue-Velocity-Variation_261220-18"
+  },
+  {
+   "sku": "RAW-261220-23",
+   "title": "2025 Panini Prizm WNBA #140 Georgia Amoore RC Variation Checkerboard Mystics",
+   "price": 5.49,
+   "folder": "photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-140_Georgia-Amoore_RAW_Checkerboard-Variation_261220-23"
+  },
+  {
+   "sku": "RAW-261220-21",
+   "title": "2025 Panini Prizm WNBA #140 Georgia Amoore RC Variation Green Mystics Rookie",
+   "price": 5.49,
+   "folder": "photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-140_Georgia-Amoore_RAW_Green-Variation_261220-21"
+  },
+  {
+   "sku": "RAW-261220-20",
+   "title": "2025 Panini Prizm WNBA #140 Georgia Amoore RC Variation Ice Mystics Rookie",
+   "price": 5.49,
+   "folder": "photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-140_Georgia-Amoore_RAW_Ice-Variation_261220-20"
+  },
+  {
+   "sku": "RAW-261220-33",
+   "title": "2025 Panini Prizm WNBA #140 Georgia Amoore RC Variation Silver Prizm Mystics",
+   "price": 5.49,
+   "folder": "photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-140_Georgia-Amoore_RAW_Silver-Variation_261220-33"
+  },
+  {
+   "sku": "RAW-261220-22",
+   "title": "2025 Panini Prizm WNBA #140 Georgia Amoore RC Variation WNBA Logo Prizm Mystics",
+   "price": 5.49,
+   "folder": "photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-140_Georgia-Amoore_RAW_WNBA-Logo-Prizm-Variation_261220-22"
+  },
+  {
+   "sku": "RAW-261220-27",
+   "title": "2025 Panini Prizm WNBA Fractal #14 Georgia Amoore RC Insert Mystics Rookie",
+   "price": 3.49,
+   "folder": "photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-14_Georgia-Amoore_RAW_Fractal_261220-27"
+  },
+  {
+   "sku": "RAW-261220-26",
+   "title": "2025 Panini Prizm WNBA Groovy #3 Georgia Amoore RC Insert Mystics Rookie",
+   "price": 3.49,
+   "folder": "photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-3_Georgia-Amoore_RAW_Groovy_261220-26"
+  },
+  {
+   "sku": "RAW-261220-31",
+   "title": "2025 Panini Prizm WNBA Abstract #8 Georgia Amoore RC SSP Insert Mystics",
+   "price": 10.49,
+   "folder": "photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-8_Georgia-Amoore_RAW_Abstract_261220-31"
+  },
+  {
+   "sku": "RAW-261220-32",
+   "title": "2025 Panini Prizm WNBA Throwback Signatures Georgia Amoore RC Auto Green Prizm",
+   "price": 30.49,
+   "folder": "photos/2025-Panini-Prizm-WNBA/2025-Panini-Prizm-WNBA-TB-GA_Georgia-Amoore_RAW_Throwback-Signatures-Green-Auto_261220-32"
+  }
+ ],
+ "shipping_profile": "(legacy columns)",
+ "schedule_gmt": null,
+ "preview_url": "https://claude.ai/artifact/CUfne5p4UwKd6nPdHrvz68"
+}
