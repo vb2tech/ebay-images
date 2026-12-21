@@ -1,0 +1,48 @@
+{
+ "sku": "SGC-5871749",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-21-strong-fudd-39",
+ "item": {
+  "sport": "Basketball",
+  "autographed": false,
+  "parallel": "[Base]",
+  "features": [
+   "Rookie"
+  ],
+  "player": "Sarah Strong",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "team": [
+   "UConn Huskies"
+  ],
+  "manufacturer": "Bowman",
+  "series": "2024-25 Bowman U Chrome",
+  "set": "2024-25 Bowman University Chrome",
+  "season": "2024-25",
+  "year": "2025",
+  "issue": "62",
+  "grader": "SGC",
+  "grade": "9.5",
+  "cert": "5871749",
+  "variant_tag": null,
+  "key_notes": [
+   "1st Bowman card; UConn Huskies forward"
+  ]
+ },
+ "listing": {
+  "title": "2024-25 Bowman U Chrome #62 Sarah Strong 1st Bowman SGC 9.5 MT+ UConn"
+ },
+ "photos": [
+  "SGC-5871749-1.jpg",
+  "SGC-5871749-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-21",
+   "event": "ingested",
+   "lot": "lot-2026-12-21-strong-fudd-39"
+  }
+ ]
+}

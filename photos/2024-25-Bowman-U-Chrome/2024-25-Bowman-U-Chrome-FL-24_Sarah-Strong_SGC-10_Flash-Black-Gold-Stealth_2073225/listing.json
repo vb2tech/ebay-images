@@ -1,0 +1,52 @@
+{
+ "sku": "SGC-2073225",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-21-strong-fudd-39",
+ "item": {
+  "sport": "Basketball",
+  "autographed": false,
+  "parallel": "Black & Gold Stealth Refractor",
+  "features": [
+   "Insert",
+   "Parallel/Variety",
+   "Serial Numbered",
+   "Refractor"
+  ],
+  "player": "Sarah Strong",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "team": [
+   "UConn Huskies"
+  ],
+  "manufacturer": "Bowman",
+  "series": "2024-25 Bowman U Chrome",
+  "set": "2024-25 Bowman University Chrome",
+  "season": "2024-25",
+  "year": "2025",
+  "issue": "FL-24",
+  "grader": "SGC",
+  "grade": "10",
+  "cert": "2073225",
+  "variant_tag": "Flash-Black-Gold-Stealth",
+  "key_notes": [
+   "Flash insert, Black & Gold Stealth Refractor serial numbered 19/24",
+   "UConn Huskies forward"
+  ]
+ },
+ "listing": {
+  "title": "2024-25 Bowman U Chrome Flash FL-24 Sarah Strong Black Gold Stealth 19/24 SGC 10"
+ },
+ "photos": [
+  "SGC-2073225-1.jpg",
+  "SGC-2073225-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-21",
+   "event": "ingested",
+   "lot": "lot-2026-12-21-strong-fudd-39"
+  }
+ ]
+}

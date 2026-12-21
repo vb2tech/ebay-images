@@ -1,0 +1,50 @@
+{
+ "sku": "SGC-4411391",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-21-strong-fudd-39",
+ "item": {
+  "sport": "Basketball",
+  "autographed": false,
+  "parallel": "Refractor",
+  "features": [
+   "Insert",
+   "Refractor"
+  ],
+  "player": "Sarah Strong",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "team": [
+   "UConn Huskies"
+  ],
+  "manufacturer": "Bowman",
+  "series": "2024-25 Bowman U Chrome",
+  "set": "2024-25 Bowman University Chrome",
+  "season": "2024-25",
+  "year": "2025",
+  "issue": "BP-16",
+  "grader": "SGC",
+  "grade": "9.5",
+  "cert": "4411391",
+  "variant_tag": "Boundless-Potential-Refractor",
+  "key_notes": [
+   "Boundless Potential insert, Refractor parallel",
+   "UConn Huskies forward"
+  ]
+ },
+ "listing": {
+  "title": "2024-25 Bowman U Chrome BP-16 Sarah Strong Boundless Potential Refractor SGC 9.5"
+ },
+ "photos": [
+  "SGC-4411391-1.jpg",
+  "SGC-4411391-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-21",
+   "event": "ingested",
+   "lot": "lot-2026-12-21-strong-fudd-39"
+  }
+ ]
+}

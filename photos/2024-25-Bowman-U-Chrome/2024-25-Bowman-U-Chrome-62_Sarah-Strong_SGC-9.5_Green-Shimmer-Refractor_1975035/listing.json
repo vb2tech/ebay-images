@@ -1,0 +1,51 @@
+{
+ "sku": "SGC-1975035",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-21-strong-fudd-39",
+ "item": {
+  "sport": "Basketball",
+  "autographed": false,
+  "parallel": "Green Shimmer Refractor",
+  "features": [
+   "Parallel/Variety",
+   "Refractor",
+   "Rookie"
+  ],
+  "player": "Sarah Strong",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "team": [
+   "UConn Huskies"
+  ],
+  "manufacturer": "Bowman",
+  "series": "2024-25 Bowman U Chrome",
+  "set": "2024-25 Bowman University Chrome",
+  "season": "2024-25",
+  "year": "2025",
+  "issue": "62",
+  "grader": "SGC",
+  "grade": "9.5",
+  "cert": "1975035",
+  "variant_tag": "Green-Shimmer-Refractor",
+  "key_notes": [
+   "Green Shimmer Refractor parallel",
+   "1st Bowman card; UConn Huskies forward"
+  ]
+ },
+ "listing": {
+  "title": "2024-25 Bowman U Chrome #62 Sarah Strong Green Shimmer Refractor SGC 9.5"
+ },
+ "photos": [
+  "SGC-1975035-1.jpg",
+  "SGC-1975035-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-21",
+   "event": "ingested",
+   "lot": "lot-2026-12-21-strong-fudd-39"
+  }
+ ]
+}

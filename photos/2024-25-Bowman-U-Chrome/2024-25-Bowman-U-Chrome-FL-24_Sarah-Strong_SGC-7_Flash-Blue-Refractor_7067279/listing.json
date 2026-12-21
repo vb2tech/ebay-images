@@ -1,0 +1,52 @@
+{
+ "sku": "SGC-7067279",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-21-strong-fudd-39",
+ "item": {
+  "sport": "Basketball",
+  "autographed": false,
+  "parallel": "Blue Refractor",
+  "features": [
+   "Insert",
+   "Parallel/Variety",
+   "Serial Numbered",
+   "Refractor"
+  ],
+  "player": "Sarah Strong",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "team": [
+   "UConn Huskies"
+  ],
+  "manufacturer": "Bowman",
+  "series": "2024-25 Bowman U Chrome",
+  "set": "2024-25 Bowman University Chrome",
+  "season": "2024-25",
+  "year": "2025",
+  "issue": "FL-24",
+  "grader": "SGC",
+  "grade": "7",
+  "cert": "7067279",
+  "variant_tag": "Flash-Blue-Refractor",
+  "key_notes": [
+   "Flash insert, Blue Refractor parallel serial numbered 138/150",
+   "UConn Huskies forward"
+  ]
+ },
+ "listing": {
+  "title": "2024-25 Bowman U Chrome Flash FL-24 Sarah Strong Blue Refractor 138/150 SGC 7"
+ },
+ "photos": [
+  "SGC-7067279-1.jpg",
+  "SGC-7067279-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-21",
+   "event": "ingested",
+   "lot": "lot-2026-12-21-strong-fudd-39"
+  }
+ ]
+}

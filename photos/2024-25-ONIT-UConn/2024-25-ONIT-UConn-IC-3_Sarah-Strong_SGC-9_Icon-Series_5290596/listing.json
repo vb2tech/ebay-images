@@ -1,0 +1,49 @@
+{
+ "sku": "SGC-5290596",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-21-strong-fudd-39",
+ "item": {
+  "sport": "Basketball",
+  "autographed": false,
+  "parallel": "[Base]",
+  "features": [
+   "Insert"
+  ],
+  "player": "Sarah Strong",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "team": [
+   "UConn Huskies"
+  ],
+  "manufacturer": "ONIT Athlete",
+  "series": "2024-25 ONIT UConn",
+  "set": "2024-25 ONIT UConn Women's Basketball",
+  "season": "2024-25",
+  "year": "2025",
+  "issue": "IC-3",
+  "grader": "SGC",
+  "grade": "9",
+  "cert": "5290596",
+  "variant_tag": "Icon-Series",
+  "key_notes": [
+   "Icon Series design (label reads IC-3 Sarah Strong)",
+   "UConn Huskies forward"
+  ]
+ },
+ "listing": {
+  "title": "2024-25 ONIT UConn Icon Series IC-3 Sarah Strong SGC 9 Mint Huskies"
+ },
+ "photos": [
+  "SGC-5290596-1.jpg",
+  "SGC-5290596-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-21",
+   "event": "ingested",
+   "lot": "lot-2026-12-21-strong-fudd-39"
+  }
+ ]
+}

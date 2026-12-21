@@ -1,0 +1,48 @@
+{
+ "sku": "SGC-9142781",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-21-strong-fudd-39",
+ "item": {
+  "sport": "Basketball",
+  "autographed": false,
+  "parallel": "[Base]",
+  "features": [],
+  "player": "Sarah Strong",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "team": [
+   "UConn Huskies"
+  ],
+  "manufacturer": "Topps",
+  "series": "2024 Topps Chrome McDonald's All American",
+  "set": "2024 Topps Chrome McDonald's All American",
+  "season": "2024",
+  "year": "2024",
+  "issue": "10",
+  "grader": "SGC",
+  "grade": "6",
+  "cert": "9142781",
+  "variant_tag": null,
+  "key_notes": [
+   "2024 McDonald's All American Game co-MVP; No. 1 recruit, UConn"
+  ]
+ },
+ "listing": {
+  "title": "2024 Topps Chrome McDonald's All American #10 Sarah Strong SGC 6 EX-NM"
+ },
+ "photos": [
+  "SGC-9142781-1.jpg",
+  "SGC-9142781-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [
+  "label reads base (no parallel) but the card's surface looks like a Raywave Refractor; listed as the label says"
+ ],
+ "history": [
+  {
+   "date": "2026-12-21",
+   "event": "ingested",
+   "lot": "lot-2026-12-21-strong-fudd-39"
+  }
+ ]
+}

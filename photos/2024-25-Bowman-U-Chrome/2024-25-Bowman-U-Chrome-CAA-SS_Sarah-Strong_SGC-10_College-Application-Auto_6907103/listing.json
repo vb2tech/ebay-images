@@ -1,0 +1,50 @@
+{
+ "sku": "SGC-6907103",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-21-strong-fudd-39",
+ "item": {
+  "sport": "Basketball",
+  "autographed": true,
+  "parallel": "[Base]",
+  "features": [
+   "Autographed",
+   "Insert"
+  ],
+  "player": "Sarah Strong",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "team": [
+   "UConn Huskies"
+  ],
+  "manufacturer": "Bowman",
+  "series": "2024-25 Bowman U Chrome",
+  "set": "2024-25 Bowman University Chrome",
+  "season": "2024-25",
+  "year": "2025",
+  "issue": "CAA-SS",
+  "grader": "SGC",
+  "grade": "10",
+  "cert": "6907103",
+  "variant_tag": "College-Application-Auto",
+  "key_notes": [
+   "College Application Autograph insert, Topps certified autograph issue",
+   "SGC 10 card, autograph graded 10; UConn Huskies forward"
+  ]
+ },
+ "listing": {
+  "title": "2024-25 Bowman U Chrome College Application Auto CAA-SS Sarah Strong SGC 10/10"
+ },
+ "photos": [
+  "SGC-6907103-1.jpg",
+  "SGC-6907103-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-21",
+   "event": "ingested",
+   "lot": "lot-2026-12-21-strong-fudd-39"
+  }
+ ]
+}

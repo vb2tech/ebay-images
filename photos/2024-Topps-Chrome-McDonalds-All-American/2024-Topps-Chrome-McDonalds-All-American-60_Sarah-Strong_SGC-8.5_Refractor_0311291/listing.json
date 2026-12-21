@@ -1,0 +1,50 @@
+{
+ "sku": "SGC-0311291",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-21-strong-fudd-39",
+ "item": {
+  "sport": "Basketball",
+  "autographed": false,
+  "parallel": "Refractor",
+  "features": [
+   "Parallel/Variety",
+   "Refractor"
+  ],
+  "player": "Sarah Strong",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "team": [
+   "UConn Huskies"
+  ],
+  "manufacturer": "Topps",
+  "series": "2024 Topps Chrome McDonald's All American",
+  "set": "2024 Topps Chrome McDonald's All American",
+  "season": "2024",
+  "year": "2024",
+  "issue": "60",
+  "grader": "SGC",
+  "grade": "8.5",
+  "cert": "0311291",
+  "variant_tag": "Refractor",
+  "key_notes": [
+   "Refractor parallel",
+   "2024 McDonald's All American Game co-MVP; No. 1 recruit, UConn"
+  ]
+ },
+ "listing": {
+  "title": "2024 Topps Chrome McDonald's All American #60 Sarah Strong Refractor SGC 8.5"
+ },
+ "photos": [
+  "SGC-0311291-1.jpg",
+  "SGC-0311291-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-21",
+   "event": "ingested",
+   "lot": "lot-2026-12-21-strong-fudd-39"
+  }
+ ]
+}

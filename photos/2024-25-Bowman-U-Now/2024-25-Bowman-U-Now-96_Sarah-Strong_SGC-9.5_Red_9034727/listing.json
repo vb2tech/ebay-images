@@ -1,0 +1,50 @@
+{
+ "sku": "SGC-9034727",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-21-strong-fudd-39",
+ "item": {
+  "sport": "Basketball",
+  "autographed": false,
+  "parallel": "Red",
+  "features": [
+   "Parallel/Variety",
+   "Serial Numbered"
+  ],
+  "player": "Sarah Strong",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "team": [
+   "UConn Huskies"
+  ],
+  "manufacturer": "Bowman",
+  "series": "2024-25 Bowman U Now",
+  "set": "2024-25 Bowman University Now",
+  "season": "2024-25",
+  "year": "2025",
+  "issue": "96",
+  "grader": "SGC",
+  "grade": "9.5",
+  "cert": "9034727",
+  "variant_tag": "Red",
+  "key_notes": [
+   "Red parallel, serial numbered 10/10 (last of the run)",
+   "March Madness debut (3.22.2025): 20 points, 12 rebounds, 5 assists"
+  ]
+ },
+ "listing": {
+  "title": "2024-25 Bowman U Now #96 Sarah Strong Red 10/10 SGC 9.5 MT+ UConn"
+ },
+ "photos": [
+  "SGC-9034727-1.jpg",
+  "SGC-9034727-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-21",
+   "event": "ingested",
+   "lot": "lot-2026-12-21-strong-fudd-39"
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+{
+ "sku": "SGC-4298263",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-21-strong-fudd-39",
+ "item": {
+  "sport": "Basketball",
+  "autographed": false,
+  "parallel": "Raywave Refractor",
+  "features": [
+   "Parallel/Variety",
+   "Refractor"
+  ],
+  "player": "Sarah Strong",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "team": [
+   "UConn Huskies"
+  ],
+  "manufacturer": "Topps",
+  "series": "2024 Topps Chrome McDonald's All American",
+  "set": "2024 Topps Chrome McDonald's All American",
+  "season": "2024",
+  "year": "2024",
+  "issue": "10",
+  "grader": "SGC",
+  "grade": "9",
+  "cert": "4298263",
+  "variant_tag": "Raywave-Refractor",
+  "key_notes": [
+   "Raywave Refractor parallel",
+   "2024 McDonald's All American Game co-MVP; No. 1 recruit, UConn"
+  ]
+ },
+ "listing": {
+  "title": "2024 Topps Chrome McDonald's All American #10 Sarah Strong Raywave SGC 9 Mint"
+ },
+ "photos": [
+  "SGC-4298263-1.jpg",
+  "SGC-4298263-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-21",
+   "event": "ingested",
+   "lot": "lot-2026-12-21-strong-fudd-39"
+  }
+ ]
+}

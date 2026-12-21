@@ -1,0 +1,49 @@
+{
+ "sku": "SGC-9518296",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-21-strong-fudd-39",
+ "item": {
+  "sport": "Basketball",
+  "autographed": false,
+  "parallel": "Ball in Hand",
+  "features": [
+   "Parallel/Variety"
+  ],
+  "player": "Sarah Strong",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "team": [
+   "UConn Huskies"
+  ],
+  "manufacturer": "Panini",
+  "series": "2024 Panini NIL UConn",
+  "set": "2024 Panini NIL UConn",
+  "season": "2024-25",
+  "year": "2024",
+  "issue": "NNO",
+  "grader": "SGC",
+  "grade": "9.5",
+  "cert": "9518296",
+  "variant_tag": "Ball-In-Hand",
+  "key_notes": [
+   "Ball in Hand variation (dribbling photo); unnumbered",
+   "UConn Huskies forward"
+  ]
+ },
+ "listing": {
+  "title": "2024 Panini NIL UConn Sarah Strong Ball in Hand SGC 9.5 MT+ Huskies NNO"
+ },
+ "photos": [
+  "SGC-9518296-1.jpg",
+  "SGC-9518296-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-21",
+   "event": "ingested",
+   "lot": "lot-2026-12-21-strong-fudd-39"
+  }
+ ]
+}

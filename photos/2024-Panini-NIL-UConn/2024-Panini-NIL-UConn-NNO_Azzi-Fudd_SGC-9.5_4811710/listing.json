@@ -1,0 +1,47 @@
+{
+ "sku": "SGC-4811710",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-21-strong-fudd-39",
+ "item": {
+  "sport": "Basketball",
+  "autographed": false,
+  "parallel": "[Base]",
+  "features": [],
+  "player": "Azzi Fudd",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "team": [
+   "UConn Huskies"
+  ],
+  "manufacturer": "Panini",
+  "series": "2024 Panini NIL UConn",
+  "set": "2024 Panini NIL UConn",
+  "season": "2024-25",
+  "year": "2024",
+  "issue": "NNO",
+  "grader": "SGC",
+  "grade": "9.5",
+  "cert": "4811710",
+  "variant_tag": null,
+  "key_notes": [
+   "2024 Panini University of Connecticut set; card is unnumbered (label: 2024 Panini NIL UConn Azzi Fudd)",
+   "College card from her UConn Huskies career; 2026 WNBA No. 1 overall pick, Dallas Wings"
+  ]
+ },
+ "listing": {
+  "title": "2024 Panini NIL UConn Azzi Fudd SGC 9.5 MT+ Huskies NNO"
+ },
+ "photos": [
+  "SGC-4811710-1.jpg",
+  "SGC-4811710-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-21",
+   "event": "ingested",
+   "lot": "lot-2026-12-21-strong-fudd-39"
+  }
+ ]
+}

@@ -1,0 +1,49 @@
+{
+ "sku": "SGC-9160935",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-21-strong-fudd-39",
+ "item": {
+  "sport": "Basketball",
+  "autographed": false,
+  "parallel": "[Base]",
+  "features": [
+   "Insert"
+  ],
+  "player": "Azzi Fudd",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "team": [
+   "UConn Huskies"
+  ],
+  "manufacturer": "ONIT Athlete",
+  "series": "2023-24 ONIT UConn",
+  "set": "2023-24 ONIT UConn Women's Basketball",
+  "season": "2023-24",
+  "year": "2024",
+  "issue": "28",
+  "grader": "SGC",
+  "grade": "9.5",
+  "cert": "9160935",
+  "variant_tag": "Icon-Series",
+  "key_notes": [
+   "Icon Series design (label reads #28 Azzi Fudd)",
+   "College card from her UConn Huskies career; 2026 WNBA No. 1 overall pick, Dallas Wings"
+  ]
+ },
+ "listing": {
+  "title": "2023-24 ONIT UConn #28 Azzi Fudd Icon Series SGC 9.5 MT+ Dallas Wings"
+ },
+ "photos": [
+  "SGC-9160935-1.jpg",
+  "SGC-9160935-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-21",
+   "event": "ingested",
+   "lot": "lot-2026-12-21-strong-fudd-39"
+  }
+ ]
+}

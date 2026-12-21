@@ -1,0 +1,51 @@
+{
+ "sku": "SGC-6911415",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-21-strong-fudd-39",
+ "item": {
+  "sport": "Basketball",
+  "autographed": false,
+  "parallel": "Purple Lava Refractor",
+  "features": [
+   "Parallel/Variety",
+   "Refractor",
+   "Rookie"
+  ],
+  "player": "Sarah Strong",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "team": [
+   "UConn Huskies"
+  ],
+  "manufacturer": "Bowman",
+  "series": "2024-25 Bowman U Chrome",
+  "set": "2024-25 Bowman University Chrome",
+  "season": "2024-25",
+  "year": "2025",
+  "issue": "62",
+  "grader": "SGC",
+  "grade": "8.5",
+  "cert": "6911415",
+  "variant_tag": "Purple-Lava-Refractor",
+  "key_notes": [
+   "Purple Lava Refractor parallel",
+   "1st Bowman card; UConn Huskies forward"
+  ]
+ },
+ "listing": {
+  "title": "2024-25 Bowman U Chrome #62 Sarah Strong 1st Purple Lava Refractor SGC 8.5"
+ },
+ "photos": [
+  "SGC-6911415-1.jpg",
+  "SGC-6911415-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-21",
+   "event": "ingested",
+   "lot": "lot-2026-12-21-strong-fudd-39"
+  }
+ ]
+}

@@ -1,0 +1,53 @@
+{
+ "sku": "PSA-110068475",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-21-strong-fudd-39",
+ "item": {
+  "sport": "Basketball",
+  "autographed": true,
+  "parallel": "McDonald's Logo Refractor",
+  "features": [
+   "Autographed",
+   "Parallel/Variety",
+   "Refractor"
+  ],
+  "player": "Sarah Strong",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "team": [
+   "UConn Huskies"
+  ],
+  "manufacturer": "Topps",
+  "series": "2024 Topps Chrome McDonald's All American",
+  "set": "2024 Topps Chrome McDonald's All American",
+  "season": "2024",
+  "year": "2024",
+  "issue": "60",
+  "grader": "PSA",
+  "grade": "10",
+  "cert": "110068475",
+  "variant_tag": "Auto-McDonalds-Logo-Refractor",
+  "key_notes": [
+   "Chrome Autograph, McDonald's Logo Refractor parallel, on-card Topps certified autograph",
+   "2024 McDonald's All American Game co-MVP; No. 1 recruit, UConn"
+  ]
+ },
+ "listing": {
+  "title": "2024 Topps Chrome McDonald's AA #60 Sarah Strong Auto Logo Refractor PSA 10"
+ },
+ "photos": [
+  "PSA-110068475-1.jpg",
+  "PSA-110068475-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [
+  "serial number on the card looks like 11/25 but is not readable in the photo; ask the seller"
+ ],
+ "history": [
+  {
+   "date": "2026-12-21",
+   "event": "ingested",
+   "lot": "lot-2026-12-21-strong-fudd-39"
+  }
+ ]
+}

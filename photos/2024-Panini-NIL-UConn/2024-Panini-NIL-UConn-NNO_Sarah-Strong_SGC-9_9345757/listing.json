@@ -1,0 +1,47 @@
+{
+ "sku": "SGC-9345757",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-21-strong-fudd-39",
+ "item": {
+  "sport": "Basketball",
+  "autographed": false,
+  "parallel": "[Base]",
+  "features": [],
+  "player": "Sarah Strong",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "team": [
+   "UConn Huskies"
+  ],
+  "manufacturer": "Panini",
+  "series": "2024 Panini NIL UConn",
+  "set": "2024 Panini NIL UConn",
+  "season": "2024-25",
+  "year": "2024",
+  "issue": "NNO",
+  "grader": "SGC",
+  "grade": "9",
+  "cert": "9345757",
+  "variant_tag": null,
+  "key_notes": [
+   "2024 Panini University of Connecticut set; card is unnumbered",
+   "UConn Huskies forward"
+  ]
+ },
+ "listing": {
+  "title": "2024 Panini NIL UConn Sarah Strong SGC 9 Mint Huskies NNO"
+ },
+ "photos": [
+  "SGC-9345757-1.jpg",
+  "SGC-9345757-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-21",
+   "event": "ingested",
+   "lot": "lot-2026-12-21-strong-fudd-39"
+  }
+ ]
+}
