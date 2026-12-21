@@ -1,7 +1,7 @@
 {
  "sku": "SGC-8237457",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-21-strong-fudd-39",
  "item": {
   "sport": "Basketball",
@@ -40,7 +40,9 @@
   "proposed": 44.99,
   "confidence": "low",
   "basis": "PSA 10 base #62 high sale $40 (Oct 29) x1.2 x0.95; lowest live PSA 10 $54; Dec PSA 10 sales $8-15 (eBay sold/live, Dec 21 2026; 130point not reached)",
-  "proposed_at": "2026-12-21"
+  "proposed_at": "2026-12-21",
+  "final": 59.99,
+  "approved_at": "2026-12-21"
  },
  "needs_review": [],
  "history": [
@@ -58,6 +60,11 @@
    "date": "2026-12-21",
    "event": "price_proposed",
    "price": 44.99
+  },
+  {
+   "date": "2026-12-21",
+   "event": "price_approved",
+   "price": 59.99
   }
  ]
 }

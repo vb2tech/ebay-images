@@ -1,7 +1,7 @@
 {
  "sku": "SGC-9142781",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-21-strong-fudd-39",
  "item": {
   "sport": "Basketball",
@@ -38,7 +38,9 @@
   "proposed": 12.99,
   "confidence": "low",
   "basis": "#10 base PSA 9 live $20 (eBay sold/live, Dec 21 2026; 130point not reached)",
-  "proposed_at": "2026-12-21"
+  "proposed_at": "2026-12-21",
+  "final": 19.99,
+  "approved_at": "2026-12-21"
  },
  "needs_review": [],
  "history": [
@@ -61,6 +63,11 @@
    "date": "2026-12-21",
    "event": "seller_decision",
    "note": "list as the slab label reads (base), not Raywave"
+  },
+  {
+   "date": "2026-12-21",
+   "event": "price_approved",
+   "price": 19.99
   }
  ]
 }

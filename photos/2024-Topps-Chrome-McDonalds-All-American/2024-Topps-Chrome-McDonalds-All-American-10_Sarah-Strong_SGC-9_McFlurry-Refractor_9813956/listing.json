@@ -1,7 +1,7 @@
 {
  "sku": "SGC-9813956",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-21-strong-fudd-39",
  "item": {
   "sport": "Basketball",
@@ -42,7 +42,9 @@
   "proposed": 39.99,
   "confidence": "low",
   "basis": "McFlurry SGC 10 live $60, PSA 10 live $99 (eBay sold/live, Dec 21 2026; 130point not reached)",
-  "proposed_at": "2026-12-21"
+  "proposed_at": "2026-12-21",
+  "final": 54.99,
+  "approved_at": "2026-12-21"
  },
  "needs_review": [],
  "history": [
@@ -60,6 +62,11 @@
    "date": "2026-12-21",
    "event": "price_proposed",
    "price": 39.99
+  },
+  {
+   "date": "2026-12-21",
+   "event": "price_approved",
+   "price": 54.99
   }
  ]
 }

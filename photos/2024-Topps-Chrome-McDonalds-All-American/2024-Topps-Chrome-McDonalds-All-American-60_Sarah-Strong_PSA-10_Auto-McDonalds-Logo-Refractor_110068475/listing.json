@@ -1,7 +1,7 @@
 {
  "sku": "PSA-110068475",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-21-strong-fudd-39",
  "item": {
   "sport": "Basketball",
@@ -44,7 +44,9 @@
   "proposed": 499.99,
   "confidence": "medium",
   "basis": "Logo Refractor Auto /75 PSA 10 live $500 (another copy, 68/75); sold $154 (Sep 24); SGC 10 live $180-315 (eBay sold/live, Dec 21 2026; 130point not reached)",
-  "proposed_at": "2026-12-21"
+  "proposed_at": "2026-12-21",
+  "final": 499.99,
+  "approved_at": "2026-12-21"
  },
  "needs_review": [],
  "history": [
@@ -72,6 +74,11 @@
    "date": "2026-12-21",
    "event": "serial_corrected",
    "note": "seller: serial is 47/75 (not 11/75)"
+  },
+  {
+   "date": "2026-12-21",
+   "event": "price_approved",
+   "price": 499.99
   }
  ]
 }
