@@ -65,5 +65,33 @@
    "event": "price_approved",
    "price": 49.99
   }
- ]
+ ],
+ "photo_checks": {
+  "SGC-4811710-1.jpg": {
+   "fp": "8972285b6f294ac558416b096c886b8866286e2a626a208aac12ae52ba52a30a",
+   "date": "2026-12-21",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2024 Panini NIL UConn",
+    "issue": "NNO",
+    "grade": "9.5",
+    "cert": "4811710"
+   }
+  },
+  "SGC-4811710-2.jpg": {
+   "fp": "984e204b68eb688b594959c94808c02aef2aef2aeb2aa08aa002e0c2a062a11a",
+   "date": "2026-12-21",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2024 Panini NIL UConn",
+    "issue": "NNO",
+    "grade": "9.5",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
 }

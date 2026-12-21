@@ -68,5 +68,33 @@
    "event": "price_approved",
    "price": 39.99
   }
- ]
+ ],
+ "photo_checks": {
+  "SGC-0311291-1.jpg": {
+   "fp": "8966a46a6992ad92e938e93ae99aad4aad4aa9aaac82af1abe92ba12b812a12e",
+   "date": "2026-12-21",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2024 Topps Chrome McDonald's All American",
+    "issue": "60",
+    "grade": "8.5",
+    "cert": "0311291"
+   }
+  },
+  "SGC-0311291-2.jpg": {
+   "fp": "897a210b68cb62fb6b49694b6a8b60ca601a21122502a322a0d2a4c2a022a122",
+   "date": "2026-12-21",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2024 Topps Chrome McDonald's All American",
+    "issue": "60",
+    "grade": "8.5",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
 }

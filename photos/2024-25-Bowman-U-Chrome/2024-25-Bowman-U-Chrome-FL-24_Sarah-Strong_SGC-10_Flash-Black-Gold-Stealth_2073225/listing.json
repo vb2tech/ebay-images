@@ -70,5 +70,33 @@
    "event": "price_approved",
    "price": 134.99
   }
- ]
+ ],
+ "photo_checks": {
+  "SGC-2073225-1.jpg": {
+   "fp": "a92e307370e36e8260aa66b26e12665a6a422c5a298a258228822c022c929b4e",
+   "date": "2026-12-21",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2024-25 Bowman U Chrome",
+    "issue": "FL-24",
+    "grade": "10",
+    "cert": "2073225"
+   }
+  },
+  "SGC-2073225-2.jpg": {
+   "fp": "912ba04ba293e821f8e160616aa1f8a1b979b2f3aee3b6faa012a0c2a002b122",
+   "date": "2026-12-21",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2024-25 Bowman U Chrome",
+    "issue": "FL-24",
+    "grade": "10",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
 }

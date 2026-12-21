@@ -68,5 +68,33 @@
    "event": "price_approved",
    "price": 134.99
   }
- ]
+ ],
+ "photo_checks": {
+  "SGC-4937416-1.jpg": {
+   "fp": "a6ca2263622932b335936f9333923392af8aab1ab412b092a982a612b6128236",
+   "date": "2026-12-21",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2024-25 Bowman U Now",
+    "issue": "96",
+    "grade": "10",
+    "cert": "4937416"
+   }
+  },
+  "SGC-4937416-2.jpg": {
+   "fp": "b1f01dfa7e2761e46966fca4c0a448a5cce549c4484cd6ccd6ec7b9936789630",
+   "date": "2026-12-21",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2024-25 Bowman U Now",
+    "issue": "96",
+    "grade": "10",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
 }

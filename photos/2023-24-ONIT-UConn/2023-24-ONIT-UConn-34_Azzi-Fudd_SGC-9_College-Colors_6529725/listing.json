@@ -67,5 +67,33 @@
    "event": "price_approved",
    "price": 44.99
   }
- ]
+ ],
+ "photo_checks": {
+  "SGC-6529725-1.jpg": {
+   "fp": "891a2033648b2283bab3b3a3a323ba93bc79b569accbbffbb823bc13b41a890a",
+   "date": "2026-12-21",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2023-24 ONIT UConn",
+    "issue": "34",
+    "grade": "9",
+    "cert": "6529725"
+   }
+  },
+  "SGC-6529725-2.jpg": {
+   "fp": "a24a28032003a103a113a13b88a399eb84db865b8f3bb933b043b4c2b022d122",
+   "date": "2026-12-21",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "cert unreadable; series, issue and grade match",
+   "label": {
+    "title": "2023-24 ONIT UConn",
+    "issue": "34",
+    "grade": "9",
+    "cert": "UNREADABLE"
+   }
+  }
+ }
 }
