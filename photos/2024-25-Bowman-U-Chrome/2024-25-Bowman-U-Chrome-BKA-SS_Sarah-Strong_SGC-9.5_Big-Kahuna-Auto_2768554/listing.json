@@ -43,7 +43,7 @@
   "confidence": "low",
   "basis": "Big Kahuna Auto PSA 10 sold $625 (Oct 21, BO), PSA 9 sold $179 (Nov 7); live PSA 9 $270 (eBay sold/live, Dec 21 2026; 130point not reached)",
   "proposed_at": "2026-12-21",
-  "final": 349.99,
+  "final": 474.99,
   "approved_at": "2026-12-21"
  },
  "needs_review": [],
@@ -67,6 +67,11 @@
    "date": "2026-12-21",
    "event": "price_approved",
    "price": 349.99
+  },
+  {
+   "date": "2026-12-21",
+   "event": "price_approved",
+   "price": 474.99
   }
  ]
 }
