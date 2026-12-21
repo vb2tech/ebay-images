@@ -83,6 +83,19 @@
    "event": "exported",
    "batch": "2026-12-21_cards-261328_raw-list20",
    "action": "Add"
+  },
+  {
+   "date": "2026-12-21",
+   "event": "quantity_changed",
+   "from": 10,
+   "to": 8,
+   "note": "seller: 8 copies of the #103 Silver Prizm"
+  },
+  {
+   "date": "2026-12-21",
+   "event": "exported",
+   "batch": "2026-12-21_cards-261328_raw-list20",
+   "action": "Add"
   }
  ],
  "photo_checks": {
@@ -113,5 +126,5 @@
    }
   }
  },
- "quantity": 10
+ "quantity": 8
 }

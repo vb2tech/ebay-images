@@ -107,7 +107,7 @@ footer{font-size:13px;color:var(--mute)}
   <div class="eyebrow">Ebay Listing creation · project map</div>
   <h1>eBay Listing Ecosystem</h1>
   <p class="lede">Photos of graded comics and sports cards go in; a validated eBay bulk upload file comes out. This page lists every skill, what each new chat can reach, where item data lives, and what's still open. It's updated whenever the pipeline changes.</p>
-  <div class="meta"><span>Version <span class="mono">0.29</span></span><span>Updated <span class="mono">2026-12-21</span></span><span>Repo <span class="mono">vb2tech/ebay-images</span></span></div>
+  <div class="meta"><span>Version <span class="mono">0.30</span></span><span>Updated <span class="mono">2026-12-21</span></span><span>Repo <span class="mono">vb2tech/ebay-images</span></span></div>
 </header>
 
 <div class="stats" aria-label="Current numbers">
@@ -237,7 +237,7 @@ footer{font-size:13px;color:var(--mute)}
       <li><span class="chip idle">Claude</span><div>Teach the validator eBay's drafts CSV layout (it currently applies live-listing rules to it).</div></li>
       <li><span class="chip warn">You</span><div>Finish and publish the 101 comic drafts in Seller Hub → Listings → Drafts (location Hartford, CT and shipping weren't in the drafts file). Delete any older drafts of the 18 re-uploaded books, which show the wrong photos.</div></li>
       <li><span class="chip warn">You</span><div>Send costs for RAW-261220-14..32, a price for the 35-copy #103 WNBA Logo listing (RAW-261220-13, $10.99 proposed); then the approval sheet and upload file follow.</div></li>
-      <li><span class="chip warn">You</span><div>Upload batch <code>2026-12-21_cards-261328_raw-list20</code> (20 raw Amoore listings, 232 cards; live on upload) and send eBay's results file. Upload batch <code>2026-12-19_cards-261328_raw12</code> (12 raw Georgia Amoore rookies, $960.88; live on upload) and send eBay's results file.</div></li>
+      <li><span class="chip warn">You</span><div>Upload batch <code>2026-12-21_cards-261328_raw-list20</code> (20 raw Amoore listings, 230 cards; live on upload) and send eBay's results file. Upload batch <code>2026-12-19_cards-261328_raw12</code> (12 raw Georgia Amoore rookies, $960.88; live on upload) and send eBay's results file.</div></li>
       <li><span class="chip warn">You</span><div>Send the <b>cert number</b> for Avengers #221 (CGC 4.0) so it can join the next batch.</div></li>
       <li><span class="chip ok">Answered</span><div>Item location is always <b>Hartford, CT</b> (set in <code>listing_defaults.json</code>).</div></li>
       <li><span class="chip ok">Answered</span><div>eBay does <b>not</b> accept <code>Draft</code> in this category template (BAF.Error.5).</div></li>
@@ -264,6 +264,7 @@ footer{font-size:13px;color:var(--mute)}
 <section class="slab" aria-labelledby="log-h">
   <div class="band"><h2 id="log-h">Changelog</h2><span class="tag">newest first</span></div>
   <div class="body log">
+    <div><time>2026-12-21</time><span>Seller set the #103 Silver Prizm (RAW-261220-25) to <b>8 copies</b> (was 10). <code>2026-12-21_cards-261328_raw-list20</code> rebuilt in place: 20 listings, 230 cards, $1,196.20 if all sell; strict PASS, 0 errors, 0 warnings, 37 photos verified; preview updated.</span></div>
     <div><time>2026-12-21</time><span>Seller set the #103 base (RAW-261220-16) to <b>8 copies</b>. Raw list rebuilt as <code>2026-12-21_cards-261328_raw-list20</code> (replaces the 2026-12-20 raw-list20, which was not uploaded): 20 listings, 232 cards, $1,207.18 if all sell; strict PASS, 0 errors, 0 warnings, 37 photos verified. Preview filed in "eBay listing previews".</span></div>
     <div><time>2026-12-21</time><span><b>Preview page is now a standard step</b>: every batch that passes gets a preview of all its listings (photos, title, price, quantity, condition, description, item specifics, totals and status), built by <code>tools/build_preview.py</code> and filed in the artifact folder <b>eBay listing previews</b>; its link is saved as <code>preview_url</code> in the batch manifest. Previews made for the two batches waiting for upload: <code>raw-list20</code> and <code>raw12</code>.</span></div>
     <div><time>2026-12-20</time><span>Raw list rebuilt before upload as <code>2026-12-20_cards-261328_raw-list20</code> (replaces raw-list19, which was not uploaded): added RAW-261220-33 #140 Variation Silver Prizm (qty 10, $5.49) and raised #25 #103 Silver Prizm to qty 10 (the seller's 9 extra copies; one listing, since eBay does not allow identical duplicate listings). 20 listings, 225 cards: strict PASS, 0 errors, 0 warnings.</span></div>

@@ -83,6 +83,12 @@
    "event": "exported",
    "batch": "2026-12-21_cards-261328_raw-list20",
    "action": "Add"
+  },
+  {
+   "date": "2026-12-21",
+   "event": "exported",
+   "batch": "2026-12-21_cards-261328_raw-list20",
+   "action": "Add"
   }
  ],
  "photo_checks": {
