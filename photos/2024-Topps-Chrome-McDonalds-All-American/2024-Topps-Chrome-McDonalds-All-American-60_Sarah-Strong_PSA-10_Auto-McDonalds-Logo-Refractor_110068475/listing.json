@@ -29,7 +29,7 @@
   "cert": "110068475",
   "variant_tag": "Auto-McDonalds-Logo-Refractor",
   "key_notes": [
-   "Chrome Autograph, McDonald's Logo Refractor parallel serial numbered 11/75, on-card Topps certified autograph signed with her jersey number #21",
+   "Chrome Autograph, McDonald's Logo Refractor parallel serial numbered 47/75, on-card Topps certified autograph signed with her jersey number #21",
    "2024 McDonald's All American Game co-MVP; No. 1 recruit, UConn"
   ]
  },
@@ -67,6 +67,11 @@
    "date": "2026-12-21",
    "event": "serial_confirmed",
    "note": "stamped 11/75 top right; '#21' by the signature is her jersey number"
+  },
+  {
+   "date": "2026-12-21",
+   "event": "serial_corrected",
+   "note": "seller: serial is 47/75 (not 11/75)"
   }
  ]
 }
