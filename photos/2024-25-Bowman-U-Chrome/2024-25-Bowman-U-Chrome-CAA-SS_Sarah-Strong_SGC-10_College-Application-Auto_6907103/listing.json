@@ -38,13 +38,28 @@
   "SGC-6907103-1.jpg",
   "SGC-6907103-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 299.99,
+  "confidence": "low",
+  "basis": "College Application Auto PSA 10 sold $250 (Oct 4) x1.2 x0.95 = $285; dual-10 premium (eBay sold/live, Dec 21 2026; 130point not reached)",
+  "proposed_at": "2026-12-21"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-21",
    "event": "ingested",
    "lot": "lot-2026-12-21-strong-fudd-39"
+  },
+  {
+   "date": "2026-12-21",
+   "event": "price_proposed",
+   "price": 299.99
+  },
+  {
+   "date": "2026-12-21",
+   "event": "price_proposed",
+   "price": 299.99
   }
  ]
 }

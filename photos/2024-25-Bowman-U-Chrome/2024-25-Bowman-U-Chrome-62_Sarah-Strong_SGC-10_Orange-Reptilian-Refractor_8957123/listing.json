@@ -39,13 +39,28 @@
   "SGC-8957123-1.jpg",
   "SGC-8957123-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 289.99,
+  "confidence": "low",
+  "basis": "no Orange Reptilian /25 comps; #62 Gold /50 PSA 10 sold $256 (Dec 11), True Green /99 PSA 10 $200 (eBay sold/live, Dec 21 2026; 130point not reached)",
+  "proposed_at": "2026-12-21"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-21",
    "event": "ingested",
    "lot": "lot-2026-12-21-strong-fudd-39"
+  },
+  {
+   "date": "2026-12-21",
+   "event": "price_proposed",
+   "price": 289.99
+  },
+  {
+   "date": "2026-12-21",
+   "event": "price_proposed",
+   "price": 289.99
   }
  ]
 }

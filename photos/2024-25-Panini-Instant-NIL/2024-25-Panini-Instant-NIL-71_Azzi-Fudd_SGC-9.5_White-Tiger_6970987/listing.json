@@ -38,13 +38,28 @@
   "SGC-6970987-1.jpg",
   "SGC-6970987-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 179.99,
+  "confidence": "low",
+  "basis": "own White Tiger 5/5 SGC 10 listed $209.99; Instant 71 /97 PSA 10 sold $104 (eBay sold/live, Dec 21 2026; 130point not reached)",
+  "proposed_at": "2026-12-21"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-21",
    "event": "ingested",
    "lot": "lot-2026-12-21-strong-fudd-39"
+  },
+  {
+   "date": "2026-12-21",
+   "event": "price_proposed",
+   "price": 179.99
+  },
+  {
+   "date": "2026-12-21",
+   "event": "price_proposed",
+   "price": 179.99
   }
  ]
 }

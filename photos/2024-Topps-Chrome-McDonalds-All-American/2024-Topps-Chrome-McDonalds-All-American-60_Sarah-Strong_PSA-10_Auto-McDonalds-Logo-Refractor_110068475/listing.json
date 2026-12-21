@@ -39,7 +39,12 @@
   "PSA-110068475-1.jpg",
   "PSA-110068475-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 499.99,
+  "confidence": "medium",
+  "basis": "Logo Refractor Auto /75 PSA 10 live $500 (68/75); sold $154 (Sep 24); SGC 10 live $180-315 (eBay sold/live, Dec 21 2026; 130point not reached)",
+  "proposed_at": "2026-12-21"
+ },
  "needs_review": [
   "serial number on the card looks like 11/25 but is not readable in the photo; ask the seller"
  ],
@@ -48,6 +53,16 @@
    "date": "2026-12-21",
    "event": "ingested",
    "lot": "lot-2026-12-21-strong-fudd-39"
+  },
+  {
+   "date": "2026-12-21",
+   "event": "price_proposed",
+   "price": 499.99
+  },
+  {
+   "date": "2026-12-21",
+   "event": "price_proposed",
+   "price": 499.99
   }
  ]
 }

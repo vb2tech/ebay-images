@@ -38,13 +38,28 @@
   "SGC-1791643-1.jpg",
   "SGC-1791643-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 39.99,
+  "confidence": "low",
+  "basis": "Blue Lava /75 PSA 9 live $85; no Blue Raywave comps (eBay sold/live, Dec 21 2026; 130point not reached)",
+  "proposed_at": "2026-12-21"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-21",
    "event": "ingested",
    "lot": "lot-2026-12-21-strong-fudd-39"
+  },
+  {
+   "date": "2026-12-21",
+   "event": "price_proposed",
+   "price": 39.99
+  },
+  {
+   "date": "2026-12-21",
+   "event": "price_proposed",
+   "price": 39.99
   }
  ]
 }

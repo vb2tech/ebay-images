@@ -36,13 +36,28 @@
   "SGC-3968097-1.jpg",
   "SGC-3968097-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 24.99,
+  "confidence": "low",
+  "basis": "no SGC 9.5 comps; PSA 9 base sold $15, PSA 10 high $40 (eBay sold/live, Dec 21 2026; 130point not reached)",
+  "proposed_at": "2026-12-21"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-21",
    "event": "ingested",
    "lot": "lot-2026-12-21-strong-fudd-39"
+  },
+  {
+   "date": "2026-12-21",
+   "event": "price_proposed",
+   "price": 24.99
+  },
+  {
+   "date": "2026-12-21",
+   "event": "price_proposed",
+   "price": 24.99
   }
  ]
 }

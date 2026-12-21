@@ -39,13 +39,28 @@
   "SGC-1975035-1.jpg",
   "SGC-1975035-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 34.99,
+  "confidence": "low",
+  "basis": "Green Shimmer SGC 10 sold $11.50 (auction Nov 19); PSA 10 sold $19-40; live SGC 10 $100 (eBay sold/live, Dec 21 2026; 130point not reached)",
+  "proposed_at": "2026-12-21"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-21",
    "event": "ingested",
    "lot": "lot-2026-12-21-strong-fudd-39"
+  },
+  {
+   "date": "2026-12-21",
+   "event": "price_proposed",
+   "price": 34.99
+  },
+  {
+   "date": "2026-12-21",
+   "event": "price_proposed",
+   "price": 34.99
   }
  ]
 }

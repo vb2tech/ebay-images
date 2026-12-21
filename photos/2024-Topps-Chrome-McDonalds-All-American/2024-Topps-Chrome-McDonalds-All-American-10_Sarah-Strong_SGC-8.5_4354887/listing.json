@@ -34,13 +34,28 @@
   "SGC-4354887-1.jpg",
   "SGC-4354887-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 19.99,
+  "confidence": "low",
+  "basis": "#10 base PSA 9 live $20; McDonald's Refractor PSA 10 sold $42 (Dec 5) (eBay sold/live, Dec 21 2026; 130point not reached)",
+  "proposed_at": "2026-12-21"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-21",
    "event": "ingested",
    "lot": "lot-2026-12-21-strong-fudd-39"
+  },
+  {
+   "date": "2026-12-21",
+   "event": "price_proposed",
+   "price": 19.99
+  },
+  {
+   "date": "2026-12-21",
+   "event": "price_proposed",
+   "price": 19.99
   }
  ]
 }

@@ -39,13 +39,28 @@
   "SGC-2632071-1.jpg",
   "SGC-2632071-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 89.99,
+  "confidence": "low",
+  "basis": "Gold /50: Drive Thru Gold /50 PSA 9 sold $25, PSA 10 live $135 (eBay sold/live, Dec 21 2026; 130point not reached)",
+  "proposed_at": "2026-12-21"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-21",
    "event": "ingested",
    "lot": "lot-2026-12-21-strong-fudd-39"
+  },
+  {
+   "date": "2026-12-21",
+   "event": "price_proposed",
+   "price": 89.99
+  },
+  {
+   "date": "2026-12-21",
+   "event": "price_proposed",
+   "price": 89.99
   }
  ]
 }
