@@ -130,5 +130,30 @@
  ],
  "shipping_profile": "(legacy columns)",
  "schedule_gmt": null,
- "preview_url": "https://claude.ai/artifact/CUfne5p4UwKd6nPdHrvz68"
+ "preview_url": "https://claude.ai/artifact/CUfne5p4UwKd6nPdHrvz68",
+ "uploaded": [
+  "RAW-261220-28",
+  "RAW-261220-24",
+  "RAW-261220-16",
+  "RAW-261220-14",
+  "RAW-261220-30",
+  "RAW-261220-15",
+  "RAW-261220-17",
+  "RAW-261220-25",
+  "RAW-261220-13",
+  "RAW-261220-19",
+  "RAW-261220-18",
+  "RAW-261220-23",
+  "RAW-261220-21",
+  "RAW-261220-20",
+  "RAW-261220-33",
+  "RAW-261220-22",
+  "RAW-261220-27",
+  "RAW-261220-26",
+  "RAW-261220-31",
+  "RAW-261220-32"
+ ],
+ "failed": [],
+ "confirmed_at": "2026-12-21",
+ "upload_note": "eBay Seller Hub upload report: Completed, Dec 21 2026 10:07am PST"
 }

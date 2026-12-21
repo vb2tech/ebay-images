@@ -1,7 +1,7 @@
 {
  "sku": "RAW-261220-27",
  "template": "cards-261328",
- "status": "exported",
+ "status": "uploaded",
  "lot": "lot-2026-12-20-raw-amoore-mixed-8",
  "item": {
   "sport": "Basketball",
@@ -88,6 +88,12 @@
    "event": "exported",
    "batch": "2026-12-21_cards-261328_raw-list20",
    "action": "Add"
+  },
+  {
+   "date": "2026-12-21",
+   "event": "uploaded",
+   "batch": "2026-12-21_cards-261328_raw-list20",
+   "note": "eBay Seller Hub upload report: Completed, Dec 21 2026 10:07am PST"
   }
  ],
  "photo_checks": {
