@@ -40,9 +40,7 @@
   "basis": "#10 base PSA 9 live $20 (eBay sold/live, Dec 21 2026; 130point not reached)",
   "proposed_at": "2026-12-21"
  },
- "needs_review": [
-  "label reads base (no parallel) but the card's surface looks like a Raywave Refractor; listed as the label says"
- ],
+ "needs_review": [],
  "history": [
   {
    "date": "2026-12-21",
@@ -58,6 +56,11 @@
    "date": "2026-12-21",
    "event": "price_proposed",
    "price": 12.99
+  },
+  {
+   "date": "2026-12-21",
+   "event": "seller_decision",
+   "note": "list as the slab label reads (base), not Raywave"
   }
  ]
 }
