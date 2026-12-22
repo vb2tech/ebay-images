@@ -26,30 +26,33 @@
    "Insert",
    "Parallel/Variety"
   ],
-  "parallel": "Holo",
+  "parallel": "Diamond",
   "key_notes": [
-   "Franchise Features insert (RC), silver diamond-pattern holo parallel",
+   "Franchise Features insert (RC), silver diamond-pattern parallel",
    "Washington Mystics"
   ],
   "insert": "Franchise Features",
-  "variant_tag": "Franchise-Features-Holo"
+  "variant_tag": "Franchise-Features-Diamond"
  },
  "listing": {
-  "title": "2025 Donruss WNBA Franchise Features #20 Georgia Amoore RC Holo Mystics"
+  "title": "2025 Donruss WNBA Franchise Features #20 Georgia Amoore RC Diamond Mystics"
  },
  "photos": [
   "RAW-261222-20-1.jpg",
   "RAW-261222-20-2.jpg"
  ],
  "pricing": {},
- "needs_review": [
-  "parallel name: silver diamond-pattern holo, confirm"
- ],
+ "needs_review": [],
  "history": [
   {
    "date": "2026-12-22",
    "event": "ingested",
    "lot": "lot-2026-12-22-raw-arnold-amoore-12"
+  },
+  {
+   "date": "2026-12-22",
+   "event": "seller_correction",
+   "note": "list parallel as Diamond, not Holo"
   }
  ]
 }
