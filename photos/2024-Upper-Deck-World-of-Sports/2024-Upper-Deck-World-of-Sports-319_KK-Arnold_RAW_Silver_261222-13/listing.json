@@ -22,32 +22,34 @@
   "set": "2024 Upper Deck World of Sports",
   "issue": "319",
   "features": [
-   "Insert",
-   "Parallel/Variety"
+   "Base Set"
   ],
-  "parallel": "Silver",
+  "parallel": "[Base]",
   "key_notes": [
-   "Prospective Talent, silver burst foil front (no autograph)",
+   "Prospective Talent #319 (World of Sports base card, silver burst foil front; no autograph)",
    "UConn Huskies guard"
   ],
-  "insert": "Prospective Talent",
-  "variant_tag": "Silver"
+  "insert": "Prospective Talent"
  },
  "listing": {
-  "title": "2024 Upper Deck World of Sports Prospective Talent #319 KK Arnold Silver UConn"
+  "title": "2024 Upper Deck World of Sports Prospective Talent #319 KK Arnold UConn"
  },
  "photos": [
-  "RAW-261222-13-1.jpg"
+  "RAW-261222-13-1.jpg",
+  "RAW-261222-13-2.jpg"
  ],
  "pricing": {},
- "needs_review": [
-  "back photo missing; card number assumed 319 (same as the auto) until the back is seen"
- ],
+ "needs_review": [],
  "history": [
   {
    "date": "2026-12-22",
    "event": "ingested",
    "lot": "lot-2026-12-22-raw-arnold-amoore-12"
+  },
+  {
+   "date": "2026-12-22",
+   "event": "back_photo_added",
+   "note": "back confirms #319, unsigned"
   }
  ]
 }
