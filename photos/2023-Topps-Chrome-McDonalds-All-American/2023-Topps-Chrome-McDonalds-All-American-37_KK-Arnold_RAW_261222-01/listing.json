@@ -63,5 +63,33 @@
    "price": 1.99
   }
  ],
- "quantity": 60
+ "quantity": 60,
+ "photo_checks": {
+  "RAW-261222-01-1.jpg": {
+   "fp": "c43ca4ceb33293329276923e933ab9bc98ecb0ceaa4ca664b66c9b749b74d4ad",
+   "date": "2026-12-22",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2023 Topps Chrome McDonald's All American KK Arnold",
+    "issue": "37",
+    "grade": "RAW",
+    "cert": ""
+   }
+  },
+  "RAW-261222-01-2.jpg": {
+   "fp": "bfffa002d4eed2dce64cd33c92f695e6b2b698bee60c98c689eea7ceb60081f3",
+   "date": "2026-12-22",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2023 Topps Chrome McDonald's All American KK Arnold",
+    "issue": "37",
+    "grade": "RAW",
+    "cert": ""
+   }
+  }
+ }
 }

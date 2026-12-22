@@ -66,5 +66,33 @@
    "price": 3.99
   }
  ],
- "quantity": 2
+ "quantity": 2,
+ "photo_checks": {
+  "RAW-261222-04-1.jpg": {
+   "fp": "807683f8d34991d891fcb0fcd1fcdcc0dce4f0e4f8d8e4ace2cce0dce9f85d08",
+   "date": "2026-12-22",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2024-25 ONIT UConn KK Arnold",
+    "issue": "CC-1",
+    "grade": "RAW",
+    "cert": ""
+   }
+  },
+  "RAW-261222-04-2.jpg": {
+   "fp": "006ed3fcf3d8d33cd9fcdffcddc4ddc45f146e146a446b1c613c60bc68f83fc1",
+   "date": "2026-12-22",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2024-25 ONIT UConn KK Arnold",
+    "issue": "CC-1",
+    "grade": "RAW",
+    "cert": ""
+   }
+  }
+ }
 }

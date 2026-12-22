@@ -69,5 +69,33 @@
    "price": 12.99
   }
  ],
- "quantity": 1
+ "quantity": 1,
+ "photo_checks": {
+  "RAW-261222-19-1.jpg": {
+   "fp": "80068038b0d0a606860ab1c28b669b1ac912f13a938ec69ec634e276e9fc539a",
+   "date": "2026-12-22",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Leaf Metal Women of Sport Georgia Amoore",
+    "issue": "QB-9",
+    "grade": "RAW",
+    "cert": ""
+   }
+  },
+  "RAW-261222-19-2.jpg": {
+   "fp": "81028746b604f3ae9f069da6d686cc0277368b2cd934d8acf48cf4dcda54d514",
+   "date": "2026-12-22",
+   "method": "label-read",
+   "result": "match",
+   "reason": "",
+   "label": {
+    "title": "2025 Leaf Metal Women of Sport Georgia Amoore",
+    "issue": "QB-9",
+    "grade": "RAW",
+    "cert": "2/3"
+   }
+  }
+ }
 }

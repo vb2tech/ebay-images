@@ -70,5 +70,33 @@
    "price": 4.99
   }
  ],
- "quantity": 2
+ "quantity": 2,
+ "photo_checks": {
+  "RAW-261222-07-1.jpg": {
+   "fp": "801ef550f8f4e25ce29cee64ec6c64fc66b864f870f8793879782cf92ed93e39",
+   "date": "2026-12-22",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2024-25 ONIT Basketball KK Arnold",
+    "issue": "P-1",
+    "grade": "RAW",
+    "cert": ""
+   }
+  },
+  "RAW-261222-07-2.jpg": {
+   "fp": "808be484d8d8e8c4ec44eb04e86c6864631c674c625c72dc70fc74e87fdc2cfc",
+   "date": "2026-12-22",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2024-25 ONIT Basketball KK Arnold",
+    "issue": "P-1",
+    "grade": "RAW",
+    "cert": ""
+   }
+  }
+ }
 }

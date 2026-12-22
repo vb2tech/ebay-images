@@ -68,5 +68,33 @@
    "price": 5.99
   }
  ],
- "quantity": 3
+ "quantity": 3,
+ "photo_checks": {
+  "RAW-261222-12-1.jpg": {
+   "fp": "a5fe92d2947aa96a994a9aca9aca9bcab25ab36ab172b97abcd6bcd6b34cc8fc",
+   "date": "2026-12-22",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Donruss WNBA Georgia Amoore",
+    "issue": "1",
+    "grade": "RAW",
+    "cert": ""
+   }
+  },
+  "RAW-261222-12-2.jpg": {
+   "fp": "890c93f6a2d6ad3aa58aa94aa332a53ab0dab35ae16aa97a9cda9cda873aa9cc",
+   "date": "2026-12-22",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2025 Donruss WNBA Georgia Amoore",
+    "issue": "1",
+    "grade": "RAW",
+    "cert": ""
+   }
+  }
+ }
 }

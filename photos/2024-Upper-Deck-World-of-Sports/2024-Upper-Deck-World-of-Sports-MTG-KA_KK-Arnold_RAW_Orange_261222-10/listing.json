@@ -66,5 +66,33 @@
    "price": 2.99
   }
  ],
- "quantity": 1
+ "quantity": 1,
+ "photo_checks": {
+  "RAW-261222-10-1.jpg": {
+   "fp": "801ed83cc61cf710f2b0f092d596d246d354d3b4f964f8d4e6b4cd14dfecffec",
+   "date": "2026-12-22",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2024 Upper Deck World of Sports KK Arnold",
+    "issue": "MTG-KA",
+    "grade": "RAW",
+    "cert": ""
+   }
+  },
+  "RAW-261222-10-2.jpg": {
+   "fp": "801ac964e965c1e9f5c8c618c248d6b8ff34b9b0b374917cf2bcf27cf188f584",
+   "date": "2026-12-22",
+   "method": "label-read",
+   "result": "match-no-cert",
+   "reason": "back of raw card: card number matches",
+   "label": {
+    "title": "2024 Upper Deck World of Sports KK Arnold",
+    "issue": "MTG-KA",
+    "grade": "RAW",
+    "cert": ""
+   }
+  }
+ }
 }
