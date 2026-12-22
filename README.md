@@ -17,7 +17,7 @@ photos/<Series>/<Series>-<issue>_<Grader>-<grade>[_<Variant>]_<cert>/<SKU>-<n>.j
 This repo also holds the tools that turn these photos into eBay bulk uploads: see [CLAUDE.md](CLAUDE.md).
 Each book folder gets a `listing.json` (item details, price, upload status). Field requirements per eBay template: [docs/templates/](docs/templates/).
 
-## Books (342)
+## Books (343)
 
 | Series | Issue | Grade | Cert | Status | Folder |
 |---|---|---|---|---|---|
@@ -218,6 +218,7 @@ Each book folder gets a `listing.json` (item details, price, upload status). Fie
 | 2025 Donruss WNBA | 96 | RAW RAW | (unreadable) | new | [2025-Donruss-WNBA-96_Georgia-Amoore_RAW_Rated-Rookie-Holo_261222-11](photos/2025-Donruss-WNBA/2025-Donruss-WNBA-96_Georgia-Amoore_RAW_Rated-Rookie-Holo_261222-11/) |
 | 2025 Donruss WNBA | 96 | RAW RAW | (unreadable) | new | [2025-Donruss-WNBA-96_Georgia-Amoore_RAW_Rated-Rookie_261222-17](photos/2025-Donruss-WNBA/2025-Donruss-WNBA-96_Georgia-Amoore_RAW_Rated-Rookie_261222-17/) |
 | 2025 Leaf Metal Women of Sport | QB-9 | RAW RAW | (unreadable) | new | [2025-Leaf-Metal-Women-of-Sport-QB-9_Georgia-Amoore_RAW_Pink_261222-19](photos/2025-Leaf-Metal-Women-of-Sport/2025-Leaf-Metal-Women-of-Sport-QB-9_Georgia-Amoore_RAW_Pink_261222-19/) |
+| 2025 Leaf Metal Women of Sport | QB-9 | RAW RAW | (unreadable) | new | [2025-Leaf-Metal-Women-of-Sport-QB-9_Georgia-Amoore_RAW_Pink_261222-21](photos/2025-Leaf-Metal-Women-of-Sport/2025-Leaf-Metal-Women-of-Sport-QB-9_Georgia-Amoore_RAW_Pink_261222-21/) |
 | 2025 Panini Impeccable WNBA | 98 | RAW RAW | (unreadable) | uploaded | [2025-Panini-Impeccable-WNBA-98_Georgia-Amoore_RAW_261219-12](photos/2025-Panini-Impeccable-WNBA/2025-Panini-Impeccable-WNBA-98_Georgia-Amoore_RAW_261219-12/) |
 | 2025 Panini Impeccable WNBA | 98 | RAW RAW | (unreadable) | uploaded | [2025-Panini-Impeccable-WNBA-98_Georgia-Amoore_RAW_Silver_261219-11](photos/2025-Panini-Impeccable-WNBA/2025-Panini-Impeccable-WNBA-98_Georgia-Amoore_RAW_Silver_261219-11/) |
 | 2025 Panini One and One WNBA | 64 | RAW RAW | (unreadable) | uploaded | [2025-Panini-One-and-One-WNBA-64_Georgia-Amoore_RAW_Purple_261219-01](photos/2025-Panini-One-and-One-WNBA/2025-Panini-One-and-One-WNBA-64_Georgia-Amoore_RAW_Purple_261219-01/) |

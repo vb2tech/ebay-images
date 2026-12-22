@@ -1,0 +1,65 @@
+{
+ "sku": "RAW-261222-21",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-22-raw-arnold-amoore-12",
+ "item": {
+  "sport": "Basketball",
+  "player": "Georgia Amoore",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "team": [
+   "Kentucky Wildcats"
+  ],
+  "manufacturer": "Leaf",
+  "season": "2025",
+  "year": "2025",
+  "grader": "RAW",
+  "grade": "RAW",
+  "card_condition": "Near mint or better",
+  "autographed": false,
+  "card_name": "Georgia Amoore",
+  "series": "2025 Leaf Metal Women of Sport",
+  "set": "2025 Leaf Metal Women of Sport",
+  "issue": "QB-9",
+  "features": [
+   "Insert",
+   "Parallel/Variety",
+   "Serial Numbered",
+   "Refractor"
+  ],
+  "parallel": "Pink",
+  "key_notes": [
+   "Hoop Queens insert, Pink refractor parallel serial numbered 1/3",
+   "Pictured with Kentucky; 2025 WNBA Draft, Washington Mystics"
+  ],
+  "insert": "Hoop Queens",
+  "variant_tag": "Pink",
+  "serial": "1/3"
+ },
+ "listing": {
+  "title": "2025 Leaf Metal Women of Sport Hoop Queens #QB-9 Georgia Amoore Pink 1/3"
+ },
+ "photos": [
+  "RAW-261222-21-1.jpg",
+  "RAW-261222-21-2.jpg"
+ ],
+ "pricing": {
+  "proposed": 12.99,
+  "confidence": "low",
+  "basis": "same card as #19 (Pink 2/3); Hoop Queens parallels sold $1.25-10, /10 Silver live $12.95 (eBay sold/live, Dec 22 2026; 130point not checked)",
+  "proposed_at": "2026-12-22"
+ },
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-22",
+   "event": "ingested",
+   "lot": "lot-2026-12-22-raw-arnold-amoore-12"
+  },
+  {
+   "date": "2026-12-22",
+   "event": "price_proposed",
+   "price": 12.99
+  }
+ ]
+}
