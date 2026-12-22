@@ -82,5 +82,22 @@
  ],
  "shipping_profile": "(legacy columns)",
  "schedule_gmt": null,
- "preview_url": "https://claude.ai/artifact/GU8r9SusvuX3EZB7vDFEhT"
+ "preview_url": "https://claude.ai/artifact/GU8r9SusvuX3EZB7vDFEhT",
+ "uploaded": [
+  "RAW-261219-12",
+  "RAW-261219-11",
+  "RAW-261219-01",
+  "RAW-261219-02",
+  "RAW-261219-03",
+  "RAW-261219-09",
+  "RAW-261219-10",
+  "RAW-261219-04",
+  "RAW-261219-05",
+  "RAW-261219-06",
+  "RAW-261219-08",
+  "RAW-261219-07"
+ ],
+ "failed": [],
+ "confirmed_at": "2026-12-22",
+ "upload_note": "Seller confirmed 2026-12-22; Seller Hub upload report shows the file uploaded Dec 19 8:22pm PST as Completed"
 }

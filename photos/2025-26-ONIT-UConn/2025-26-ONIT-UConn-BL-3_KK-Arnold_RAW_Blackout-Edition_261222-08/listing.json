@@ -1,0 +1,51 @@
+{
+ "sku": "RAW-261222-08",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-22-raw-arnold-amoore-12",
+ "item": {
+  "sport": "Basketball",
+  "player": "KK Arnold",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "team": [
+   "UConn Huskies"
+  ],
+  "manufacturer": "ONIT Athlete",
+  "season": "2025-26",
+  "year": "2025",
+  "grader": "RAW",
+  "grade": "RAW",
+  "card_condition": "Near mint or better",
+  "autographed": false,
+  "card_name": "KK Arnold",
+  "series": "2025-26 ONIT UConn",
+  "set": "2025-26 ONIT UConn Women's Basketball",
+  "issue": "BL-3",
+  "features": [
+   "Insert"
+  ],
+  "parallel": "[Base]",
+  "key_notes": [
+   "Blackout Edition (silver foil), junior season",
+   "UConn Huskies guard"
+  ],
+  "insert": "Blackout Edition",
+  "variant_tag": "Blackout-Edition"
+ },
+ "listing": {
+  "title": "2025-26 ONIT UConn Blackout Edition #BL-3 KK Arnold Huskies"
+ },
+ "photos": [
+  "RAW-261222-08-1.jpg",
+  "RAW-261222-08-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-22",
+   "event": "ingested",
+   "lot": "lot-2026-12-22-raw-arnold-amoore-12"
+  }
+ ]
+}

@@ -1,0 +1,51 @@
+{
+ "sku": "RAW-261222-06",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-22-raw-arnold-amoore-12",
+ "item": {
+  "sport": "Basketball",
+  "player": "KK Arnold",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "team": [
+   "UConn Huskies"
+  ],
+  "manufacturer": "ONIT Athlete",
+  "season": "2023-24",
+  "year": "2024",
+  "grader": "RAW",
+  "grade": "RAW",
+  "card_condition": "Near mint or better",
+  "autographed": false,
+  "card_name": "KK Arnold",
+  "series": "2023-24 ONIT UConn",
+  "set": "2023-24 ONIT UConn Women's Basketball",
+  "issue": "70",
+  "features": [
+   "Insert"
+  ],
+  "parallel": "[Base]",
+  "key_notes": [
+   "Blackout Edition (gold lettering); back reads No. 70, freshman season",
+   "UConn Huskies guard"
+  ],
+  "insert": "Blackout Edition",
+  "variant_tag": "Blackout-Edition"
+ },
+ "listing": {
+  "title": "2023-24 ONIT UConn Blackout Edition #70 KK Arnold Huskies Freshman"
+ },
+ "photos": [
+  "RAW-261222-06-1.jpg",
+  "RAW-261222-06-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-22",
+   "event": "ingested",
+   "lot": "lot-2026-12-22-raw-arnold-amoore-12"
+  }
+ ]
+}

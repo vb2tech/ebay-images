@@ -1,0 +1,51 @@
+{
+ "sku": "RAW-261222-07",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-22-raw-arnold-amoore-12",
+ "item": {
+  "sport": "Basketball",
+  "player": "KK Arnold",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "team": [
+   "UConn Huskies"
+  ],
+  "manufacturer": "ONIT Athlete",
+  "season": "2024-25",
+  "year": "2024",
+  "grader": "RAW",
+  "grade": "RAW",
+  "card_condition": "Near mint or better",
+  "autographed": false,
+  "card_name": "KK Arnold",
+  "series": "2024-25 ONIT UConn",
+  "set": "2024-25 ONIT UConn Women's Basketball",
+  "issue": "P-1",
+  "features": [
+   "Insert"
+  ],
+  "parallel": "Gold",
+  "key_notes": [
+   "Gold geometric foil front, card P-1",
+   "UConn Huskies guard"
+  ],
+  "insert": "P-1",
+  "variant_tag": "Gold"
+ },
+ "listing": {
+  "title": "2024-25 ONIT UConn #P-1 KK Arnold Gold Foil Huskies"
+ },
+ "photos": [
+  "RAW-261222-07-1.jpg",
+  "RAW-261222-07-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-22",
+   "event": "ingested",
+   "lot": "lot-2026-12-22-raw-arnold-amoore-12"
+  }
+ ]
+}

@@ -1,7 +1,7 @@
 {
  "sku": "RAW-261219-08",
  "template": "cards-261328",
- "status": "exported",
+ "status": "uploaded",
  "lot": "lot-2026-12-19-raw-amoore-12",
  "item": {
   "sport": "Basketball",
@@ -72,6 +72,12 @@
    "event": "exported",
    "batch": "2026-12-19_cards-261328_raw12",
    "action": "Add"
+  },
+  {
+   "date": "2026-12-22",
+   "event": "uploaded",
+   "batch": "2026-12-19_cards-261328_raw12",
+   "note": "Seller confirmed 2026-12-22; Seller Hub upload report shows the file uploaded Dec 19 8:22pm PST as Completed"
   }
  ],
  "photo_checks": {

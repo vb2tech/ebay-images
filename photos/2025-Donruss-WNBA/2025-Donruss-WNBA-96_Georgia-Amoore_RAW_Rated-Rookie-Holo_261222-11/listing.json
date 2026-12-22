@@ -1,0 +1,51 @@
+{
+ "sku": "RAW-261222-11",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-22-raw-arnold-amoore-12",
+ "item": {
+  "sport": "Basketball",
+  "player": "Georgia Amoore",
+  "league": "WNBA",
+  "team": [
+   "Washington Mystics"
+  ],
+  "manufacturer": "Panini",
+  "season": "2025",
+  "year": "2025",
+  "grader": "RAW",
+  "grade": "RAW",
+  "card_condition": "Near mint or better",
+  "autographed": false,
+  "card_name": "Georgia Amoore",
+  "series": "2025 Donruss WNBA",
+  "set": "2025 Donruss WNBA",
+  "issue": "96",
+  "features": [
+   "Rookie",
+   "Parallel/Variety"
+  ],
+  "parallel": "Holo",
+  "key_notes": [
+   "Rated Rookie (RC), Holo parallel",
+   "Washington Mystics"
+  ],
+  "variant_tag": "Rated-Rookie-Holo"
+ },
+ "listing": {
+  "title": "2025 Donruss WNBA #96 Georgia Amoore Rated Rookie RC Holo Mystics"
+ },
+ "photos": [
+  "RAW-261222-11-1.jpg",
+  "RAW-261222-11-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-22",
+   "event": "ingested",
+   "lot": "lot-2026-12-22-raw-arnold-amoore-12"
+  }
+ ]
+}

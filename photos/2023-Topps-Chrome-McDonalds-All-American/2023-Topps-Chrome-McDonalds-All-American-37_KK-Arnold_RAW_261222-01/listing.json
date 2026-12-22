@@ -1,0 +1,48 @@
+{
+ "sku": "RAW-261222-01",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-22-raw-arnold-amoore-12",
+ "item": {
+  "sport": "Basketball",
+  "player": "KK Arnold",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "team": [
+   "UConn Huskies"
+  ],
+  "manufacturer": "Topps",
+  "season": "2023",
+  "year": "2023",
+  "grader": "RAW",
+  "grade": "RAW",
+  "card_condition": "Near mint or better",
+  "autographed": false,
+  "card_name": "KK Arnold",
+  "series": "2023 Topps Chrome McDonald's All American",
+  "set": "2023 Topps Chrome McDonald's All American",
+  "issue": "37",
+  "features": [
+   "Base Set"
+  ],
+  "parallel": "[Base]",
+  "key_notes": [
+   "McDonald's All American Game (West), UConn Huskies guard"
+  ]
+ },
+ "listing": {
+  "title": "2023 Topps Chrome McDonald's All American #37 KK Arnold UConn Huskies"
+ },
+ "photos": [
+  "RAW-261222-01-1.jpg",
+  "RAW-261222-01-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-22",
+   "event": "ingested",
+   "lot": "lot-2026-12-22-raw-arnold-amoore-12"
+  }
+ ]
+}
