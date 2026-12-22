@@ -107,7 +107,7 @@ footer{font-size:13px;color:var(--mute)}
   <div class="eyebrow">Ebay Listing creation · project map</div>
   <h1>eBay Listing Ecosystem</h1>
   <p class="lede">Photos of graded comics and sports cards go in; a validated eBay bulk upload file comes out. This page lists every skill, what each new chat can reach, where item data lives, and what's still open. It's updated whenever the pipeline changes.</p>
-  <div class="meta"><span>Version <span class="mono">0.34</span></span><span>Updated <span class="mono">2026-12-22</span></span><span>Repo <span class="mono">vb2tech/ebay-images</span></span></div>
+  <div class="meta"><span>Version <span class="mono">0.35</span></span><span>Updated <span class="mono">2026-12-22</span></span><span>Repo <span class="mono">vb2tech/ebay-images</span></span></div>
 </header>
 
 <div class="stats" aria-label="Current numbers">
@@ -205,9 +205,9 @@ footer{font-size:13px;color:var(--mute)}
   <div class="band"><h2 id="status-h">Item status</h2><span class="tag">listing.json → status</span></div>
   <div class="body">
     <div class="track">
-      <div class="state"><b>new</b><span class="count">12</span><span>in repo, no approved price</span></div><span class="sep">→</span>
+      <div class="state"><b>new</b><span class="count">0</span><span>in repo, no approved price</span></div><span class="sep">→</span>
       <div class="state"><b>priced</b><span class="count">0</span><span>price approved</span></div><span class="sep">→</span>
-      <div class="state"><b>exported</b><span class="count">0</span><span>in an upload file</span></div><span class="sep">→</span>
+      <div class="state"><b>exported</b><span class="count">21</span><span>in an upload file</span></div><span class="sep">→</span>
       <div class="state cur"><b>uploaded</b><span class="count">321</span><span>confirmed on eBay</span></div>
       <div class="state"><b>hold · sold</b><span class="count">1</span><span>set aside or gone</span></div>
     </div>
@@ -264,6 +264,7 @@ footer{font-size:13px;color:var(--mute)}
 <section class="slab" aria-labelledby="log-h">
   <div class="band"><h2 id="log-h">Changelog</h2><span class="tag">newest first</span></div>
   <div class="body log">
+    <div><time>2026-12-22</time><span>Raw lot of 21 listings (KK Arnold and Georgia Amoore, 154 cards with quantities) priced from the seller's approval sheet ($750.46 if all sell), 42 photos trimmed and lightened, exported as <code>2026-12-22_cards-261328_raw-arnold-amoore-21</code>: strict PASS, 0 errors, photo URLs verified. Preview filed in <b>eBay listing previews</b>.</span></div>
     <div><time>2026-12-22</time><span>Seller confirmed <code>2026-12-19_cards-261328_raw12</code> uploaded (321 items on eBay, nothing waiting for upload). New raw lot <code>lot-2026-12-22-raw-arnold-amoore-12</code> ingested: 10 KK Arnold cards (Topps Chrome McDonald's All American, Upper Deck World of Sports, ONIT UConn) and 2 Georgia Amoore Donruss rookies (Rated Rookie Holo, Rookie Jersey), status <b>new</b>.</span></div>
     <div><time>2026-12-22</time><span>The seller uploaded <code>2026-12-21_cards-261328_strong-fudd-45</code> (45 graded Strong and Fudd cards); eBay's upload report shows it <b>Completed</b>. Marked uploaded: 309 items on eBay.</span></div>
     <div><time>2026-12-21</time><span><b>45 graded Sarah Strong and Azzi Fudd cards</b> (SGC and one PSA; McDonald's All American, Bowman U Chrome and Now, ONIT, Panini NIL and Instant) ingested, priced by the seller (approval sheet, $4,648.55) and exported as <code>2026-12-21_cards-261328_strong-fudd-45</code> (Add, goes live): strict PASS, 0 errors (6 warnings: identical titles for same-card copies), 90 photos trimmed by eye, lightened and verified. Comps came from eBay only (130point not reached). Costs not yet on file. Preview filed in <b>eBay listing previews</b>.</span></div>
