@@ -17,7 +17,7 @@ photos/<Series>/<Series>-<issue>_<Grader>-<grade>[_<Variant>]_<cert>/<SKU>-<n>.j
 This repo also holds the tools that turn these photos into eBay bulk uploads: see [CLAUDE.md](CLAUDE.md).
 Each book folder gets a `listing.json` (item details, price, upload status). Field requirements per eBay template: [docs/templates/](docs/templates/).
 
-## Books (334)
+## Books (342)
 
 | Series | Issue | Grade | Cert | Status | Folder |
 |---|---|---|---|---|---|
@@ -171,6 +171,10 @@ Each book folder gets a `listing.json` (item details, price, upload status). Fie
 | 2024 Topps Chrome McDonald's All American | 74 | PSA 9 | 109313172 | uploaded | [2024-Topps-Chrome-McDonalds-All-American-74_Allie-Ziebell_PSA-9_Black-Refractor_109313172](photos/2024-Topps-Chrome-McDonalds-All-American/2024-Topps-Chrome-McDonalds-All-American-74_Allie-Ziebell_PSA-9_Black-Refractor_109313172/) |
 | 2024 Topps Chrome McDonald's All American | EA-SS | SGC 9.5 | 5493436 | uploaded | [2024-Topps-Chrome-McDonalds-All-American-EA-SS_Sarah-Strong_SGC-9.5_Event-Auto_5493436](photos/2024-Topps-Chrome-McDonalds-All-American/2024-Topps-Chrome-McDonalds-All-American-EA-SS_Sarah-Strong_SGC-9.5_Event-Auto_5493436/) |
 | 2024 Topps Chrome McDonald's All American | SMS-SAR | SGC 10 | 8207702 | uploaded | [2024-Topps-Chrome-McDonalds-All-American-SMS-SAR_Sarah-Strong_SGC-10_Auto-Gold-Refractor_8207702](photos/2024-Topps-Chrome-McDonalds-All-American/2024-Topps-Chrome-McDonalds-All-American-SMS-SAR_Sarah-Strong_SGC-10_Auto-Gold-Refractor_8207702/) |
+| 2024 Upper Deck World of Sports | 319 | RAW RAW | (unreadable) | new | [2024-Upper-Deck-World-of-Sports-319_KK-Arnold_RAW_Auto_261222-14](photos/2024-Upper-Deck-World-of-Sports/2024-Upper-Deck-World-of-Sports-319_KK-Arnold_RAW_Auto_261222-14/) |
+| 2024 Upper Deck World of Sports | 319 | RAW RAW | (unreadable) | new | [2024-Upper-Deck-World-of-Sports-319_KK-Arnold_RAW_Silver_261222-13](photos/2024-Upper-Deck-World-of-Sports/2024-Upper-Deck-World-of-Sports-319_KK-Arnold_RAW_Silver_261222-13/) |
+| 2024 Upper Deck World of Sports | CC-KA | RAW RAW | (unreadable) | new | [2024-Upper-Deck-World-of-Sports-CC-KA_KK-Arnold_RAW_Clear-Competitors_261222-16](photos/2024-Upper-Deck-World-of-Sports/2024-Upper-Deck-World-of-Sports-CC-KA_KK-Arnold_RAW_Clear-Competitors_261222-16/) |
+| 2024 Upper Deck World of Sports | L-KA | RAW RAW | (unreadable) | new | [2024-Upper-Deck-World-of-Sports-L-KA_KK-Arnold_RAW_Lucidity_261222-15](photos/2024-Upper-Deck-World-of-Sports/2024-Upper-Deck-World-of-Sports-L-KA_KK-Arnold_RAW_Lucidity_261222-15/) |
 | 2024 Upper Deck World of Sports | LJ-KA | RAW RAW | (unreadable) | new | [2024-Upper-Deck-World-of-Sports-LJ-KA_KK-Arnold_RAW_Letterman-Jackets_261222-03](photos/2024-Upper-Deck-World-of-Sports/2024-Upper-Deck-World-of-Sports-LJ-KA_KK-Arnold_RAW_Letterman-Jackets_261222-03/) |
 | 2024 Upper Deck World of Sports | MTG-KA | RAW RAW | (unreadable) | new | [2024-Upper-Deck-World-of-Sports-MTG-KA_KK-Arnold_RAW_Orange_261222-10](photos/2024-Upper-Deck-World-of-Sports/2024-Upper-Deck-World-of-Sports-MTG-KA_KK-Arnold_RAW_Orange_261222-10/) |
 | 2024 Upper Deck World of Sports | MTG-KA | RAW RAW | (unreadable) | new | [2024-Upper-Deck-World-of-Sports-MTG-KA_KK-Arnold_RAW_Purple_261222-09](photos/2024-Upper-Deck-World-of-Sports/2024-Upper-Deck-World-of-Sports-MTG-KA_KK-Arnold_RAW_Purple_261222-09/) |
@@ -209,7 +213,11 @@ Each book folder gets a `listing.json` (item details, price, upload status). Fie
 | 2025 Donruss WNBA | 17 | PSA 9 | 143462585 | uploaded | [2025-Donruss-WNBA-17_Georgia-Amoore_PSA-9_Net-Marvels_143462585](photos/2025-Donruss-WNBA/2025-Donruss-WNBA-17_Georgia-Amoore_PSA-9_Net-Marvels_143462585/) |
 | 2025 Donruss WNBA | 17 | RAW RAW | (unreadable) | uploaded | [2025-Donruss-WNBA-17_Georgia-Amoore_RAW_Net-Marvels-Purple-Laser_261220-28](photos/2025-Donruss-WNBA/2025-Donruss-WNBA-17_Georgia-Amoore_RAW_Net-Marvels-Purple-Laser_261220-28/) |
 | 2025 Donruss WNBA | 17 | RAW RAW | (unreadable) | uploaded | [2025-Donruss-WNBA-17_Georgia-Amoore_RAW_Net-Marvels_261220-24](photos/2025-Donruss-WNBA/2025-Donruss-WNBA-17_Georgia-Amoore_RAW_Net-Marvels_261220-24/) |
+| 2025 Donruss WNBA | 20 | RAW RAW | (unreadable) | new | [2025-Donruss-WNBA-20_Georgia-Amoore_RAW_Franchise-Features-Holo_261222-20](photos/2025-Donruss-WNBA/2025-Donruss-WNBA-20_Georgia-Amoore_RAW_Franchise-Features-Holo_261222-20/) |
+| 2025 Donruss WNBA | 20 | RAW RAW | (unreadable) | new | [2025-Donruss-WNBA-20_Georgia-Amoore_RAW_Franchise-Features_261222-18](photos/2025-Donruss-WNBA/2025-Donruss-WNBA-20_Georgia-Amoore_RAW_Franchise-Features_261222-18/) |
 | 2025 Donruss WNBA | 96 | RAW RAW | (unreadable) | new | [2025-Donruss-WNBA-96_Georgia-Amoore_RAW_Rated-Rookie-Holo_261222-11](photos/2025-Donruss-WNBA/2025-Donruss-WNBA-96_Georgia-Amoore_RAW_Rated-Rookie-Holo_261222-11/) |
+| 2025 Donruss WNBA | 96 | RAW RAW | (unreadable) | new | [2025-Donruss-WNBA-96_Georgia-Amoore_RAW_Rated-Rookie_261222-17](photos/2025-Donruss-WNBA/2025-Donruss-WNBA-96_Georgia-Amoore_RAW_Rated-Rookie_261222-17/) |
+| 2025 Leaf Metal Women of Sport | QB-9 | RAW RAW | (unreadable) | new | [2025-Leaf-Metal-Women-of-Sport-QB-9_Georgia-Amoore_RAW_Pink_261222-19](photos/2025-Leaf-Metal-Women-of-Sport/2025-Leaf-Metal-Women-of-Sport-QB-9_Georgia-Amoore_RAW_Pink_261222-19/) |
 | 2025 Panini Impeccable WNBA | 98 | RAW RAW | (unreadable) | uploaded | [2025-Panini-Impeccable-WNBA-98_Georgia-Amoore_RAW_261219-12](photos/2025-Panini-Impeccable-WNBA/2025-Panini-Impeccable-WNBA-98_Georgia-Amoore_RAW_261219-12/) |
 | 2025 Panini Impeccable WNBA | 98 | RAW RAW | (unreadable) | uploaded | [2025-Panini-Impeccable-WNBA-98_Georgia-Amoore_RAW_Silver_261219-11](photos/2025-Panini-Impeccable-WNBA/2025-Panini-Impeccable-WNBA-98_Georgia-Amoore_RAW_Silver_261219-11/) |
 | 2025 Panini One and One WNBA | 64 | RAW RAW | (unreadable) | uploaded | [2025-Panini-One-and-One-WNBA-64_Georgia-Amoore_RAW_Purple_261219-01](photos/2025-Panini-One-and-One-WNBA/2025-Panini-One-and-One-WNBA-64_Georgia-Amoore_RAW_Purple_261219-01/) |

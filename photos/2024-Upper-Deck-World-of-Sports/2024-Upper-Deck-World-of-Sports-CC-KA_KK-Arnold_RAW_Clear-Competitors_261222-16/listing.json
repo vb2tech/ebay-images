@@ -1,0 +1,51 @@
+{
+ "sku": "RAW-261222-16",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-22-raw-arnold-amoore-12",
+ "item": {
+  "sport": "Basketball",
+  "player": "KK Arnold",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "team": [
+   "UConn Huskies"
+  ],
+  "manufacturer": "Upper Deck",
+  "season": "2024",
+  "year": "2024",
+  "grader": "RAW",
+  "grade": "RAW",
+  "card_condition": "Near mint or better",
+  "autographed": false,
+  "card_name": "KK Arnold",
+  "series": "2024 Upper Deck World of Sports",
+  "set": "2024 Upper Deck World of Sports",
+  "issue": "CC-KA",
+  "features": [
+   "Insert"
+  ],
+  "parallel": "[Base]",
+  "key_notes": [
+   "Clear Competitors acetate insert (back shows the front image reversed through the clear card)",
+   "UConn Huskies guard"
+  ],
+  "insert": "Clear Competitors",
+  "variant_tag": "Clear-Competitors"
+ },
+ "listing": {
+  "title": "2024 Upper Deck World of Sports Clear Competitors #CC-KA KK Arnold Acetate UConn"
+ },
+ "photos": [
+  "RAW-261222-16-1.jpg",
+  "RAW-261222-16-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [],
+ "history": [
+  {
+   "date": "2026-12-22",
+   "event": "ingested",
+   "lot": "lot-2026-12-22-raw-arnold-amoore-12"
+  }
+ ]
+}

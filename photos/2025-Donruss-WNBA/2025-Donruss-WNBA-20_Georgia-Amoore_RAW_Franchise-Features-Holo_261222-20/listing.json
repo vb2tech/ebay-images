@@ -1,0 +1,55 @@
+{
+ "sku": "RAW-261222-20",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-22-raw-arnold-amoore-12",
+ "item": {
+  "sport": "Basketball",
+  "player": "Georgia Amoore",
+  "league": "WNBA",
+  "team": [
+   "Washington Mystics"
+  ],
+  "manufacturer": "Panini",
+  "season": "2025",
+  "year": "2025",
+  "grader": "RAW",
+  "grade": "RAW",
+  "card_condition": "Near mint or better",
+  "autographed": false,
+  "card_name": "Georgia Amoore",
+  "series": "2025 Donruss WNBA",
+  "set": "2025 Donruss WNBA",
+  "issue": "20",
+  "features": [
+   "Rookie",
+   "Insert",
+   "Parallel/Variety"
+  ],
+  "parallel": "Holo",
+  "key_notes": [
+   "Franchise Features insert (RC), silver diamond-pattern holo parallel",
+   "Washington Mystics"
+  ],
+  "insert": "Franchise Features",
+  "variant_tag": "Franchise-Features-Holo"
+ },
+ "listing": {
+  "title": "2025 Donruss WNBA Franchise Features #20 Georgia Amoore RC Holo Mystics"
+ },
+ "photos": [
+  "RAW-261222-20-1.jpg",
+  "RAW-261222-20-2.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [
+  "parallel name: silver diamond-pattern holo, confirm"
+ ],
+ "history": [
+  {
+   "date": "2026-12-22",
+   "event": "ingested",
+   "lot": "lot-2026-12-22-raw-arnold-amoore-12"
+  }
+ ]
+}

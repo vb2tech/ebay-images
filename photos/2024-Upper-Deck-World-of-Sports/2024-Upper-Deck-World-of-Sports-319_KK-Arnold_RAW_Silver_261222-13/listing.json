@@ -1,0 +1,53 @@
+{
+ "sku": "RAW-261222-13",
+ "template": "cards-261328",
+ "status": "new",
+ "lot": "lot-2026-12-22-raw-arnold-amoore-12",
+ "item": {
+  "sport": "Basketball",
+  "player": "KK Arnold",
+  "league": "National Collegiate Athletic Association (NCAA)",
+  "team": [
+   "UConn Huskies"
+  ],
+  "manufacturer": "Upper Deck",
+  "season": "2024",
+  "year": "2024",
+  "grader": "RAW",
+  "grade": "RAW",
+  "card_condition": "Near mint or better",
+  "autographed": false,
+  "card_name": "KK Arnold",
+  "series": "2024 Upper Deck World of Sports",
+  "set": "2024 Upper Deck World of Sports",
+  "issue": "319",
+  "features": [
+   "Insert",
+   "Parallel/Variety"
+  ],
+  "parallel": "Silver",
+  "key_notes": [
+   "Prospective Talent, silver burst foil front (no autograph)",
+   "UConn Huskies guard"
+  ],
+  "insert": "Prospective Talent",
+  "variant_tag": "Silver"
+ },
+ "listing": {
+  "title": "2024 Upper Deck World of Sports Prospective Talent #319 KK Arnold Silver UConn"
+ },
+ "photos": [
+  "RAW-261222-13-1.jpg"
+ ],
+ "pricing": {},
+ "needs_review": [
+  "back photo missing; card number assumed 319 (same as the auto) until the back is seen"
+ ],
+ "history": [
+  {
+   "date": "2026-12-22",
+   "event": "ingested",
+   "lot": "lot-2026-12-22-raw-arnold-amoore-12"
+  }
+ ]
+}
