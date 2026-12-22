@@ -1,7 +1,7 @@
 {
  "sku": "SGC-8237457",
  "template": "cards-261328",
- "status": "exported",
+ "status": "uploaded",
  "lot": "lot-2026-12-21-strong-fudd-39",
  "item": {
   "sport": "Basketball",
@@ -71,6 +71,12 @@
    "event": "exported",
    "batch": "2026-12-21_cards-261328_strong-fudd-45",
    "action": "Add"
+  },
+  {
+   "date": "2026-12-22",
+   "event": "uploaded",
+   "batch": "2026-12-21_cards-261328_strong-fudd-45",
+   "note": "Seller confirmed 2026-12-22; Seller Hub upload report shows the file uploaded Dec 21 5:53pm PST as Completed"
   }
  ],
  "photo_checks": {
