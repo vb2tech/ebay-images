@@ -39,13 +39,23 @@
   "RAW-261222-11-1.jpg",
   "RAW-261222-11-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 2.99,
+  "confidence": "medium",
+  "basis": "#96 Holo sold $0.99 (Nov 15); base sells $1-1.50 (eBay sold/live, Dec 22 2026; 130point not checked)",
+  "proposed_at": "2026-12-22"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-22",
    "event": "ingested",
    "lot": "lot-2026-12-22-raw-arnold-amoore-12"
+  },
+  {
+   "date": "2026-12-22",
+   "event": "price_proposed",
+   "price": 2.99
   }
  ]
 }

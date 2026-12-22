@@ -38,7 +38,12 @@
   "RAW-261222-13-1.jpg",
   "RAW-261222-13-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 2.99,
+  "confidence": "medium",
+  "basis": "#319 Blue sold $2.18 (Sep 26) (eBay sold/live, Dec 22 2026; 130point not checked)",
+  "proposed_at": "2026-12-22"
+ },
  "needs_review": [],
  "history": [
   {
@@ -50,6 +55,11 @@
    "date": "2026-12-22",
    "event": "back_photo_added",
    "note": "back confirms #319, unsigned"
+  },
+  {
+   "date": "2026-12-22",
+   "event": "price_proposed",
+   "price": 2.99
   }
  ]
 }

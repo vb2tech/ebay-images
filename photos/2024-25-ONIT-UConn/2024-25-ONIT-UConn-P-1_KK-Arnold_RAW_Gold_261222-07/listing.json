@@ -38,7 +38,12 @@
   "RAW-261222-07-1.jpg",
   "RAW-261222-07-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 4.99,
+  "confidence": "low",
+  "basis": "no P-1 Gold comps (eBay sold/live, Dec 22 2026; 130point not checked)",
+  "proposed_at": "2026-12-22"
+ },
  "needs_review": [],
  "history": [
   {
@@ -50,6 +55,11 @@
    "date": "2026-12-22",
    "event": "seller_correction",
    "note": "card is 2024-25 ONIT Basketball #P-1 KK Arnold Gold Parallel"
+  },
+  {
+   "date": "2026-12-22",
+   "event": "price_proposed",
+   "price": 4.99
   }
  ]
 }

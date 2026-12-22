@@ -39,13 +39,23 @@
   "RAW-261222-06-1.jpg",
   "RAW-261222-06-2.jpg"
  ],
- "pricing": {},
+ "pricing": {
+  "proposed": 4.99,
+  "confidence": "low",
+  "basis": "Blackout #70 live at $4.99 (eBay sold/live, Dec 22 2026; 130point not checked)",
+  "proposed_at": "2026-12-22"
+ },
  "needs_review": [],
  "history": [
   {
    "date": "2026-12-22",
    "event": "ingested",
    "lot": "lot-2026-12-22-raw-arnold-amoore-12"
+  },
+  {
+   "date": "2026-12-22",
+   "event": "price_proposed",
+   "price": 4.99
   }
  ]
 }
