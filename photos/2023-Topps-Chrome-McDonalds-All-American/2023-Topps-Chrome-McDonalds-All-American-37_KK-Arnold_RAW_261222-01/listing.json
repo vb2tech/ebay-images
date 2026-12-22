@@ -1,7 +1,7 @@
 {
  "sku": "RAW-261222-01",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-22-raw-arnold-amoore-12",
  "item": {
   "sport": "Basketball",
@@ -27,7 +27,8 @@
   "parallel": "[Base]",
   "key_notes": [
    "McDonald's All American Game (West), UConn Huskies guard"
-  ]
+  ],
+  "footer": "Multi-quantity listing: identical copies of this card are available. You will receive one copy in the same near mint or better condition as the card pictured. Ships protected in a penny sleeve and top loader in a padded mailer."
  },
  "listing": {
   "title": "2023 Topps Chrome McDonald's All American #37 KK Arnold UConn Huskies"
@@ -40,7 +41,9 @@
   "proposed": 1.99,
   "confidence": "medium",
   "basis": "#37 base sold $1.49-1.50 (Jul, Sep) (eBay sold/live, Dec 22 2026; 130point not checked)",
-  "proposed_at": "2026-12-22"
+  "proposed_at": "2026-12-22",
+  "final": 1.99,
+  "approved_at": "2026-12-22"
  },
  "needs_review": [],
  "history": [
@@ -53,6 +56,12 @@
    "date": "2026-12-22",
    "event": "price_proposed",
    "price": 1.99
+  },
+  {
+   "date": "2026-12-22",
+   "event": "price_approved",
+   "price": 1.99
   }
- ]
+ ],
+ "quantity": 60
 }

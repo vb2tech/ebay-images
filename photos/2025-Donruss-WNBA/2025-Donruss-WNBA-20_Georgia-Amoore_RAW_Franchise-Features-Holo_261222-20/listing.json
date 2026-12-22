@@ -1,7 +1,7 @@
 {
  "sku": "RAW-261222-20",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-22-raw-arnold-amoore-12",
  "item": {
   "sport": "Basketball",
@@ -45,7 +45,9 @@
   "proposed": 3.99,
   "confidence": "low",
   "basis": "Franchise Features Press Proof Blue sold $1.99, Orange /75 $8.50 (eBay sold/live, Dec 22 2026; 130point not checked)",
-  "proposed_at": "2026-12-22"
+  "proposed_at": "2026-12-22",
+  "final": 3.99,
+  "approved_at": "2026-12-22"
  },
  "needs_review": [],
  "history": [
@@ -63,6 +65,12 @@
    "date": "2026-12-22",
    "event": "price_proposed",
    "price": 3.99
+  },
+  {
+   "date": "2026-12-22",
+   "event": "price_approved",
+   "price": 3.99
   }
- ]
+ ],
+ "quantity": 1
 }

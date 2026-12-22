@@ -1,7 +1,7 @@
 {
  "sku": "RAW-261222-04",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-22-raw-arnold-amoore-12",
  "item": {
   "sport": "Basketball",
@@ -30,7 +30,8 @@
    "UConn Huskies guard"
   ],
   "insert": "College Colors",
-  "variant_tag": "College-Colors"
+  "variant_tag": "College-Colors",
+  "footer": "Multi-quantity listing: identical copies of this card are available. You will receive one copy in the same near mint or better condition as the card pictured. Ships protected in a penny sleeve and top loader in a padded mailer."
  },
  "listing": {
   "title": "2024-25 ONIT UConn College Colors #CC-1 KK Arnold Huskies"
@@ -43,7 +44,9 @@
   "proposed": 3.99,
   "confidence": "low",
   "basis": "no College Colors comps; ONIT UConn inserts sell $1-8 (eBay sold/live, Dec 22 2026; 130point not checked)",
-  "proposed_at": "2026-12-22"
+  "proposed_at": "2026-12-22",
+  "final": 3.99,
+  "approved_at": "2026-12-22"
  },
  "needs_review": [],
  "history": [
@@ -56,6 +59,12 @@
    "date": "2026-12-22",
    "event": "price_proposed",
    "price": 3.99
+  },
+  {
+   "date": "2026-12-22",
+   "event": "price_approved",
+   "price": 3.99
   }
- ]
+ ],
+ "quantity": 2
 }

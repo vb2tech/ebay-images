@@ -1,7 +1,7 @@
 {
  "sku": "RAW-261222-08",
  "template": "cards-261328",
- "status": "new",
+ "status": "priced",
  "lot": "lot-2026-12-22-raw-arnold-amoore-12",
  "item": {
   "sport": "Basketball",
@@ -30,7 +30,8 @@
    "UConn Huskies guard"
   ],
   "insert": "Blackout Edition",
-  "variant_tag": "Blackout-Edition"
+  "variant_tag": "Blackout-Edition",
+  "footer": "Multi-quantity listing: identical copies of this card are available. You will receive one copy in the same near mint or better condition as the card pictured. Ships protected in a penny sleeve and top loader in a padded mailer."
  },
  "listing": {
   "title": "2025-26 ONIT UConn Blackout Edition #BL-3 KK Arnold Huskies"
@@ -43,7 +44,9 @@
   "proposed": 8.99,
   "confidence": "medium",
   "basis": "BL-3 Blackout Silver sold $6.98 (Dec 16); a /20 version sold $10 (Dec 17) (eBay sold/live, Dec 22 2026; 130point not checked)",
-  "proposed_at": "2026-12-22"
+  "proposed_at": "2026-12-22",
+  "final": 8.99,
+  "approved_at": "2026-12-22"
  },
  "needs_review": [],
  "history": [
@@ -56,6 +59,12 @@
    "date": "2026-12-22",
    "event": "price_proposed",
    "price": 8.99
+  },
+  {
+   "date": "2026-12-22",
+   "event": "price_approved",
+   "price": 8.99
   }
- ]
+ ],
+ "quantity": 3
 }
