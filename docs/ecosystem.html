@@ -107,7 +107,7 @@ footer{font-size:13px;color:var(--mute)}
   <div class="eyebrow">Ebay Listing creation · project map</div>
   <h1>eBay Listing Ecosystem</h1>
   <p class="lede">Photos of graded comics and sports cards go in; a validated eBay bulk upload file comes out. This page lists every skill, what each new chat can reach, where item data lives, and what's still open. It's updated whenever the pipeline changes.</p>
-  <div class="meta"><span>Version <span class="mono">0.35</span></span><span>Updated <span class="mono">2026-12-22</span></span><span>Repo <span class="mono">vb2tech/ebay-images</span></span></div>
+  <div class="meta"><span>Version <span class="mono">0.36</span></span><span>Updated <span class="mono">2026-12-22</span></span><span>Repo <span class="mono">vb2tech/ebay-images</span></span></div>
 </header>
 
 <div class="stats" aria-label="Current numbers">
@@ -207,8 +207,8 @@ footer{font-size:13px;color:var(--mute)}
     <div class="track">
       <div class="state"><b>new</b><span class="count">0</span><span>in repo, no approved price</span></div><span class="sep">→</span>
       <div class="state"><b>priced</b><span class="count">0</span><span>price approved</span></div><span class="sep">→</span>
-      <div class="state"><b>exported</b><span class="count">21</span><span>in an upload file</span></div><span class="sep">→</span>
-      <div class="state cur"><b>uploaded</b><span class="count">321</span><span>confirmed on eBay</span></div>
+      <div class="state"><b>exported</b><span class="count">0</span><span>in an upload file</span></div><span class="sep">→</span>
+      <div class="state cur"><b>uploaded</b><span class="count">342</span><span>confirmed on eBay</span></div>
       <div class="state"><b>hold · sold</b><span class="count">1</span><span>set aside or gone</span></div>
     </div>
     <p class="mute">The 102 existing books got their details and prices from the project's <code>books.json</code> on 2026-11-01. Batch <code>2026-11-01_comics-259104_101</code> (101 books) was rejected by eBay because the category template doesn't accept the <code>Draft</code> action, so the 101 were rebuilt as a drafts CSV in batch <code>2026-11-01_comics-259104_101b</code> and uploaded as drafts, with 18 of them re-uploaded with corrected photos in batch <code>2026-11-04_comics-259104_18</code> (both confirmed 2026-12-11); Avengers #221 (CGC 4.0) is on hold until its cert number is read from the slab. On 2026-12-11, 13 graded Rittenhouse WNBA cards were added and exported in batch <code>2026-12-11_cards-261328_13</code>.</p>
@@ -264,6 +264,7 @@ footer{font-size:13px;color:var(--mute)}
 <section class="slab" aria-labelledby="log-h">
   <div class="band"><h2 id="log-h">Changelog</h2><span class="tag">newest first</span></div>
   <div class="body log">
+    <div><time>2026-12-22</time><span>The seller uploaded <code>2026-12-22_cards-261328_raw-arnold-amoore-21</code> (21 listings, 154 cards); eBay's upload report shows it <b>Completed</b>. 342 items on eBay, nothing waiting.</span></div>
     <div><time>2026-12-22</time><span>Raw lot of 21 listings (KK Arnold and Georgia Amoore, 154 cards with quantities) priced from the seller's approval sheet ($750.46 if all sell), 42 photos trimmed and lightened, exported as <code>2026-12-22_cards-261328_raw-arnold-amoore-21</code>: strict PASS, 0 errors, photo URLs verified. Preview filed in <b>eBay listing previews</b>.</span></div>
     <div><time>2026-12-22</time><span>Seller confirmed <code>2026-12-19_cards-261328_raw12</code> uploaded (321 items on eBay, nothing waiting for upload). New raw lot <code>lot-2026-12-22-raw-arnold-amoore-12</code> ingested: 10 KK Arnold cards (Topps Chrome McDonald's All American, Upper Deck World of Sports, ONIT UConn) and 2 Georgia Amoore Donruss rookies (Rated Rookie Holo, Rookie Jersey), status <b>new</b>.</span></div>
     <div><time>2026-12-22</time><span>The seller uploaded <code>2026-12-21_cards-261328_strong-fudd-45</code> (45 graded Strong and Fudd cards); eBay's upload report shows it <b>Completed</b>. Marked uploaded: 309 items on eBay.</span></div>

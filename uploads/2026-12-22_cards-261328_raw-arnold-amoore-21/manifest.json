@@ -136,5 +136,31 @@
  ],
  "shipping_profile": "(legacy columns)",
  "schedule_gmt": null,
- "preview_url": "https://claude.ai/artifact/XhP7QkqzXCjmwUN6WxGrRD"
+ "preview_url": "https://claude.ai/artifact/XhP7QkqzXCjmwUN6WxGrRD",
+ "uploaded": [
+  "RAW-261222-06",
+  "RAW-261222-02",
+  "RAW-261222-01",
+  "RAW-261222-04",
+  "RAW-261222-05",
+  "RAW-261222-07",
+  "RAW-261222-14",
+  "RAW-261222-13",
+  "RAW-261222-16",
+  "RAW-261222-15",
+  "RAW-261222-03",
+  "RAW-261222-10",
+  "RAW-261222-09",
+  "RAW-261222-08",
+  "RAW-261222-12",
+  "RAW-261222-20",
+  "RAW-261222-18",
+  "RAW-261222-11",
+  "RAW-261222-17",
+  "RAW-261222-19",
+  "RAW-261222-21"
+ ],
+ "failed": [],
+ "confirmed_at": "2026-12-23",
+ "upload_note": "Seller Hub upload report: file uploaded Dec 22 5:32pm PST, Completed"
 }
